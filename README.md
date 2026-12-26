@@ -8,6 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Frozen geometry diagnostics
+
+[Stage 1 results](research/stage1-results.md) and [trajectory figure](research/stage1-28470/curves.svg). The small transformer missed opposite camera directions that an RGB correspondence check could recover on the simulator. Camera attribution remains on hold.
+
 ## Small-model pretraining
 
 [Matched-token pilot](research/pretrain-results.md) and [experimental design](research/pretrain-protocol.md). Increasing the number of synthetic scenes from 200 to 2000 improved point prediction. Camera accuracy failed the stationary baseline. [Post-checkpoint drone captures](research/drone-protocol.md) remain reserved.

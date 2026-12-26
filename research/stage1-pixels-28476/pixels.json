@@ -1,0 +1,54 @@
+{
+  "unsupported": 24,
+  "pairs": 3072,
+  "median_matches": 520.0,
+  "source": "eeed306a98423c1362af80b94cc5ead81da7951d0a82790920d7a04a611cca8f",
+  "flow_travel": {
+    "order": {
+      "mean": 0.99609375,
+      "low": 0.98828125,
+      "high": 1.0
+    },
+    "sign": {
+      "mean": 0.6396484375,
+      "low": 0.625,
+      "high": 0.6572265625
+    }
+  },
+  "flow_turn": {
+    "order": {
+      "mean": 1.0,
+      "low": 1.0,
+      "high": 1.0
+    },
+    "sign": {
+      "mean": 0.8603515625,
+      "low": 0.8427734375,
+      "high": 0.875
+    }
+  },
+  "travel": {
+    "order": {
+      "mean": 1.0,
+      "low": 1.0,
+      "high": 1.0
+    },
+    "sign": {
+      "mean": 0.90234375,
+      "low": 0.875,
+      "high": 0.9296875
+    }
+  },
+  "turn": {
+    "order": {
+      "mean": 0.99609375,
+      "low": 0.98828125,
+      "high": 1.0
+    },
+    "sign": {
+      "mean": 0.99609375,
+      "low": 0.98828125,
+      "high": 1.0
+    }
+  }
+}
