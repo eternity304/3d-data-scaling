@@ -65,3 +65,19 @@ Restart all arms from identical Ω weights and a documented optimizer initializa
 ## Required records before launching the confirmatory study
 
 Freeze a manifest with source revisions, scene group IDs, image checksums, ordered views, camera conventions, transforms, realized masks and exclusions. Record the upstream and local commits, model and optimizer initialization, seeds, compute budget, treatment assignment, primary endpoint, all planned comparisons and stop conditions. Save per-scene outcomes and costs. Report deviations and failed runs alongside completed runs.
+
+## Design check · what can eight pairs tell us?
+
+For the pilot's directional diagnostic, count one win per independent complementary mask pair if attribution predicts the observed direction of the pose change. Fix the checkpoint, query pool and scorer before drawing masks. Aggregate repeated seeds per pair before counting and predeclare a tolerance for ties. Report ties separately. The calculations below condition on independent, identically distributed non-tied comparisons, with a fair-coin null for sign agreement. Shared data and correlated training noise can invalidate that model. Do not extrapolate this conditional test to other datasets.
+
+The [exact binomial calculation](../scripts/sign_power.py) uses a two-sided 5% test. For eight pairs, seven correct directions yield p = 0.0703, and only eight correct directions give significant positive agreement. A method that truly gets 75% right has only a 10.0% chance of rejection in this design. Thus a null pilot result on its own gives little reason to abandon the hypothesis.
+
+| Independent non-tied pairs | Minimum wins for positive rejection | Power at 65% agreement | Power at 75% agreement |
+| ---: | ---: | ---: | ---: |
+| 8 | 8 | 3.2% | 10.0% |
+| 16 | 13 | 13.4% | 40.5% |
+| 24 | 18 | 21.1% | 60.7% |
+| 32 | 23 | 26.9% | 73.7% |
+| 40 | 27 | 44.1% | 89.7% |
+
+Reproduce with `python3 scripts/sign_power.py`. These are hypothetical probabilities. They are neither model results nor a power analysis for the primary incremental comparison. A geometry sampler could achieve the same sign agreement. Use paired score differences, seed noise and pilot measurements to design that comparison separately. Forty pairs would require at least 80 continuation runs per seed. No such runs have been scheduled.
