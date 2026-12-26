@@ -1,0 +1,106 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 480" width="900" height="480">
+<title>Rank agreement by number of scoring schedules</title>
+<rect width="900" height="480" fill="#fcfcfa"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#142f40">
+<text x="34" y="40" font-size="23" font-weight="700" text-anchor="start" fill="#142f40">Does averaging training orders improve attribution?</text>
+<text x="34" y="70" font-size="14" font-weight="400" text-anchor="start" fill="#142f40">Mean per-query Spearman agreement against losses averaged over 16 independent evaluation orders.</text>
+<path d="M86 365.00h588" stroke="#dee4e7"/>
+<text x="73" y="370.0" font-size="13" font-weight="400" text-anchor="end" fill="#142f40">-0.1</text>
+<path d="M86 321.67h588" stroke="#abb6bd"/>
+<text x="73" y="326.6666666666667" font-size="13" font-weight="400" text-anchor="end" fill="#142f40">0.0</text>
+<path d="M86 278.33h588" stroke="#dee4e7"/>
+<text x="73" y="283.3333333333333" font-size="13" font-weight="400" text-anchor="end" fill="#142f40">0.1</text>
+<path d="M86 235.00h588" stroke="#dee4e7"/>
+<text x="73" y="239.99999999999997" font-size="13" font-weight="400" text-anchor="end" fill="#142f40">0.2</text>
+<path d="M86 191.67h588" stroke="#dee4e7"/>
+<text x="73" y="196.66666666666666" font-size="13" font-weight="400" text-anchor="end" fill="#142f40">0.3</text>
+<path d="M86 148.33h588" stroke="#dee4e7"/>
+<text x="73" y="153.33333333333331" font-size="13" font-weight="400" text-anchor="end" fill="#142f40">0.4</text>
+<path d="M86 105.00h588" stroke="#dee4e7"/>
+<text x="73" y="110.0" font-size="13" font-weight="400" text-anchor="end" fill="#142f40">0.5</text>
+<text x="114" y="391" font-size="14" font-weight="600" text-anchor="middle" fill="#142f40">1</text>
+<text x="246" y="391" font-size="14" font-weight="600" text-anchor="middle" fill="#142f40">2</text>
+<text x="378" y="391" font-size="14" font-weight="600" text-anchor="middle" fill="#142f40">4</text>
+<text x="510" y="391" font-size="14" font-weight="600" text-anchor="middle" fill="#142f40">8</text>
+<text x="642" y="391" font-size="14" font-weight="600" text-anchor="middle" fill="#142f40">16</text>
+<text x="378" y="417" font-size="14" font-weight="600" text-anchor="middle" fill="#142f40">Scoring orders per ensemble</text>
+<circle cx="106" cy="146.91" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="170.23" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="253.07" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="238.58" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="283.67" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="269.07" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="188.24" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="207.87" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="249.51" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="255.74" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="276.70" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="145.99" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="192.86" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="206.96" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="227.63" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="203.74" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="106" cy="219.80" r="5" fill="#2b589a"/>
+<circle cx="238" cy="141.24" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="238" cy="186.13" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="238" cy="266.10" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="238" cy="158.70" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="238" cy="220.07" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="238" cy="128.52" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="238" cy="182.69" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="238" cy="183.19" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="238" cy="183.33" r="5" fill="#2b589a"/>
+<circle cx="370" cy="128.42" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="370" cy="201.42" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="370" cy="153.93" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="370" cy="151.75" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="370" cy="158.88" r="5" fill="#2b589a"/>
+<circle cx="502" cy="126.25" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="502" cy="110.71" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="502" cy="118.48" r="5" fill="#2b589a"/>
+<circle cx="634" cy="109.88" r="4" fill="#2b589a" opacity=".32"/>
+<circle cx="634" cy="109.88" r="5" fill="#2b589a"/>
+<polyline points="106,219.80 238,183.33 370,158.88 502,118.48 634,109.88" fill="none" stroke="#2b589a" stroke-width="2.8"/>
+<text x="694" y="138" font-size="16" font-weight="700" text-anchor="start" fill="#2b589a">Trajectory</text>
+<text x="694" y="168" font-size="17" font-weight="600" text-anchor="start" fill="#2b589a">0.489 at 16</text>
+<circle cx="122" cy="127.47" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="127.04" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="126.91" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="127.23" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="127.30" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="127.15" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="126.65" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="126.99" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="127.09" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="126.92" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="127.08" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="127.12" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="126.72" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="127.27" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="126.99" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="126.90" r="4" fill="#007869" opacity=".32"/>
+<circle cx="122" cy="127.05" r="5" fill="#007869"/>
+<circle cx="254" cy="127.26" r="4" fill="#007869" opacity=".32"/>
+<circle cx="254" cy="127.01" r="4" fill="#007869" opacity=".32"/>
+<circle cx="254" cy="127.18" r="4" fill="#007869" opacity=".32"/>
+<circle cx="254" cy="126.96" r="4" fill="#007869" opacity=".32"/>
+<circle cx="254" cy="127.00" r="4" fill="#007869" opacity=".32"/>
+<circle cx="254" cy="127.12" r="4" fill="#007869" opacity=".32"/>
+<circle cx="254" cy="126.87" r="4" fill="#007869" opacity=".32"/>
+<circle cx="254" cy="126.91" r="4" fill="#007869" opacity=".32"/>
+<circle cx="254" cy="127.04" r="5" fill="#007869"/>
+<circle cx="386" cy="127.09" r="4" fill="#007869" opacity=".32"/>
+<circle cx="386" cy="126.91" r="4" fill="#007869" opacity=".32"/>
+<circle cx="386" cy="127.03" r="4" fill="#007869" opacity=".32"/>
+<circle cx="386" cy="126.92" r="4" fill="#007869" opacity=".32"/>
+<circle cx="386" cy="126.99" r="5" fill="#007869"/>
+<circle cx="518" cy="126.95" r="4" fill="#007869" opacity=".32"/>
+<circle cx="518" cy="126.90" r="4" fill="#007869" opacity=".32"/>
+<circle cx="518" cy="126.93" r="5" fill="#007869"/>
+<circle cx="650" cy="126.87" r="4" fill="#007869" opacity=".32"/>
+<circle cx="650" cy="126.87" r="5" fill="#007869"/>
+<polyline points="122,127.05 254,127.04 386,126.99 518,126.93 650,126.87" fill="none" stroke="#007869" stroke-width="2.8"/>
+<text x="694" y="239" font-size="16" font-weight="700" text-anchor="start" fill="#007869">Gradient cosine</text>
+<text x="694" y="269" font-size="17" font-weight="600" text-anchor="start" fill="#007869">0.450 at 16</text>
+<text x="34" y="457" font-size="14" font-weight="400" text-anchor="start" fill="#142f40">Faint dots show disjoint scoring groups. Lines show group means. Each group size uses the same 16 orders.</text>
+</g></svg>

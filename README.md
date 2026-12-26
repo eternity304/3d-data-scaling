@@ -8,6 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Stage 2 · Order-averaged attribution
+
+[Independent comparison with gradient cosine](research/ensemble-results.md). Averaging predictions across 16 schedules improved the trajectory method's ranking on 16 separate evaluation schedules. The comparison did not establish an advantage over cosine, whose top choices were more stable. See the [locked protocol](research/ensemble-protocol.md) and [archived replay](research/ensemble-replay.md).
+
 ## Stage 2 · Training order sensitivity
 
 The [order diagnosis](research/order-results.md) traces most of the order-dependent change in removal effects to epoch one. Early and later contributions oppose each other, and AdamW's adaptive scaling strongly affects the resulting ranking. [Reproduce the analysis](research/order-replay.md) from archived measurements. A single-run ranking is still unsuitable for future data selection.
