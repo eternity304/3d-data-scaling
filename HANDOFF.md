@@ -48,3 +48,9 @@ These are pinned source inspections, not training reproductions. Keep upstream s
 ## Experimental design check
 
 Run `python3 scripts/sign_power.py` for the secondary sign test. Eight independent non-tied pairs have only 10.0% power at 75% true sign agreement. Use them for debugging and noise estimation. See the [assumptions and decision criteria](research/experiment-plan.md) before proposing a larger study. No model was run for this calculation.
+
+## 2026-12-25 · Pilot setup in progress
+
+The user authorized the first controlled experiment. Use synthetic scenes rendered from known camera poses, with paired four-view inputs. Cache inputs to the official camera and dense final projections, then verify replay against the full model before fitting those projections. All other Ω parameters remain frozen. This is a local adaptation experiment. The one-B200, four-CPU, 48 GiB, 20-minute Slurm dry run succeeded from the project clone. Check the latest entries before resuming.
+
+The [pilot protocol](research/pilot-protocol.md) is locked before observing model outputs. Private scratch now contains upstream/vggt-omega-48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6, checkpoints/vggt_omega_1b_416_reproduce.pt (verified SHA-256 e900833330eb0e570e10543e6108d0dd704fa7c8dbc32738a645987875298896) and venv. Load python/3.11.5 and cuda/12.9 before activation. Input data are generated deterministically in memory. The clustered environment uses torch 2.10.0, numpy 1.26.4, Pillow 12.3.0, einops 0.8.2 and safetensors 0.8.0 from local wheels.
