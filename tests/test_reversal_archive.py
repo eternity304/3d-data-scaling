@@ -2,6 +2,7 @@ import json
 import unittest
 from pathlib import Path
 
+from tests.archive_checks import assert_replay
 from omega_pilot.reversal_plot import plot
 from omega_pilot.reversal_report import report
 
@@ -10,8 +11,9 @@ class ReversalArchiveTests(unittest.TestCase):
     def test_paired_archive(self):
         folder = Path(__file__).resolve().parents[1]/"research"/"reversal-frozen-28641"
         result = report(folder)
-        self.assertEqual(json.loads((folder/"summary.json").read_text()), result)
-        self.assertEqual((folder/"reversal.svg").read_text(), plot(result)+"\n")
+        saved = json.loads((folder/"summary.json").read_text())
+        assert_replay(self, result, saved)
+        self.assertEqual((folder/"reversal.svg").read_text(), plot(saved)+"\n")
         transitions = result["transitions"]
         for i, row in enumerate(transitions["all"]):
             for j, n in enumerate(row):

@@ -3,6 +3,7 @@ import json
 import unittest
 from pathlib import Path
 
+from tests.archive_checks import assert_replay
 from omega_pilot.factor_gate import load_bank
 from omega_pilot.factor_overlap import support
 from omega_pilot.factor_plot import plot
@@ -38,4 +39,5 @@ class FactorArchiveTests(unittest.TestCase):
         for name, stats in result["secondary"].items():
             for key, value in stats.items():
                 self.assertAlmostEqual(value, saved["secondary"][name][key], places=9)
-        self.assertEqual(plot(result)+"\n", (folder/"contrasts.svg").read_text())
+        assert_replay(self, result, saved)
+        self.assertEqual(plot(saved)+"\n", (folder/"contrasts.svg").read_text())
