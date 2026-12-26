@@ -1,0 +1,194 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="775" viewBox="0 0 940 775" font-family="DejaVu Sans, sans-serif">
+<title>Top-one patch retrieval by displacement and model layer</title>
+<rect width="940" height="775" fill="#f8fafc"/>
+<text x="32" y="39" text-anchor="start" font-size="24" fill="#18324a" font-weight="700">Which patch sees the same point?</text>
+<text x="32" y="66" text-anchor="start" font-size="15" fill="#18324a" font-weight="400">Top-one retrieval (%)   /   32 layouts   /   64 candidates   /   random choice 1.56%</text>
+<text x="316" y="105" text-anchor="middle" font-size="14" fill="#18324a" font-weight="700">Under 4 px</text>
+<text x="438" y="105" text-anchor="middle" font-size="14" fill="#18324a" font-weight="700">4 to &lt;8 px</text>
+<text x="718" y="105" text-anchor="middle" font-size="14" fill="#18324a" font-weight="700">At least 8 px</text>
+<text x="34" y="135" text-anchor="start" font-size="14" fill="#18324a" font-weight="700">Feature or control</text>
+<text x="316" y="135" text-anchor="middle" font-size="14" fill="#18324a" font-weight="400">Trained</text>
+<text x="438" y="135" text-anchor="middle" font-size="14" fill="#18324a" font-weight="400">Trained</text>
+<text x="560" y="135" text-anchor="middle" font-size="14" fill="#18324a" font-weight="400">Trained</text>
+<text x="682" y="135" text-anchor="middle" font-size="14" fill="#18324a" font-weight="400">Initial</text>
+<text x="804" y="135" text-anchor="middle" font-size="14" fill="#18324a" font-weight="400">Swapped</text>
+<path d="M30,148 H910" stroke="#c4d3df"/>
+<text x="34" y="171" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Same grid location</text>
+<rect x="260" y="152" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.957"/>
+<text x="316" y="171" text-anchor="middle" font-size="14" fill="white" font-weight="400">95.10</text>
+<rect x="382" y="152" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.257"/>
+<text x="438" y="171" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">4.61</text>
+<rect x="504" y="152" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.060"/>
+<text x="560" y="171" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">0.00</text>
+<text x="682" y="171" text-anchor="middle" font-size="14" fill="#8b9aab" font-weight="400">–</text>
+<text x="804" y="171" text-anchor="middle" font-size="14" fill="#8b9aab" font-weight="400">–</text>
+<text x="34" y="201" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Flat RGB</text>
+<rect x="260" y="182" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.607"/>
+<text x="316" y="201" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">35.41</text>
+<rect x="382" y="182" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.631"/>
+<text x="438" y="201" text-anchor="middle" font-size="14" fill="white" font-weight="400">38.48</text>
+<rect x="504" y="182" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.637"/>
+<text x="560" y="201" text-anchor="middle" font-size="14" fill="white" font-weight="400">39.35</text>
+<text x="682" y="201" text-anchor="middle" font-size="14" fill="#8b9aab" font-weight="400">–</text>
+<rect x="748" y="182" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.213"/>
+<text x="804" y="201" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">2.75</text>
+<text x="34" y="231" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Exact color votes</text>
+<rect x="260" y="212" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.734"/>
+<text x="316" y="231" text-anchor="middle" font-size="14" fill="white" font-weight="400">53.66</text>
+<rect x="382" y="212" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.654"/>
+<text x="438" y="231" text-anchor="middle" font-size="14" fill="white" font-weight="400">41.63</text>
+<rect x="504" y="212" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.593"/>
+<text x="560" y="231" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">33.51</text>
+<text x="682" y="231" text-anchor="middle" font-size="14" fill="#8b9aab" font-weight="400">–</text>
+<rect x="748" y="212" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.175"/>
+<text x="804" y="231" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.57</text>
+<path d="M30,248 H910" stroke="#c4d3df"/>
+<text x="34" y="271" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Patch projection</text>
+<rect x="260" y="252" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.535"/>
+<text x="316" y="271" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">26.65</text>
+<rect x="382" y="252" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.558"/>
+<text x="438" y="271" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">29.33</text>
+<rect x="504" y="252" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.571"/>
+<text x="560" y="271" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">30.91</text>
+<rect x="626" y="252" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.570"/>
+<text x="682" y="271" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">30.69</text>
+<rect x="748" y="252" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.208"/>
+<text x="804" y="271" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">2.57</text>
+<text x="34" y="301" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Position added</text>
+<rect x="260" y="282" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.539"/>
+<text x="316" y="301" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">27.11</text>
+<rect x="382" y="282" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.558"/>
+<text x="438" y="301" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">29.34</text>
+<rect x="504" y="282" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.572"/>
+<text x="560" y="301" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">30.98</text>
+<rect x="626" y="282" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.569"/>
+<text x="682" y="301" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">30.62</text>
+<rect x="748" y="282" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.209"/>
+<text x="804" y="301" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">2.63</text>
+<text x="34" y="331" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Local block 1</text>
+<rect x="260" y="312" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.489"/>
+<text x="316" y="331" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">21.75</text>
+<rect x="382" y="312" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.507"/>
+<text x="438" y="331" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">23.58</text>
+<rect x="504" y="312" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.526"/>
+<text x="560" y="331" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">25.71</text>
+<rect x="626" y="312" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.541"/>
+<text x="682" y="331" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">27.34</text>
+<rect x="748" y="312" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.221"/>
+<text x="804" y="331" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">3.05</text>
+<text x="34" y="361" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Cross block 1</text>
+<rect x="260" y="342" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.444"/>
+<text x="316" y="361" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">17.43</text>
+<rect x="382" y="342" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.465"/>
+<text x="438" y="361" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">19.35</text>
+<rect x="504" y="342" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.487"/>
+<text x="560" y="361" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">21.52</text>
+<rect x="626" y="342" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.525"/>
+<text x="682" y="361" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">25.51</text>
+<rect x="748" y="342" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.232"/>
+<text x="804" y="361" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">3.51</text>
+<text x="34" y="391" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Local block 2</text>
+<rect x="260" y="372" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.422"/>
+<text x="316" y="391" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">15.50</text>
+<rect x="382" y="372" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.441"/>
+<text x="438" y="391" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">17.17</text>
+<rect x="504" y="372" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.461"/>
+<text x="560" y="391" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">18.98</text>
+<rect x="626" y="372" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.515"/>
+<text x="682" y="391" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">24.45</text>
+<rect x="748" y="372" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.236"/>
+<text x="804" y="391" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">3.66</text>
+<text x="34" y="421" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Cross block 2</text>
+<rect x="260" y="402" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.406"/>
+<text x="316" y="421" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">14.16</text>
+<rect x="382" y="402" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.428"/>
+<text x="438" y="421" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">16.03</text>
+<rect x="504" y="402" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.445"/>
+<text x="560" y="421" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">17.52</text>
+<rect x="626" y="402" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.506"/>
+<text x="682" y="421" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">23.53</text>
+<rect x="748" y="402" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.238"/>
+<text x="804" y="421" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">3.73</text>
+<text x="34" y="451" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Local block 3</text>
+<rect x="260" y="432" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.398"/>
+<text x="316" y="451" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">13.52</text>
+<rect x="382" y="432" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.422"/>
+<text x="438" y="451" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">15.47</text>
+<rect x="504" y="432" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.438"/>
+<text x="560" y="451" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">16.86</text>
+<rect x="626" y="432" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.499"/>
+<text x="682" y="451" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">22.77</text>
+<rect x="748" y="432" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.240"/>
+<text x="804" y="451" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">3.83</text>
+<text x="34" y="481" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Cross block 3</text>
+<rect x="260" y="462" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.393"/>
+<text x="316" y="481" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">13.13</text>
+<rect x="382" y="462" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.419"/>
+<text x="438" y="481" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">15.19</text>
+<rect x="504" y="462" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.433"/>
+<text x="560" y="481" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">16.43</text>
+<rect x="626" y="462" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.494"/>
+<text x="682" y="481" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">22.24</text>
+<rect x="748" y="462" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.243"/>
+<text x="804" y="481" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">3.97</text>
+<text x="34" y="511" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Local block 4</text>
+<rect x="260" y="492" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.388"/>
+<text x="316" y="511" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">12.73</text>
+<rect x="382" y="492" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.413"/>
+<text x="438" y="511" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">14.72</text>
+<rect x="504" y="492" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.428"/>
+<text x="560" y="511" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">15.98</text>
+<rect x="626" y="492" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.491"/>
+<text x="682" y="511" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">21.91</text>
+<rect x="748" y="492" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.244"/>
+<text x="804" y="511" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">4.01</text>
+<text x="34" y="541" text-anchor="start" font-size="14" fill="#18324a" font-weight="700">Final features</text>
+<rect x="260" y="522" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.386"/>
+<text x="316" y="541" text-anchor="middle" font-size="14" fill="#122f42" font-weight="700">12.55</text>
+<rect x="382" y="522" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.410"/>
+<text x="438" y="541" text-anchor="middle" font-size="14" fill="#122f42" font-weight="700">14.50</text>
+<rect x="504" y="522" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.425"/>
+<text x="560" y="541" text-anchor="middle" font-size="14" fill="#122f42" font-weight="700">15.74</text>
+<rect x="626" y="522" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.489"/>
+<text x="682" y="541" text-anchor="middle" font-size="14" fill="#122f42" font-weight="700">21.78</text>
+<rect x="748" y="522" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.244"/>
+<text x="804" y="541" text-anchor="middle" font-size="14" fill="#122f42" font-weight="700">3.98</text>
+<path d="M30,558 H910" stroke="#c4d3df"/>
+<text x="34" y="581" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Attention 1</text>
+<rect x="260" y="562" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.178"/>
+<text x="316" y="581" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.65</text>
+<rect x="382" y="562" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.172"/>
+<text x="438" y="581" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.49</text>
+<rect x="504" y="562" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.168"/>
+<text x="560" y="581" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.38</text>
+<rect x="626" y="562" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.176"/>
+<text x="682" y="581" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.60</text>
+<rect x="748" y="562" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.166"/>
+<text x="804" y="581" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.33</text>
+<text x="34" y="611" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Attention 2</text>
+<rect x="260" y="592" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.167"/>
+<text x="316" y="611" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.35</text>
+<rect x="382" y="592" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.172"/>
+<text x="438" y="611" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.47</text>
+<rect x="504" y="592" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.189"/>
+<text x="560" y="611" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.96</text>
+<rect x="626" y="592" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.177"/>
+<text x="682" y="611" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.62</text>
+<rect x="748" y="592" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.192"/>
+<text x="804" y="611" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">2.07</text>
+<text x="34" y="641" text-anchor="start" font-size="14" fill="#18324a" font-weight="400">Attention 3</text>
+<rect x="260" y="622" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.181"/>
+<text x="316" y="641" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.74</text>
+<rect x="382" y="622" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.177"/>
+<text x="438" y="641" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.63</text>
+<rect x="504" y="622" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.178"/>
+<text x="560" y="641" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.63</text>
+<rect x="626" y="622" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.176"/>
+<text x="682" y="641" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.60</text>
+<rect x="748" y="622" width="112" height="25" rx="3" fill="#03645f" fill-opacity="0.180"/>
+<text x="804" y="641" text-anchor="middle" font-size="14" fill="#122f42" font-weight="400">1.69</text>
+<path d="M30,683 H910" stroke="#c4d3df"/>
+<text x="34" y="710" text-anchor="start" font-size="13" fill="#18324a" font-weight="400">Trained rows average two 2,000-scene runs. Controls in the first three rows use only image inputs or location.</text>
+<text x="34" y="733" text-anchor="start" font-size="13" fill="#18324a" font-weight="400">Swapped changes the support textures before inference. Scores use visible centers with at least half-patch agreement.</text>
+<text x="34" y="755" text-anchor="start" font-size="13" fill="#18324a" font-weight="400">Darker shading indicates higher accuracy. Attention scores are conditioned on one support view at a time.</text>
+</svg>

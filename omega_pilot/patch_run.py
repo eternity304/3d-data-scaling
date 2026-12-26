@@ -1,7 +1,7 @@
 """Evaluate visible patch retrieval and motion contrasts without fitting a probe."""
 
+import argparse
 import json
-import sys
 from pathlib import Path
 from time import monotonic
 
@@ -29,7 +29,7 @@ def masks(geometry):
                 far=clean & (distance >= 8))
 
 
-def measure(images, data, geometry, model=None, replay=None):
+def measure(images, data, geometry, model=None, replay=None, *, detail=False):
     """Process a layout at a time. Store sufficient statistics for paired replay."""
     hits, motion, features = {}, {}, {}
     for i in range(len(data.manifest)):
@@ -42,7 +42,7 @@ def measure(images, data, geometry, model=None, replay=None):
                           votes=np.stack([patch_votes(x) for x in values]))
             cameras = {}
         else:
-            scores, cameras, rotation = capture(model, rgb)
+            scores, cameras, rotation = capture(model, rgb, detail=detail)
             if replay is not None:
                 error = rotation[:, 1:] @ data.truth.rotation[sl, 1:].transpose(-1, -2)
                 sine = (error-error.transpose(-1, -2)).norm(dim=(-2, -1))/(8**.5)
@@ -57,6 +57,8 @@ def measure(images, data, geometry, model=None, replay=None):
             hits.setdefault(name, []).append([credit[g].sum() for g in groups.values()])
             projection = flow[np.arange(SCENE), :, data.axis[sl]]
             motion.setdefault(name, []).append((projection*steps).sum(1))
+        if detail:
+            continue
         for name, x in cameras.items():
             relative = x[:, 1:]-x[:, :1]
             features.setdefault(name, []).append(np.einsum("bvd,bv->bd", relative, steps))
@@ -71,7 +73,7 @@ def states(archive):
 
 
 @torch.inference_mode()
-def run(source: Path, dest: Path):
+def run(source: Path, dest: Path, *, detail=False):
     start = monotonic()
     torch.set_num_threads(1)
     archive = json.loads(ARCHIVE.read_text())
@@ -99,8 +101,10 @@ def run(source: Path, dest: Path):
     identity = geometry[..., 0] == np.arange(COUNT)
     same = np.stack([(identity & x).reshape(len(SEEDS), -1).sum(1) for x in groups.values()], -1)
     result = dict(counts=counts, same=same, axes=data.axis[::SCENE])
-    draws = [("control", None, None)]
+    draws = [] if detail else [("control", None, None)]
     for arm, check in states(archive):
+        if detail and arm["size"] != 2000:
+            continue
         tag = f'{arm["seed"]}_{arm["size"] if check["step"] else 0}'
         draws.append((tag, check["path"], check["sha256"]))
     model = SmallGeometry().eval().requires_grad_(False)
@@ -115,11 +119,13 @@ def run(source: Path, dest: Path):
             model.load_state_dict(state["model"], strict=True)
         for mode, clips in (("same", intact), ("swap", shuffled)):
             hits, motion, features = measure(clips, data, geometry, model if filename else None,
-                                             angles[filename] if filename and mode == "same" else None)
+                                             angles[filename] if filename and mode == "same" else None,
+                                             detail=detail)
             for name in hits:
                 prefix = f"{tag}/{mode}/{name}"
                 result[prefix+"/hits"] = np.array(hits[name])
-                result[prefix+"/motion"] = np.array(motion[name], dtype=np.float32)
+                if not detail:
+                    result[prefix+"/motion"] = np.array(motion[name], dtype=np.float32)
             for name, feature in features.items():
                 # Store each layout's mean signed token difference for the other-layout test.
                 x = np.array(feature).reshape(len(SEEDS), *GRID, -1)
@@ -128,11 +134,15 @@ def run(source: Path, dest: Path):
             print(tag, mode, round(monotonic()-start, 1), flush=True)
     file = dest/"retrieval.npz"
     np.savez_compressed(file, **result)
-    meta = dict(seeds=SEEDS, groups=list(groups), states=draws, source=source.name,
+    meta = dict(detail=detail, seeds=SEEDS, groups=list(groups), states=draws, source=source.name,
                 panel=design["measurements"], archive=sha(ARCHIVE), sha256=sha(file),
                 torch=torch.__version__, numpy=np.__version__, elapsed=monotonic()-start)
     (dest/"design.json").write_text(json.dumps(meta, indent=2)+"\n")
 
 
 if __name__ == "__main__":
-    run(*map(Path, sys.argv[1:]))
+    parser = argparse.ArgumentParser(description=__doc__)
+    parser.add_argument("source", type=Path)
+    parser.add_argument("dest", type=Path)
+    parser.add_argument("--detail", action="store_true", help="center patch features and retain heads separately")
+    run(**vars(parser.parse_args()))

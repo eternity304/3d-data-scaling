@@ -15,33 +15,39 @@ def cosine(tokens: torch.Tensor) -> torch.Tensor:
     return x[:, :1] @ x[:, 1:].transpose(-2, -1)
 
 
-def attention(qkv: torch.Tensor, heads: int) -> torch.Tensor:
+def attention(qkv: torch.Tensor, heads: int, *, per_head: bool = False) -> torch.Tensor:
     """Give each head equal weight after conditioning on one support's patches."""
     b, _, combined = qkv.shape
     size = combined//(3*heads)
     q, k, _ = qkv.reshape(b, 4, COUNT+3, 3, heads, size).permute(3, 0, 1, 4, 2, 5)
     logits = q[:, :1, :, 3:] @ k[:, 1:, :, 3:].transpose(-1, -2)
-    return (logits/size**.5).softmax(-1).mean(2)
+    maps = (logits/size**.5).softmax(-1)
+    return maps if per_head else maps.mean(2)
 
 
 @torch.inference_mode()
-def capture(model: SmallGeometry, rgb: torch.Tensor) -> tuple[dict, dict, torch.Tensor]:
+def capture(model: SmallGeometry, rgb: torch.Tensor, *, detail=False) -> tuple[dict, dict, torch.Tensor]:
     """Keep cosine scores, camera tokens and the original output for a replay check."""
     if model.training or len(model.cross) != 4 or rgb.shape[1] != 4:
         raise ValueError("expected the frozen four-block, four-view pilot")
     scores, camera = {}, {}
     b = len(rgb)
 
+    def patches(name, tokens):
+        if detail:
+            tokens = tokens-tokens.mean(2, keepdim=True)
+        scores[name] = cosine(tokens).numpy()
+
     def snapshot(name, tokens):
         x = tokens.reshape(b, 4, -1, tokens.shape[-1])
         if x.shape[2] > 3:
-            scores[name] = cosine(x[:, :, 3:]).numpy()
+            patches(name, x[:, :, 3:])
         if name != "position":
             camera[name] = x[:, :, 0].numpy()
 
     def embedding(layer, inputs, out):
         x = out.flatten(2).transpose(1, 2)
-        scores["embed"] = cosine(x.reshape(b, 4, COUNT, -1)).numpy()
+        patches("embed", x.reshape(b, 4, COUNT, -1))
 
     def position(layer, inputs):
         snapshot("position", inputs[0])
@@ -53,7 +59,12 @@ def capture(model: SmallGeometry, rgb: torch.Tensor) -> tuple[dict, dict, torch.
 
     def query_key(name, heads):
         def record(layer, inputs, out):
-            scores[name] = attention(out, heads).numpy()
+            maps = attention(out, heads, per_head=detail).numpy()
+            if detail:
+                for h in range(heads):
+                    scores[f"{name}_head{h+1}"] = maps[:, :, h]
+            else:
+                scores[name] = maps
         return record
 
     with ExitStack() as stack:

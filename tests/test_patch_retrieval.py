@@ -48,6 +48,11 @@ class CorrespondenceTests(unittest.TestCase):
         rgb = torch.rand(2, 4, 3, 64, 64)
         scores, cameras, output = capture(model, rgb)
         torch.testing.assert_close(output, model(rgb).rotation)
+        detail, _, again = capture(model, rgb, detail=True)
+        torch.testing.assert_close(output, again)
+        individual = [detail[f"attention1_head{i}"] for i in (1, 2)]
+        np.testing.assert_allclose(np.mean(individual, axis=0), scores["attention1"])
+        self.assertFalse(np.allclose(scores["norm"], detail["norm"]))
         self.assertNotIn("cross4", scores)
         self.assertIn("cross4", cameras)
         self.assertNotIn("attention4", scores)
