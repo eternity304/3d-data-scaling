@@ -18,6 +18,11 @@ OBJECTIVES = ("joint", "camera")
 def clips(seed: int, retexture: bool = False):
     axis = (1, 0) if seed % 2 == 0 else (0, 1)
     texture = seed + 2000 if retexture else None
+    yield from motion_grid(seed, axis, texture)
+
+
+def motion_grid(seed: int, axis: tuple[int, int], texture: int | None):
+    """Keep world and pose labels fixed while varying surface appearance."""
     for baseline, travel, arm in MOTIONS:
         turn = .145*travel*arm
         scene = render(seed, baseline*travel, SIDE, path=CameraPath(axis, turn=turn),
@@ -25,7 +30,7 @@ def clips(seed: int, retexture: bool = False):
         depth = scene.depth[:, PATCH//2::PATCH, PATCH//2::PATCH]
         if depth.min() <= 0:
             raise ValueError("invalid patch depth")
-        yield dict(seed=seed, texture=texture if retexture else -1, baseline=baseline,
+        yield dict(seed=seed, texture=texture if texture is not None else -1, baseline=baseline,
                    travel=travel, arm=arm, turn=turn, axis=axis,
                    rgb=np.rint(scene.rgb*255).astype(np.uint8),
                    rotation=scene.poses[:, :, :3].astype(np.float32),
