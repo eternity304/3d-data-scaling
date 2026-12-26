@@ -1,0 +1,133 @@
+{
+  "job": "1656703",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.10.0",
+  "numpy": "1.26.4",
+  "cuda": "12.9",
+  "checks": [
+    0,
+    100,
+    500,
+    900,
+    1000
+  ],
+  "steps": 1000,
+  "peak": 0.0002,
+  "batch": 16,
+  "width": 64,
+  "files": {
+    "fresh.npz": "94fb2339396e1090640832ebc1d92c8bb98ec7b287c9d5f75af36054c6f581c2",
+    "labels.npz": "c1f1ab713d9a86f9985e4a4a7539e797ab4ec2695abcf43575175f417d70e9b3",
+    "novel.npz": "9cd8edfa4eddd79617833b2650c939ee92ad5eccb1ed73d2527f43ca6d9a68b6",
+    "orders.npz": "88614828636d74e6e94dedfc65dc5fef3429795e35386b0cbc6db8d1e6b574cc",
+    "train.npz": "b6dd4e8c37687e69806ecc5f06614993f9ce4faefbff418569dc35088237dd32"
+  },
+  "arms": [
+    {
+      "seed": 85001,
+      "policy": "fixed",
+      "loss": [
+        0.7568153142929077,
+        0.29395774006843567,
+        0.12399833649396896,
+        0.10231588035821915
+      ],
+      "parameters": 417352,
+      "checkpoint": "3592bd8ea1d2f578ad2d1237f4151cadcca130b282b6fbf2d977e8dbd1500123",
+      "predictions": "c4d29bc43b2195701c0c1dcf59f064a8ba71a2eb7d7bb2af3076b5498ebfcdf9"
+    },
+    {
+      "seed": 85001,
+      "policy": "diverse",
+      "loss": [
+        0.8107110261917114,
+        0.5543785095214844,
+        0.4086771011352539,
+        0.38617488741874695
+      ],
+      "parameters": 417352,
+      "checkpoint": "a7f2c8f9721bece2f7edbd63d712cb150958250f43ee51c45bb12a1eb8376963",
+      "predictions": "5dbd0043508b6298a3cb28819a730b2409b86e994b0bb57f3e0ed40b4d8f9ba6"
+    },
+    {
+      "seed": 85002,
+      "policy": "diverse",
+      "loss": [
+        0.8112773895263672,
+        0.5554240942001343,
+        0.41221189498901367,
+        0.3898763060569763
+      ],
+      "parameters": 417352,
+      "checkpoint": "9f2cedc94d8223e5d2588f29bdf08227454e316f9be37d2468ef02569a015172",
+      "predictions": "e4b7cfdc4aab473c7dc40947f24622d55c17e59ca298ba9c9fc0c61422cdcf0e"
+    },
+    {
+      "seed": 85002,
+      "policy": "fixed",
+      "loss": [
+        0.764752209186554,
+        0.2980780303478241,
+        0.12679845094680786,
+        0.10593084990978241
+      ],
+      "parameters": 417352,
+      "checkpoint": "982cd89bcc9221188cdc8442bcf5f9cf143c7453790f3642b4b1f00318127643",
+      "predictions": "101c244a0fdea74d2be0134666ead765db2d4c2fa41504bdbf444ac1121e79de"
+    },
+    {
+      "seed": 85003,
+      "policy": "fixed",
+      "loss": [
+        0.7349420189857483,
+        0.28028011322021484,
+        0.12066825479269028,
+        0.0979841947555542
+      ],
+      "parameters": 417352,
+      "checkpoint": "110ca0d95df55fc032c073d1876a75f3774e01538ca327d2e8c6d7b07d5147cf",
+      "predictions": "fb8941ae1265cc317e7a8ca8d93f5745fe6472934f05728cbab4f36d1edad788"
+    },
+    {
+      "seed": 85003,
+      "policy": "diverse",
+      "loss": [
+        0.8040152788162231,
+        0.5419156551361084,
+        0.40100783109664917,
+        0.37711310386657715
+      ],
+      "parameters": 417352,
+      "checkpoint": "b677d3c22598d370ada15a8e3ba5d85c3b8d0c0138da99cbf3af1877df6ada7a",
+      "predictions": "ee43e93fe8b2b365800cac7a1c82408368670b45edac4fcae48d48f08bf795ca"
+    },
+    {
+      "seed": 85004,
+      "policy": "diverse",
+      "loss": [
+        0.813149094581604,
+        0.5506858825683594,
+        0.412020742893219,
+        0.39052313566207886
+      ],
+      "parameters": 417352,
+      "checkpoint": "ce0b022e5c3e4d38ebb298c0e22374d5416634aafba13a8e25bef200f8c63eca",
+      "predictions": "81776d369850e4642103749851d6f374006a1f5e88021d8cdf53d31069dd00ac"
+    },
+    {
+      "seed": 85004,
+      "policy": "fixed",
+      "loss": [
+        0.761412501335144,
+        0.282876193523407,
+        0.1236746534705162,
+        0.10111762583255768
+      ],
+      "parameters": 417352,
+      "checkpoint": "b6aa8d35ea80b37d2384868359ecaaf053406a26172af8d597ad6a1388cb2e6f",
+      "predictions": "90979e27210187df39c53918e0f88b2043decbea323a21df3a248fe23e4370ca"
+    }
+  ],
+  "elapsed": 122.7740188940661,
+  "peak_mib": 297.4521484375
+}

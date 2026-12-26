@@ -1,0 +1,104 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="544" viewBox="0 0 1000 544" font-family="DejaVu Sans, sans-serif">
+<title>Matched texture policies and held-out camera recovery</title>
+<rect width="1000" height="544" fill="#f7fafc"/>
+<text x="32" y="42" font-size="24" fill="#172f45" font-weight="700" text-anchor="start">Does training with more textures improve camera recovery?</text>
+<text x="32" y="72" font-size="15" fill="#455a70" font-weight="400" text-anchor="start">Four paired seeds   /   1,000 updates each   /   768 camera pairs per evaluation panel</text>
+<rect x="32" y="95" width="14" height="14" fill="#26599a"/>
+<text x="54" y="108" font-size="15" fill="#26599a" font-weight="600" text-anchor="start">One texture</text>
+<rect x="210" y="95" width="14" height="14" fill="#007364"/>
+<text x="232" y="108" font-size="15" fill="#007364" font-weight="600" text-anchor="start">Ten textures</text>
+<text x="962" y="108" font-size="15" fill="#455a70" font-weight="600" text-anchor="end">Stationary error  7.75°</text>
+<text x="32" y="157" font-size="19" fill="#172f45" font-weight="700" text-anchor="start">New textures, known layouts</text>
+<text x="32" y="188" font-size="14" fill="#455a70" font-weight="400" text-anchor="start">Seed</text>
+<text x="110" y="188" font-size="14" fill="#455a70" font-weight="400" text-anchor="start">Joint passes</text>
+<text x="362" y="188" font-size="14" fill="#455a70" font-weight="400" text-anchor="end">Error</text>
+<text x="466" y="188" font-size="14" fill="#455a70" font-weight="400" text-anchor="end">Pred. turn</text>
+<rect x="32" y="200" width="436" height="1" fill="#c9d5e2"/>
+<text x="32" y="231" font-size="14" fill="#172f45" font-weight="600" text-anchor="start">85001</text>
+<rect x="110" y="210" width="56.25" height="10" fill="#26599a"/>
+<text x="174.25" y="220" font-size="14" fill="#26599a" font-weight="700" text-anchor="start">3</text>
+<text x="362" y="220" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">9.58°</text>
+<text x="466" y="220" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">6.30°</text>
+<rect x="110" y="233" width="93.75" height="10" fill="#007364"/>
+<text x="211.75" y="243" font-size="14" fill="#007364" font-weight="700" text-anchor="start">5</text>
+<text x="362" y="243" font-size="14" fill="#007364" font-weight="600" text-anchor="end">8.25°</text>
+<text x="466" y="243" font-size="14" fill="#007364" font-weight="600" text-anchor="end">3.98°</text>
+<rect x="32" y="263" width="436" height="1" fill="#c9d5e2"/>
+<text x="32" y="294" font-size="14" fill="#172f45" font-weight="600" text-anchor="start">85002</text>
+<rect x="110" y="273" width="37.5" height="10" fill="#26599a"/>
+<text x="155.5" y="283" font-size="14" fill="#26599a" font-weight="700" text-anchor="start">2</text>
+<text x="362" y="283" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">9.84°</text>
+<text x="466" y="283" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">6.27°</text>
+<rect x="110" y="296" width="131.25" height="10" fill="#007364"/>
+<text x="249.25" y="306" font-size="14" fill="#007364" font-weight="700" text-anchor="start">7</text>
+<text x="362" y="306" font-size="14" fill="#007364" font-weight="600" text-anchor="end">8.29°</text>
+<text x="466" y="306" font-size="14" fill="#007364" font-weight="600" text-anchor="end">3.97°</text>
+<rect x="32" y="326" width="436" height="1" fill="#c9d5e2"/>
+<text x="32" y="357" font-size="14" fill="#172f45" font-weight="600" text-anchor="start">85003</text>
+<rect x="110" y="336" width="18.75" height="10" fill="#26599a"/>
+<text x="136.75" y="346" font-size="14" fill="#26599a" font-weight="700" text-anchor="start">1</text>
+<text x="362" y="346" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">9.63°</text>
+<text x="466" y="346" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">6.00°</text>
+<rect x="110" y="359" width="112.5" height="10" fill="#007364"/>
+<text x="230.5" y="369" font-size="14" fill="#007364" font-weight="700" text-anchor="start">6</text>
+<text x="362" y="369" font-size="14" fill="#007364" font-weight="600" text-anchor="end">8.29°</text>
+<text x="466" y="369" font-size="14" fill="#007364" font-weight="600" text-anchor="end">4.25°</text>
+<rect x="32" y="389" width="436" height="1" fill="#c9d5e2"/>
+<text x="32" y="420" font-size="14" fill="#172f45" font-weight="600" text-anchor="start">85004</text>
+<rect x="110" y="399" width="18.75" height="10" fill="#26599a"/>
+<text x="136.75" y="409" font-size="14" fill="#26599a" font-weight="700" text-anchor="start">1</text>
+<text x="362" y="409" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">9.57°</text>
+<text x="466" y="409" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">6.47°</text>
+<rect x="110" y="422" width="131.25" height="10" fill="#007364"/>
+<text x="249.25" y="432" font-size="14" fill="#007364" font-weight="700" text-anchor="start">7</text>
+<text x="362" y="432" font-size="14" fill="#007364" font-weight="600" text-anchor="end">8.22°</text>
+<text x="466" y="432" font-size="14" fill="#007364" font-weight="600" text-anchor="end">4.11°</text>
+<text x="522" y="157" font-size="19" fill="#172f45" font-weight="700" text-anchor="start">New textures, new layouts</text>
+<text x="522" y="188" font-size="14" fill="#455a70" font-weight="400" text-anchor="start">Seed</text>
+<text x="600" y="188" font-size="14" fill="#455a70" font-weight="400" text-anchor="start">Joint passes</text>
+<text x="852" y="188" font-size="14" fill="#455a70" font-weight="400" text-anchor="end">Error</text>
+<text x="956" y="188" font-size="14" fill="#455a70" font-weight="400" text-anchor="end">Pred. turn</text>
+<rect x="522" y="200" width="436" height="1" fill="#c9d5e2"/>
+<text x="522" y="231" font-size="14" fill="#172f45" font-weight="600" text-anchor="start">85001</text>
+<rect x="600" y="210" width="18.75" height="10" fill="#26599a"/>
+<text x="626.75" y="220" font-size="14" fill="#26599a" font-weight="700" text-anchor="start">1</text>
+<text x="852" y="220" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">9.88°</text>
+<text x="956" y="220" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">6.45°</text>
+<rect x="600" y="233" width="75.0" height="10" fill="#007364"/>
+<text x="683.0" y="243" font-size="14" fill="#007364" font-weight="700" text-anchor="start">4</text>
+<text x="852" y="243" font-size="14" fill="#007364" font-weight="600" text-anchor="end">8.22°</text>
+<text x="956" y="243" font-size="14" fill="#007364" font-weight="600" text-anchor="end">3.76°</text>
+<rect x="522" y="263" width="436" height="1" fill="#c9d5e2"/>
+<text x="522" y="294" font-size="14" fill="#172f45" font-weight="600" text-anchor="start">85002</text>
+<rect x="600" y="273" width="37.5" height="10" fill="#26599a"/>
+<text x="645.5" y="283" font-size="14" fill="#26599a" font-weight="700" text-anchor="start">2</text>
+<text x="852" y="283" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">9.42°</text>
+<text x="956" y="283" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">6.35°</text>
+<rect x="600" y="296" width="150.0" height="10" fill="#007364"/>
+<text x="758.0" y="306" font-size="14" fill="#007364" font-weight="700" text-anchor="start">8</text>
+<text x="852" y="306" font-size="14" fill="#007364" font-weight="600" text-anchor="end">8.29°</text>
+<text x="956" y="306" font-size="14" fill="#007364" font-weight="600" text-anchor="end">3.63°</text>
+<rect x="522" y="326" width="436" height="1" fill="#c9d5e2"/>
+<text x="522" y="357" font-size="14" fill="#172f45" font-weight="600" text-anchor="start">85003</text>
+<rect x="600" y="336" width="93.75" height="10" fill="#26599a"/>
+<text x="701.75" y="346" font-size="14" fill="#26599a" font-weight="700" text-anchor="start">5</text>
+<text x="852" y="346" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">9.43°</text>
+<text x="956" y="346" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">5.77°</text>
+<rect x="600" y="359" width="0.0" height="10" fill="#007364"/>
+<text x="608.0" y="369" font-size="14" fill="#007364" font-weight="700" text-anchor="start">0</text>
+<text x="852" y="369" font-size="14" fill="#007364" font-weight="600" text-anchor="end">8.21°</text>
+<text x="956" y="369" font-size="14" fill="#007364" font-weight="600" text-anchor="end">3.52°</text>
+<rect x="522" y="389" width="436" height="1" fill="#c9d5e2"/>
+<text x="522" y="420" font-size="14" fill="#172f45" font-weight="600" text-anchor="start">85004</text>
+<rect x="600" y="399" width="56.25" height="10" fill="#26599a"/>
+<text x="664.25" y="409" font-size="14" fill="#26599a" font-weight="700" text-anchor="start">3</text>
+<text x="852" y="409" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">9.33°</text>
+<text x="956" y="409" font-size="14" fill="#26599a" font-weight="600" text-anchor="end">5.92°</text>
+<rect x="600" y="422" width="75.0" height="10" fill="#007364"/>
+<text x="683.0" y="432" font-size="14" fill="#007364" font-weight="700" text-anchor="start">4</text>
+<text x="852" y="432" font-size="14" fill="#007364" font-weight="600" text-anchor="end">8.16°</text>
+<text x="956" y="432" font-size="14" fill="#007364" font-weight="600" text-anchor="end">3.67°</text>
+<rect x="32" y="458" width="930" height="1" fill="#c9d5e2"/>
+<text x="32" y="486" font-size="14" fill="#455a70" font-weight="400" text-anchor="start">Counts use a shared scale from 0 to 8. A pass requires ≤2° rotation and ≤15° direction error.</text>
+<text x="32" y="512" font-size="14" fill="#455a70" font-weight="400" text-anchor="start">Error and predicted turn are means over all supports. Lower error is better.</text>
+</svg>
