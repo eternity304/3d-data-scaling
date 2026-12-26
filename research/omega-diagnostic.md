@@ -1,6 +1,6 @@
 # Frozen VGGT-Ω correspondence and pose diagnostic
 
-26 December 2026. Preparation is CPU-only. A numerical forward pass with released weights is a separate future experiment. The question is whether reliable cameras and directly retrievable correspondence coexist in the released model on the [oracle panel](oracle-protocol.md). No inference about the effect of matching supervision follows from a comparison across models.
+26 December 2026. [Numerical results and offline replay](omega-results.md) are available for job 28569. The original protocol follows. The question is whether reliable cameras and directly retrievable correspondence coexist in the released model on the [oracle panel](oracle-protocol.md). No inference about the effect of matching supervision follows from a comparison across models.
 
 ## Inputs
 
@@ -27,7 +27,7 @@ The [archived design](omega-prepare-28531/design.json) pins the native files in 
 | Intact | 43.17% | 58.15% | 0.505 | 107.24 |
 | Swapped support textures | 0.46% | 1.77% | 0.018 | 178.64 |
 
-Averages weight layouts equally after pooling their queries. This checks the texture intervention. Numerical VGGT-Ω inference remains pending.
+Averages weight layouts equally after pooling their queries. This checks the texture intervention. The CPU preflight used no numerical VGGT-Ω predictions.
 
 The [frozen runner](../omega_pilot/omega_frozen.py) verifies the archived manifest, file hashes and checkpoint before inference. Use the [batch script](../scripts/omega-frozen.sbatch) from a clean checkout. To validate resources without a submission, run the following from the project root.
 
@@ -36,4 +36,4 @@ source scripts/cluster-env.sh
 sbatch --test-only --account=def-jacobson --output="$GEOMETRY_ROOT/logs/omega-frozen-%j.log" scripts/omega-frozen.sbatch 28531
 ```
 
-A future run would write per-clip totals, counts and pose errors to `runs/omega-frozen-<job>/diagnostic.npz`, plus `summary.json` and provenance. The three-minute cap limits exposure to 0.05 B200-hours. Verify the primary paired gap and the mixed-motion and pure-rotation results separately. If camera accuracy is strong despite weak retrieval, reconsider top-one matching as a proxy for camera learning. If the model fails on this renderer, investigate domain and calibration before drawing conclusions about the pilot.
+Each inference job writes per-clip totals, counts and pose errors to `runs/omega-frozen-<job>/diagnostic.npz`, plus `summary.json` and provenance. The three-minute cap limits exposure to 0.05 B200-hours. Verify the primary paired gap and the mixed-motion and pure-rotation results separately. If camera accuracy is strong despite weak retrieval, reconsider top-one matching as a proxy for camera learning. If the model fails on this renderer, investigate domain and calibration before drawing conclusions about the pilot.

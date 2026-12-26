@@ -1,0 +1,133 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1050" height="614" viewBox="0 0 1050 614" font-family="DejaVu Sans, sans-serif">
+<title>Patch retrieval and direct camera estimates on paired synthetic views</title>
+<rect width="100%" height="100%" fill="#f8fafc"/>
+<text x="32" y="41" font-size="23" fill="#142c40" font-weight="700" text-anchor="start">Frozen VGGT-Ω   /   What changes when support textures change?</text>
+<text x="32" y="68" font-size="15" fill="#475e70" font-weight="400" text-anchor="start">16 synthetic layouts   ·   80 four-view clips   ·   fixed geometry and anchor image</text>
+<text x="32" y="109" font-size="18" fill="#142c40" font-weight="700" text-anchor="start">Correct patch at rank one</text>
+<text x="32" y="133" font-size="13" fill="#475e70" font-weight="400" text-anchor="start">Shift ≥52 pixels  ·  676 candidates per support view</text>
+<text x="169.0" y="168" font-size="12" fill="#475e70" font-weight="400" text-anchor="middle">0%</text>
+<line x1="169.0" y1="179" x2="169.0" y2="525" stroke="#ccd8e2" stroke-width="1"/>
+<text x="271.5" y="168" font-size="12" fill="#475e70" font-weight="400" text-anchor="middle">50%</text>
+<line x1="271.5" y1="179" x2="271.5" y2="525" stroke="#ccd8e2" stroke-width="1"/>
+<text x="374.0" y="168" font-size="12" fill="#475e70" font-weight="400" text-anchor="middle">100%</text>
+<line x1="374.0" y1="179" x2="374.0" y2="525" stroke="#ccd8e2" stroke-width="1"/>
+<text x="443" y="168" font-size="13" fill="#006d65" font-weight="700" text-anchor="end">Intact</text>
+<text x="506" y="168" font-size="13" fill="#af421a" font-weight="700" text-anchor="end">Swap</text>
+<text x="32" y="201" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">RGB</text>
+<line x1="250.88670923672794" y1="191" x2="264.37035139813213" y2="191" stroke="#006d65" stroke-width="2"/>
+<circle cx="257.50774202407547" cy="191" r="4" fill="#006d65"/>
+<text x="443" y="201" font-size="14" fill="#006d65" font-weight="600" text-anchor="end">43.2</text>
+<line x1="169.7252713685235" y1="201" x2="170.1710529317729" y2="201" stroke="#af421a" stroke-width="2"/>
+<circle cx="169.9449413369327" cy="201" r="4" fill="#af421a"/>
+<text x="506" y="201" font-size="14" fill="#af421a" font-weight="600" text-anchor="end">0.5</text>
+<text x="32" y="235" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">DINO</text>
+<line x1="255.8847189386363" y1="225" x2="262.9282835554898" y2="225" stroke="#006d65" stroke-width="2"/>
+<circle cx="259.3316636336633" cy="225" r="4" fill="#006d65"/>
+<text x="443" y="235" font-size="14" fill="#006d65" font-weight="600" text-anchor="end">44.1</text>
+<line x1="178.9225032380026" y1="235" x2="180.94994372029763" y2="235" stroke="#af421a" stroke-width="2"/>
+<circle cx="179.92756765957898" cy="235" r="4" fill="#af421a"/>
+<text x="506" y="235" font-size="14" fill="#af421a" font-weight="600" text-anchor="end">5.3</text>
+<text x="32" y="269" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">Frame 4</text>
+<line x1="259.4688956269315" y1="259" x2="266.5342391879083" y2="259" stroke="#006d65" stroke-width="2"/>
+<circle cx="262.91144930943005" cy="259" r="4" fill="#006d65"/>
+<text x="443" y="269" font-size="14" fill="#006d65" font-weight="600" text-anchor="end">45.8</text>
+<line x1="177.9774171913611" y1="269" x2="179.77929910584774" y2="269" stroke="#af421a" stroke-width="2"/>
+<circle cx="178.9016750640597" cy="269" r="4" fill="#af421a"/>
+<text x="506" y="269" font-size="14" fill="#af421a" font-weight="600" text-anchor="end">4.8</text>
+<text x="32" y="303" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">Cross 4</text>
+<line x1="260.40174677926564" y1="293" x2="267.3012881124166" y2="293" stroke="#006d65" stroke-width="2"/>
+<circle cx="263.78846047314335" cy="293" r="4" fill="#006d65"/>
+<text x="443" y="303" font-size="14" fill="#006d65" font-weight="600" text-anchor="end">46.2</text>
+<line x1="178.2186150926479" y1="303" x2="180.14048065843556" y2="303" stroke="#af421a" stroke-width="2"/>
+<circle cx="179.1425075382486" cy="303" r="4" fill="#af421a"/>
+<text x="506" y="303" font-size="14" fill="#af421a" font-weight="600" text-anchor="end">4.9</text>
+<text x="32" y="337" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">Frame 11</text>
+<line x1="255.62324686485562" y1="327" x2="262.3763251910276" y2="327" stroke="#006d65" stroke-width="2"/>
+<circle cx="258.9429529099607" cy="327" r="4" fill="#006d65"/>
+<text x="443" y="337" font-size="14" fill="#006d65" font-weight="600" text-anchor="end">43.9</text>
+<line x1="177.74817288562107" y1="337" x2="179.67051748091865" y2="337" stroke="#af421a" stroke-width="2"/>
+<circle cx="178.69235054871322" cy="337" r="4" fill="#af421a"/>
+<text x="506" y="337" font-size="14" fill="#af421a" font-weight="600" text-anchor="end">4.7</text>
+<text x="32" y="371" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">Cross 11</text>
+<line x1="256.8817429436454" y1="361" x2="263.8269487543838" y2="361" stroke="#006d65" stroke-width="2"/>
+<circle cx="260.29096967085354" cy="361" r="4" fill="#006d65"/>
+<text x="443" y="371" font-size="14" fill="#006d65" font-weight="600" text-anchor="end">44.5</text>
+<line x1="176.77793051672447" y1="371" x2="178.46310160475397" y2="371" stroke="#af421a" stroke-width="2"/>
+<circle cx="177.59692982826004" cy="371" r="4" fill="#af421a"/>
+<text x="506" y="371" font-size="14" fill="#af421a" font-weight="600" text-anchor="end">4.2</text>
+<text x="32" y="405" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">Frame 17</text>
+<line x1="230.25746363055248" y1="395" x2="235.902089120183" y2="395" stroke="#006d65" stroke-width="2"/>
+<circle cx="233.06392690951725" cy="395" r="4" fill="#006d65"/>
+<text x="443" y="405" font-size="14" fill="#006d65" font-weight="600" text-anchor="end">31.3</text>
+<line x1="174.69946593211773" y1="405" x2="176.4282194229549" y2="405" stroke="#af421a" stroke-width="2"/>
+<circle cx="175.59131740242518" cy="405" r="4" fill="#af421a"/>
+<text x="506" y="405" font-size="14" fill="#af421a" font-weight="600" text-anchor="end">3.2</text>
+<text x="32" y="439" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">Cross 17</text>
+<line x1="223.1719372698717" y1="429" x2="228.68075563525534" y2="429" stroke="#006d65" stroke-width="2"/>
+<circle cx="225.91156662098535" cy="429" r="4" fill="#006d65"/>
+<text x="443" y="439" font-size="14" fill="#006d65" font-weight="600" text-anchor="end">27.8</text>
+<line x1="173.87139842223064" y1="439" x2="175.45286360067595" y2="439" stroke="#af421a" stroke-width="2"/>
+<circle cx="174.67999561656055" cy="439" r="4" fill="#af421a"/>
+<text x="506" y="439" font-size="14" fill="#af421a" font-weight="600" text-anchor="end">2.8</text>
+<text x="32" y="473" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">Frame 23</text>
+<line x1="207.38668683364196" y1="463" x2="213.41867588929912" y2="463" stroke="#006d65" stroke-width="2"/>
+<circle cx="210.3819885381795" cy="463" r="4" fill="#006d65"/>
+<text x="443" y="473" font-size="14" fill="#006d65" font-weight="600" text-anchor="end">20.2</text>
+<line x1="172.83386123251242" y1="473" x2="173.97133734008796" y2="473" stroke="#af421a" stroke-width="2"/>
+<circle cx="173.39976184160378" cy="473" r="4" fill="#af421a"/>
+<text x="506" y="473" font-size="14" fill="#af421a" font-weight="600" text-anchor="end">2.1</text>
+<text x="32" y="507" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">Cross 23</text>
+<line x1="208.44608465290764" y1="497" x2="214.57110811376617" y2="497" stroke="#006d65" stroke-width="2"/>
+<circle cx="211.49373473778962" cy="497" r="4" fill="#006d65"/>
+<text x="443" y="507" font-size="14" fill="#006d65" font-weight="600" text-anchor="end">20.7</text>
+<line x1="172.82940926991472" y1="507" x2="174.0629712596204" y2="507" stroke="#af421a" stroke-width="2"/>
+<circle cx="173.43204366785918" cy="507" r="4" fill="#af421a"/>
+<text x="506" y="507" font-size="14" fill="#af421a" font-weight="600" text-anchor="end">2.2</text>
+<text x="537" y="109" font-size="18" fill="#142c40" font-weight="700" text-anchor="start">Successful camera poses</text>
+<text x="537" y="133" font-size="13" fill="#475e70" font-weight="400" text-anchor="start">192 mixed-motion pairs  ·  48 pure rotations</text>
+<text x="674.0" y="168" font-size="12" fill="#475e70" font-weight="400" text-anchor="middle">0%</text>
+<line x1="674.0" y1="179" x2="674.0" y2="321" stroke="#ccd8e2" stroke-width="1"/>
+<text x="776.5" y="168" font-size="12" fill="#475e70" font-weight="400" text-anchor="middle">50%</text>
+<line x1="776.5" y1="179" x2="776.5" y2="321" stroke="#ccd8e2" stroke-width="1"/>
+<text x="879.0" y="168" font-size="12" fill="#475e70" font-weight="400" text-anchor="middle">100%</text>
+<line x1="879.0" y1="179" x2="879.0" y2="321" stroke="#ccd8e2" stroke-width="1"/>
+<text x="948" y="168" font-size="13" fill="#006d65" font-weight="700" text-anchor="end">Intact</text>
+<text x="1011" y="168" font-size="13" fill="#af421a" font-weight="700" text-anchor="end">Swap</text>
+<text x="537" y="201" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">All mixed</text>
+<line x1="729.5208333333334" y1="191" x2="758.3489583333334" y2="191" stroke="#006d65" stroke-width="2"/>
+<circle cx="743.4010416666666" cy="191" r="4" fill="#006d65"/>
+<text x="948" y="201" font-size="14" fill="#006d65" font-weight="600" text-anchor="end">33.9</text>
+<line x1="685.7447916666666" y1="201" x2="703.8958333333334" y2="201" stroke="#af421a" stroke-width="2"/>
+<circle cx="694.2864583333334" cy="201" r="4" fill="#af421a"/>
+<text x="1011" y="201" font-size="14" fill="#af421a" font-weight="600" text-anchor="end">9.9</text>
+<text x="537" y="235" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">Narrow</text>
+<line x1="708.1666666666666" y1="225" x2="742.3333333333334" y2="225" stroke="#006d65" stroke-width="2"/>
+<circle cx="725.25" cy="225" r="4" fill="#006d65"/>
+<text x="948" y="235" font-size="14" fill="#006d65" font-weight="600" text-anchor="end">25.0</text>
+<line x1="680.40625" y1="235" x2="701.7604166666666" y2="235" stroke="#af421a" stroke-width="2"/>
+<circle cx="691.0833333333334" cy="235" r="4" fill="#af421a"/>
+<text x="1011" y="235" font-size="14" fill="#af421a" font-weight="600" text-anchor="end">8.3</text>
+<text x="537" y="269" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">Wide</text>
+<line x1="744.46875" y1="259" x2="778.6354166666666" y2="259" stroke="#006d65" stroke-width="2"/>
+<circle cx="761.5520833333334" cy="259" r="4" fill="#006d65"/>
+<text x="948" y="269" font-size="14" fill="#006d65" font-weight="600" text-anchor="end">42.7</text>
+<line x1="684.6770833333334" y1="269" x2="710.3020833333334" y2="269" stroke="#af421a" stroke-width="2"/>
+<circle cx="697.4895833333334" cy="269" r="4" fill="#af421a"/>
+<text x="1011" y="269" font-size="14" fill="#af421a" font-weight="600" text-anchor="end">11.5</text>
+<text x="537" y="303" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">Pure rotation</text>
+<line x1="793.5833333333333" y1="293" x2="836.2916666666666" y2="293" stroke="#006d65" stroke-width="2"/>
+<circle cx="814.9375" cy="293" r="4" fill="#006d65"/>
+<text x="948" y="303" font-size="14" fill="#006d65" font-weight="600" text-anchor="end">68.8</text>
+<line x1="691.0833333333334" y1="303" x2="725.25" y2="303" stroke="#af421a" stroke-width="2"/>
+<circle cx="708.1666666666666" cy="303" r="4" fill="#af421a"/>
+<text x="1011" y="303" font-size="14" fill="#af421a" font-weight="600" text-anchor="end">16.7</text>
+<text x="674" y="367" font-size="15" fill="#142c40" font-weight="700" text-anchor="start">Success criteria</text>
+<text x="674" y="394" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">Rotation error ≤2° in every condition.</text>
+<text x="674" y="419" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">For mixed motion, translation direction</text>
+<text x="674" y="441" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">must also be within 15° of ground truth.</text>
+<text x="674" y="482" font-size="14" fill="#475e70" font-weight="400" text-anchor="start">Narrow and wide refer to the two</text>
+<text x="674" y="504" font-size="14" fill="#475e70" font-weight="400" text-anchor="start">nominal baselines, 0.16 and 0.72.</text>
+<line x1="32" y1="543" x2="1011" y2="543" stroke="#ccd8e2" stroke-width="1"/>
+<text x="32" y="571" font-size="14" fill="#142c40" font-weight="400" text-anchor="start">Dots show means in percent. Lines show 95% bootstrap intervals across layouts, stratified by travel axis.</text>
+<text x="32" y="594" font-size="14" fill="#475e70" font-weight="400" text-anchor="start">Swap changes support textures only. The model predicts cameras directly from all four views.</text>
+</svg>
