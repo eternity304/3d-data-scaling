@@ -90,3 +90,7 @@ The offline audit found exactly two complementary arms balanced in every batch a
 Submitted 28355 from 120bf76. See scratch logs/balanced-28355.log and runs/balanced-28355 before considering any rerun.
 
 Job 28355 finished successfully. Immediately before submission RawUsage was 3799879. After completion it was 6163653. User FairShare read 0.231788 at both snapshots. The scheduler charged 21300 × 111 = 2364300 weighted seconds before decay. Cumulative project wall allocation including the failed pilot is 290 B200-seconds. No repeat GPU job needed. The CPU-only replays, cross-query controls and float64 checks are linked from the results.
+
+## Prospective scoring study · 2026-12-25
+
+[Locked protocol](research/regime-protocol.md). Fresh pools 10–17 with paired scoring and evaluation observations. 384 archived scores matched exactly. Plan one GPU job to cache features for CPU-only decisions. User FairShare 0.225166 at 22:37 EST, no user jobs running.
