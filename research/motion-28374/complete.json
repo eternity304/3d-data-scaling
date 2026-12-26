@@ -1,0 +1,1 @@
+{"job": "28374", "model": "vggt_omega_1b_416_reproduce.pt", "size": 416, "seed": 530, "torch": "2.10.0", "elapsed": 89.099695550045, "device": "NVIDIA B200", "peak_mib": 5765.65234375}

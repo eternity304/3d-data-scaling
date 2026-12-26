@@ -6,11 +6,13 @@ Last checked 2026-12-25, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 **Standing user preference, 2026-12-25.** Use shared compute sparingly. Start the next step with offline analysis and CPU tests of balanced assignments. Reuse cached inputs when available. Use the fair-share accounting notes below to plan and track any necessary GPU work. The historical 20,000-hour estimate is not a spending target.
 
-**Latest study complete.** See the [results](research/regime-results.md) and [protocol](research/regime-protocol.md). Job 28370 ran from ea7de73. All eight fresh pools passed feature verification. The [replay guide](research/regime-replay.md) uses private scratch runs/regimes-28370. Never commit model features, projection weights or credentials.
+**Motion study complete.** [Results and reproduction](research/motion-results.md) and [protocol](research/motion-protocol.md). GPU extraction 1613ce4, job 28374, CPU replay f471a1a. Matching the scoring direction saved a corrected 0.000565° across synthetic pools (8/8 positive). The corrected real control split 4/8 on one clip. The post hoc camera swap favored the evaluation path in all six redirected pools. Restrict interpretation to four AdamW steps on the final rotation layer.
+
+**Next action.** Lock a CPU-only test of mixed evaluation directions using the existing private caches. See the end of the results. No further GPU allocation needed for this test.
+
+**Previous baseline study.** See the [results](research/regime-results.md) and [protocol](research/regime-protocol.md). Job 28370 ran from ea7de73. All eight fresh pools passed feature verification. The [replay guide](research/regime-replay.md) uses private scratch runs/regimes-28370. Never commit model features, projection weights or credentials.
 
 Matching saved 0.000022° over always-wide, with wins in 3/8 pools (sign p = 0.727). No directional recommendation. The training-only rule had the lowest average excess error. Equal-budget results are exploratory. Training target gradients were nearly parallel (mean pairwise cosine 0.99906). Limit claims to the last rotation layer.
-
-**Next action.** Run the [motion diagnostic](research/motion-protocol.md) after Slurm dry run. CPU geometry, original RGB hash (seed 11100, narrow), eight ETH3D windows and six changed group loaders checked. Private archive in scratch datasets/eth3d. Reuse runs/regimes-28370. Initial live FairShare 0.221854, no running jobs. Budget one capped extraction, then CPU replay.
 
 **Earlier balanced experiment.** See [results](research/balanced-results.md). Scratch runs/balanced-28355 is retained for development. Its exploratory cross-over motivated the latest study.
 
@@ -100,3 +102,9 @@ Job 28355 finished successfully. Immediately before submission RawUsage was 3799
 Submitted job 28370 from ea7de73. Check scratch logs/regimes-28370.log and runs/regimes-28370 before considering any further allocation.
 
 Job 28370 completed. Slurm measured 126 seconds at billing=21300 (2,683,800 weighted seconds before decay). FairShare read 0.225166 before and 0.221854 after, with RawUsage 6141446 and 8821156 respectively. Rank also changes with other users. Total project allocation is 416 B200-seconds (0.1156 GPU-hours), including the failed pilot. Independent NumPy cost checks and byte-identical CPU replay passed. Post hoc controls used no additional GPU allocation. No current jobs.
+
+## Motion diagnostic · 2026-12-25
+
+Extracted 288 redirected synthetic tuples and eight real windows. Original narrow RGB seed 11100 reproduced exactly. ETH3D archive in scratch datasets/eth3d/cables_2_mono.zip. See [data attribution, license and preprocessing](research/motion-protocol.md) before reuse. Keep the archive, model features and weights private. Reuse scratch runs/regimes-28370, runs/motion-28374 and runs/motion-replay.hi19pjs6. Synthetic input pairs, camera inversions, pose interpolation, anchor hashes, archived forecasts and precision checks passed. One B200 job completed with no retries.
+
+Preflight RawUsage 8810549 and FairShare 0.221854. At 22:55 EST RawUsage was 10833664 and FairShare 0.221854. No jobs left in the user queue. Job 28374 charged 21300 × 95 = 2023500 weighted seconds before decay (0.02639 B200-hours). Cumulative cost including the earlier failed pilot is 511 B200-seconds or 0.14194 GPU-hours. The unchanged rank at this snapshot does not imply zero impact. Scheduler commands need cluster network access. A sandboxed squeue timed out and succeeded with cluster access.
