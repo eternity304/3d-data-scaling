@@ -1,5 +1,6 @@
 """Counterfactual paths with a common anchor and independent surface appearance."""
 
+from collections.abc import Callable
 from dataclasses import dataclass
 from itertools import product
 
@@ -8,7 +9,7 @@ import torch
 
 from .pretrain_data import PATCH, SCALE, SIDE
 from .pretrain_model import Geometry
-from .scene import CameraPath, overlap, render
+from .scene import CameraPath, SceneViews, overlap, render
 
 SEEDS = tuple(range(750000, 750032))
 BASELINES = (.16, .72)
@@ -36,7 +37,9 @@ class Panel:
                                                   y.depth[sl], y.focal[sl])
 
 
-def panel(seeds=SEEDS) -> Panel:
+def panel(seeds=SEEDS, *,
+          on_geometry: Callable[[SceneViews, np.ndarray], None] | None = None) -> Panel:
+    """Optionally inspect full geometry once per path before discarding dense depths."""
     images, poses, depths, focals, visibility, axis, steps, manifest = ([] for _ in range(8))
     for seed in seeds:
         dim = seed % 2
@@ -61,6 +64,8 @@ def panel(seeds=SEEDS) -> Panel:
                     raise ValueError("invalid texture intervention")
                 visibility.append(visibility[-1])
             else:
+                if on_geometry is not None:
+                    on_geometry(views, order)
                 visibility.append(overlap(views))
             images.append(rgb)
             depths.append(sample)
