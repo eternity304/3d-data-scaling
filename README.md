@@ -8,7 +8,11 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
-## Current evidence from the LLM attribution benchmark
+## Stage 2 · Training order sensitivity
+
+The [order diagnosis](research/order-results.md) traces most of the order-dependent change in removal effects to epoch one. Early and later contributions oppose each other, and AdamW's adaptive scaling strongly affects the resulting ranking. [Reproduce the analysis](research/order-replay.md) from archived measurements. A single-run ranking is still unsuitable for future data selection.
+
+## Evidence from the LLM attribution benchmark
 
 Start with the [results and decision](research/tda-results.md), [protocol](research/tda-protocol.md) and [replication](research/tda-repeat.md). We verified five published GPT-2 statistics against EleutherAI's released measurements. On VGGT-Ω the same-order removal ranking was strong, but it did not transfer reliably to other training orders. Keep large-scale data selection on hold.
 
