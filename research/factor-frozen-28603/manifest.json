@@ -1,0 +1,16 @@
+{
+  "source": "factor-prepare-28601",
+  "cache": "3430aadb14d17e463183de4dd5c1af0c9d64b97b26fffd6a8b4054a591398e0f",
+  "checkpoint": "e900833330eb0e570e10543e6108d0dd704fa7c8dbc32738a645987875298896",
+  "seed": 530,
+  "modes": [
+    "intact",
+    "swap"
+  ],
+  "sha256": "1086a4c006c6415da4614643c94011d24a95abc248bf8c9088f3ad95303dc14f",
+  "torch": "2.10.0",
+  "gpu": "NVIDIA B200",
+  "cuda": "12.9",
+  "elapsed": 89.42220853595063,
+  "peak_mib": 4816.53076171875
+}

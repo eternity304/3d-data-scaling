@@ -8,9 +8,13 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Controlled camera diagnostic
+
+[Results and reproduction](research/factor-results.md) and [paired contrasts](research/factor-frozen-28603/contrasts.svg). Larger turns increased rotation error by 1.51° and longer focal length reduced it by 1.31°. Reversing the turn relative to travel changed translation-direction accuracy by 45 percentage points.
+
 ## Frozen VGGT-Ω diagnostic
 
-[Results](research/omega-results.md) and [paired figure](research/omega-frozen-28569/diagnostic.svg). The released checkpoint recovered 65/192 mixed-motion poses with intact textures and 19/192 with swapped support textures. Rotation alone accounted for 101 of the 127 intact failures. The next check separates turn magnitude from direction.
+[Results](research/omega-results.md) and [paired figure](research/omega-frozen-28569/diagnostic.svg). The released checkpoint recovered 65/192 mixed-motion poses with intact textures and 19/192 with swapped support textures. Rotation alone accounted for 101 of the 127 intact failures.
 
 ## Oracle camera reconstruction
 

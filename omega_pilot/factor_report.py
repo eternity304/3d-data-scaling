@@ -26,6 +26,21 @@ def recover_points(depth, pose, focal):
     return Pairs(ids, xyz, uv, support, focal)
 
 
+def center_angles(predicted, truth):
+    """Travel directions from camera centers, expressed in each anchor frame."""
+    def vectors(poses):
+        r, t = poses[..., :3], poses[..., 3:]
+        centers = -(r.swapaxes(-1, -2) @ t)
+        offsets = centers[..., 1:, :, :] - centers[..., :1, :, :]
+        return (r[..., :1, :, :] @ offsets)[..., 0]
+
+    a, b = vectors(predicted), vectors(truth)
+    magnitude = np.linalg.norm(a, axis=-1)*np.linalg.norm(b, axis=-1)
+    cosine = np.divide((a*b).sum(-1), magnitude,
+                       out=np.full_like(magnitude, np.nan), where=magnitude > 1e-12)
+    return np.rad2deg(np.arccos(np.clip(cosine, -1, 1)))
+
+
 def readouts(folder: Path):
     meta = json.loads((folder/"manifest.json").read_text())
     source = folder.parent/meta["source"]
@@ -56,11 +71,13 @@ def readouts(folder: Path):
                 calibrated = errors(estimate(pairs, f[0], f[j]), t)
                 rows.append([r, d, gain, degrees(t[:, :3]), *calibrated])
     shape = (len(SEEDS), len(CONDITIONS), 2)
-    return np.asarray(rows).reshape(*shape, 3, 7), focal.reshape(*shape, 4, 2)
+    centers = center_angles(poses, bank["poses"][:, None]).reshape(*shape, 3)
+    scores = np.asarray(rows).reshape(*shape, 3, 7)
+    return np.concatenate((scores, centers[..., None]), axis=-1), focal.reshape(*shape, 4, 2)
 
 
 def describe(scores, lenses, mask, mode):
-    r, d, gain, identity, cr, cd, cg = np.moveaxis(scores[:, mask, mode], -1, 0)
+    r, d, gain, identity, cr, cd, cg, center = np.moveaxis(scores[:, mask, mode], -1, 0)
     b, _, _, ratio = np.asarray(CONDITIONS)[mask].T
     moving = np.broadcast_to(b[None, :, None] > 0, r.shape)
     f = lenses[:, mask, mode]
@@ -73,6 +90,7 @@ def describe(scores, lenses, mask, mode):
                 rotation_pass=int((r <= 2).sum()), joint=int(passed.sum()),
                 moving=int(moving.sum()), direction_pass=int((d[moving] <= 15).sum()),
                 undefined=int((~np.isfinite(d[moving])).sum()),
+                center_pass=int((center[moving] <= 15).sum()),
                 focal_ratio=float(f.mean()/SIZE), focal_bias=float(bias.mean()),
                 focal_mape=float(np.abs(bias).mean()), solver_pass=int(check.sum()),
                 solver_missing=int((~valid).sum()),
@@ -111,7 +129,14 @@ def report(scores, lenses):
                     cells=[dict(condition=row, **describe(scores, lenses, np.arange(len(b)) == i, mode))
                            for i, row in enumerate(CONDITIONS)])
 
-    return dict(intact=compare(0), swap=compare(1),
+    # Secondary sign contrasts and independent camera-center convention.
+    sign_pair = ((sign > 0) & (b > 0), (sign < 0) & (b > 0))
+    checks = {}
+    for i, key in ((1, "translation"), (7, "center")):
+        angles = scores[:, :, 0, :, i]
+        checks[key] = change((angles <= 15).astype(float), sign_pair)
+    checks["lens_response"] = change(lenses[:, :, 0].mean(-1)/SIZE, factors["lens"])
+    return dict(intact=compare(0), swap=compare(1), secondary=checks,
                 rotation_swap_minus_intact=summarize(scores[:, :, 1, :, 0]-scores[:, :, 0, :, 0], draws))
 
 

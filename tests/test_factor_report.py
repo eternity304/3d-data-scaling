@@ -3,7 +3,7 @@ import unittest
 import numpy as np
 
 from omega_pilot.factor_panel import CONDITIONS, SEEDS, SIZE
-from omega_pilot.factor_report import recover_points, report
+from omega_pilot.factor_report import center_angles, recover_points, report
 from omega_pilot.oracle_geometry import visible_pairs
 from omega_pilot.scene import render
 
@@ -18,9 +18,18 @@ class FactorReportTests(unittest.TestCase):
         np.testing.assert_allclose(replay.xyz, pairs.xyz)
         np.testing.assert_allclose(replay.support, pairs.support)
 
+    def test_center_convention(self):
+        from omega_pilot.scene import pose
+
+        truth = np.stack([pose(0, 0), pose(.16, .145), pose(-.16, -.145)])
+        alt = np.stack([pose(0, 0), pose(.16, -.145), pose(.16, -.145)])
+        change = np.eye(4)
+        change[:3] = pose(.3, .5)
+        np.testing.assert_allclose(center_angles(alt @ change, truth), [0, 180], atol=1e-5)
+
     def test_factor_isolation(self):
         shape = (len(SEEDS), len(CONDITIONS), 2)
-        scores = np.ones((*shape, 3, 7))
+        scores = np.ones((*shape, 3, 8))
         b, m, s, f = np.asarray(CONDITIONS).T
         scores[..., 0] = (b+2*m+.5*s+f)[None, :, None, None]
         scores[:, :, 1, :, 0] += 2

@@ -1,0 +1,2718 @@
+{
+  "intact": {
+    "contrasts": {
+      "magnitude": {
+        "rotation": {
+          "mean": 1.5105392913443116,
+          "low": 1.3242433051480766,
+          "high": 1.7172001033792297
+        },
+        "gain": {
+          "mean": -0.06172994493707458,
+          "low": -0.12053068299732886,
+          "high": -0.002800343234508232
+        },
+        "fractional": {
+          "mean": -0.4120114035837377,
+          "low": -0.4938572811914441,
+          "high": -0.3368510626102703
+        }
+      },
+      "sign": {
+        "rotation": {
+          "mean": -0.14870006051651136,
+          "low": -0.34319272939775747,
+          "high": 0.06980999573059615
+        },
+        "gain": {
+          "mean": -0.5067809732142362,
+          "low": -0.6500099442259871,
+          "high": -0.3791805452111065
+        },
+        "fractional": {
+          "mean": -0.09413611887892614,
+          "low": -0.14482121798680392,
+          "high": -0.03861392736728853
+        }
+      },
+      "baseline": {
+        "rotation": {
+          "mean": 0.39555347381851585,
+          "low": 0.12230913972094377,
+          "high": 0.7006676995485643
+        },
+        "gain": {
+          "mean": -0.24515035897794257,
+          "low": -0.3137905190153722,
+          "high": -0.17655545164147032
+        },
+        "fractional": {
+          "mean": 0.10296382732827608,
+          "low": 0.019828721744425813,
+          "high": 0.20083609126428006
+        }
+      },
+      "lens": {
+        "rotation": {
+          "mean": -1.3076252120970722,
+          "low": -1.4336507047135367,
+          "high": -1.1874342264382816
+        },
+        "gain": {
+          "mean": -0.31381651117589826,
+          "low": -0.3616404927192611,
+          "high": -0.2660382243096765
+        },
+        "fractional": {
+          "mean": -0.3088535950205587,
+          "low": -0.34711786312754334,
+          "high": -0.26744222364882264
+        }
+      },
+      "narrow_zero": {
+        "rotation": {
+          "mean": 1.264867368771833,
+          "low": 1.0683844276180667,
+          "high": 1.4222064378481905
+        },
+        "gain": {
+          "mean": 0.1847395121285833,
+          "low": 0.11553165630314471,
+          "high": 0.25329258602869814
+        },
+        "fractional": {
+          "mean": 0.3223341361621024,
+          "low": 0.26105803909218234,
+          "high": 0.37189087820816974
+        }
+      },
+      "wide_zero": {
+        "rotation": {
+          "mean": 1.660420842590349,
+          "low": 1.2892963171670122,
+          "high": 2.0521271420795952
+        },
+        "gain": {
+          "mean": -0.06041084684935927,
+          "low": -0.10792710114293695,
+          "high": -0.010216243451786804
+        },
+        "fractional": {
+          "mean": 0.42529796349037846,
+          "low": 0.3145546288783524,
+          "high": 0.5460021009322412
+        }
+      },
+      "pure_sign": {
+        "rotation": {
+          "mean": -0.02029529403232601,
+          "low": -0.06884900837316625,
+          "high": 0.029702176706241347
+        },
+        "gain": {
+          "mean": 0.013597549132254833,
+          "low": -0.008033294026835827,
+          "high": 0.03730785781998595
+        },
+        "fractional": {
+          "mean": 0.00819150610209098,
+          "low": -0.009231712246528927,
+          "high": 0.02745098591906662
+        }
+      },
+      "pure_magnitude": {
+        "rotation": {
+          "mean": 0.8240032844581031,
+          "low": 0.7259937782708301,
+          "high": 0.9225428919076979
+        },
+        "gain": {
+          "mean": -0.23945370516955294,
+          "low": -0.2730966280379151,
+          "high": -0.20610398036799438
+        },
+        "fractional": {
+          "mean": -0.257576889560994,
+          "low": -0.29016417210885664,
+          "high": -0.2250797630726047
+        }
+      },
+      "pure_lens": {
+        "rotation": {
+          "mean": -1.1296592856693497,
+          "low": -1.247019016016595,
+          "high": -1.0154905157576124
+        },
+        "gain": {
+          "mean": -0.3020611501476562,
+          "low": -0.34495040750094424,
+          "high": -0.2580415921221039
+        },
+        "fractional": {
+          "mean": -0.2850900321947202,
+          "low": -0.32383940586039867,
+          "high": -0.2469035136975001
+        }
+      },
+      "narrow_sign": {
+        "rotation": {
+          "mean": -0.25623516120809686,
+          "low": -0.5775092290025703,
+          "high": 0.1035803652612003
+        },
+        "gain": {
+          "mean": -0.4811366516434744,
+          "low": -0.6751959691365301,
+          "high": -0.2934913901721568
+        },
+        "fractional": {
+          "mean": -0.18708719966021087,
+          "low": -0.28080314478264534,
+          "high": -0.08656354302288019
+        }
+      },
+      "narrow_magnitude": {
+        "rotation": {
+          "mean": 1.7639099000796246,
+          "low": 1.4987602932546549,
+          "high": 2.048462019981487
+        },
+        "gain": {
+          "mean": -0.16053989219746356,
+          "low": -0.27069095999963344,
+          "high": -0.05279017377149295
+        },
+        "fractional": {
+          "mean": -0.44314333192741623,
+          "low": -0.5366670915276692,
+          "high": -0.3459713870246478
+        }
+      },
+      "narrow_lens": {
+        "rotation": {
+          "mean": -1.139731097962224,
+          "low": -1.3501684649359402,
+          "high": -0.9373237186881709
+        },
+        "gain": {
+          "mean": -0.3060628979027835,
+          "low": -0.43706725622796905,
+          "high": -0.17360821682275587
+        },
+        "fractional": {
+          "mean": -0.2941423113550815,
+          "low": -0.38451674507001776,
+          "high": -0.20664229104122095
+        }
+      },
+      "wide_sign": {
+        "rotation": {
+          "mean": -0.1695697263091111,
+          "low": -0.5468313378398877,
+          "high": 0.18988817456739934
+        },
+        "gain": {
+          "mean": -1.052803817131489,
+          "low": -1.3298242100664595,
+          "high": -0.8023477432968049
+        },
+        "fractional": {
+          "mean": -0.10351266307865861,
+          "low": -0.18907181525879999,
+          "high": -0.015749160049868205
+        }
+      },
+      "wide_magnitude": {
+        "rotation": {
+          "mean": 1.9437046894952072,
+          "low": 1.590482579756182,
+          "high": 2.3042756929237047
+        },
+        "gain": {
+          "mean": 0.21480376255579275,
+          "low": 0.09800292228866626,
+          "high": 0.3476491926045913
+        },
+        "fractional": {
+          "mean": -0.5353139892628028,
+          "low": -0.7020289986005869,
+          "high": -0.3936192716128602
+        }
+      },
+      "wide_lens": {
+        "rotation": {
+          "mean": -1.6534852526596426,
+          "low": -2.1293384042496677,
+          "high": -1.218972080725059
+        },
+        "gain": {
+          "mean": -0.3333254854772549,
+          "low": -0.41222860820011425,
+          "high": -0.25794624595514626
+        },
+        "fractional": {
+          "mean": -0.3473284415118744,
+          "low": -0.48096424283152345,
+          "high": -0.20455191981506843
+        }
+      }
+    },
+    "groups": {
+      "all": {
+        "n": 1152,
+        "rotation": 2.275417614182127,
+        "identity": 4.812845479098915,
+        "fractional": 0.6037068079430432,
+        "gain": 1.3826744878186767,
+        "rotation_pass": 640,
+        "joint": 585,
+        "moving": 768,
+        "direction_pass": 594,
+        "undefined": 0,
+        "center_pass": 594,
+        "focal_ratio": 1.5406775328641136,
+        "focal_bias": 0.5415287866220141,
+        "focal_mape": 0.5423409501825778,
+        "solver_pass": 877,
+        "solver_missing": 0,
+        "solver_rotation": 1.1189500534692511,
+        "solver_gain": 0.7356396468688615
+      },
+      "moving": {
+        "n": 768,
+        "rotation": 2.7629656494091575,
+        "identity": 4.8128454790989155,
+        "fractional": 0.7283121578851232,
+        "gain": 1.4033959320318807,
+        "rotation_pass": 329,
+        "joint": 274,
+        "moving": 768,
+        "direction_pass": 594,
+        "undefined": 0,
+        "center_pass": 594,
+        "focal_ratio": 1.6266803577399025,
+        "focal_bias": 0.6310673173401804,
+        "focal_mape": 0.6322855626810259,
+        "solver_pass": 520,
+        "solver_missing": 0,
+        "solver_rotation": 1.2594173432157638,
+        "solver_gain": 0.7052632827426907
+      },
+      "pure": {
+        "n": 384,
+        "rotation": 1.3003215437280664,
+        "identity": 4.8128454790989155,
+        "fractional": 0.3544961080588829,
+        "gain": 1.3412315993922685,
+        "rotation_pass": 311,
+        "joint": 311,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.368671883112536,
+        "focal_bias": 0.3624517251856817,
+        "focal_mape": 0.3624517251856817,
+        "solver_pass": 357,
+        "solver_missing": 0,
+        "solver_rotation": 0.8380154739762267,
+        "solver_gain": 0.7963923751212031
+      },
+      "narrow": {
+        "n": 384,
+        "rotation": 2.5651889124998997,
+        "identity": 4.8128454790989155,
+        "fractional": 0.6768302442209851,
+        "gain": 1.525971111520852,
+        "rotation_pass": 165,
+        "joint": 119,
+        "moving": 384,
+        "direction_pass": 254,
+        "undefined": 0,
+        "center_pass": 254,
+        "focal_ratio": 1.6079247452748509,
+        "focal_bias": 0.6005703251911426,
+        "focal_mape": 0.6015761752548273,
+        "solver_pass": 217,
+        "solver_missing": 0,
+        "solver_rotation": 1.3015896435064123,
+        "solver_gain": 0.7017053579176528
+      },
+      "wide": {
+        "n": 384,
+        "rotation": 2.9607423863184157,
+        "identity": 4.8128454790989155,
+        "fractional": 0.7797940715492614,
+        "gain": 1.2808207525429094,
+        "rotation_pass": 164,
+        "joint": 155,
+        "moving": 384,
+        "direction_pass": 340,
+        "undefined": 0,
+        "center_pass": 340,
+        "focal_ratio": 1.645435970204954,
+        "focal_bias": 0.6615643094892181,
+        "focal_mape": 0.6629949501072244,
+        "solver_pass": 303,
+        "solver_missing": 0,
+        "solver_rotation": 1.2172450429251154,
+        "solver_gain": 0.7088212075677287
+      },
+      "small": {
+        "n": 576,
+        "rotation": 1.5201479685099715,
+        "identity": 1.871662130760689,
+        "fractional": 0.809712509734912,
+        "gain": 1.4135394602872138,
+        "rotation_pass": 429,
+        "joint": 388,
+        "moving": 384,
+        "direction_pass": 330,
+        "undefined": 0,
+        "center_pass": 329,
+        "focal_ratio": 1.717563759917632,
+        "focal_bias": 0.7273774977011139,
+        "focal_mape": 0.7274155216595902,
+        "solver_pass": 522,
+        "solver_missing": 0,
+        "solver_rotation": 0.6178708503201733,
+        "solver_gain": 0.6745941581488872
+      },
+      "large": {
+        "n": 576,
+        "rotation": 3.0306872598542833,
+        "identity": 7.754028827437139,
+        "fractional": 0.3977011061511744,
+        "gain": 1.3518095153501393,
+        "rotation_pass": 211,
+        "joint": 197,
+        "moving": 384,
+        "direction_pass": 264,
+        "undefined": 0,
+        "center_pass": 265,
+        "focal_ratio": 1.363791305810595,
+        "focal_bias": 0.3556800755429143,
+        "focal_mape": 0.3572663787055655,
+        "solver_pass": 355,
+        "solver_missing": 0,
+        "solver_rotation": 1.6200292566183296,
+        "solver_gain": 0.7966851355888358
+      },
+      "positive": {
+        "n": 576,
+        "rotation": 2.201067583923871,
+        "identity": 4.812845479098915,
+        "fractional": 0.5566387485035801,
+        "gain": 1.1292840012115581,
+        "rotation_pass": 351,
+        "joint": 296,
+        "moving": 384,
+        "direction_pass": 210,
+        "undefined": 0,
+        "center_pass": 210,
+        "focal_ratio": 1.4502100422978401,
+        "focal_bias": 0.45586187789725147,
+        "focal_mape": 0.45748620501837883,
+        "solver_pass": 452,
+        "solver_missing": 0,
+        "solver_rotation": 1.0103246366056737,
+        "solver_gain": 0.768998882195244
+      },
+      "negative": {
+        "n": 576,
+        "rotation": 2.3497676444403828,
+        "identity": 4.812845479098915,
+        "fractional": 0.6507748673825062,
+        "gain": 1.6360649744257947,
+        "rotation_pass": 289,
+        "joint": 289,
+        "moving": 384,
+        "direction_pass": 384,
+        "undefined": 0,
+        "center_pass": 384,
+        "focal_ratio": 1.6311450234303873,
+        "focal_bias": 0.6271956953467767,
+        "focal_mape": 0.6271956953467767,
+        "solver_pass": 425,
+        "solver_missing": 0,
+        "solver_rotation": 1.2275754703328292,
+        "solver_gain": 0.702280411542479
+      },
+      "short": {
+        "n": 576,
+        "rotation": 2.9292302202306635,
+        "identity": 4.812845479098915,
+        "fractional": 0.7581336054533225,
+        "gain": 1.5395827434066254,
+        "rotation_pass": 226,
+        "joint": 200,
+        "moving": 384,
+        "direction_pass": 267,
+        "undefined": 0,
+        "center_pass": 267,
+        "focal_ratio": 1.5016197681140442,
+        "focal_bias": 0.7666114918988756,
+        "focal_mape": 0.7666114918988756,
+        "solver_pass": 371,
+        "solver_missing": 0,
+        "solver_rotation": 1.4517663334034754,
+        "solver_gain": 0.6576056972816713
+      },
+      "long": {
+        "n": 576,
+        "rotation": 1.621605008133591,
+        "identity": 4.812845479098915,
+        "fractional": 0.4492800104327639,
+        "gain": 1.2257662322307274,
+        "rotation_pass": 414,
+        "joint": 385,
+        "moving": 384,
+        "direction_pass": 327,
+        "undefined": 0,
+        "center_pass": 327,
+        "focal_ratio": 1.5797352976141832,
+        "focal_bias": 0.3164460813451527,
+        "focal_mape": 0.31807040846628004,
+        "solver_pass": 506,
+        "solver_missing": 0,
+        "solver_rotation": 0.7861337735350276,
+        "solver_gain": 0.8136735964560519
+      },
+      "pure_small": {
+        "n": 192,
+        "rotation": 0.888319901499015,
+        "identity": 1.8716621307606893,
+        "fractional": 0.4832845528393799,
+        "gain": 1.4609584519770449,
+        "rotation_pass": 186,
+        "joint": 186,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.4866173952244794,
+        "focal_bias": 0.4867305976997494,
+        "focal_mape": 0.4867305976997494,
+        "solver_pass": 192,
+        "solver_missing": 0,
+        "solver_rotation": 0.4847321907426059,
+        "solver_gain": 0.7428166826872301
+      },
+      "pure_large": {
+        "n": 192,
+        "rotation": 1.712323185957118,
+        "identity": 7.754028827437142,
+        "fractional": 0.2257076632783859,
+        "gain": 1.221504746807492,
+        "rotation_pass": 125,
+        "joint": 125,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.2507263710005925,
+        "focal_bias": 0.23817285267161398,
+        "focal_mape": 0.23817285267161398,
+        "solver_pass": 165,
+        "solver_missing": 0,
+        "solver_rotation": 1.1912987572098475,
+        "solver_gain": 0.8499680675551763
+      },
+      "pure_positive": {
+        "n": 192,
+        "rotation": 1.2901738967119034,
+        "identity": 4.8128454790989155,
+        "fractional": 0.3585918611099284,
+        "gain": 1.348030373958396,
+        "rotation_pass": 155,
+        "joint": 155,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.3786628466959183,
+        "focal_bias": 0.3729424013153596,
+        "focal_mape": 0.3729424013153596,
+        "solver_pass": 178,
+        "solver_missing": 0,
+        "solver_rotation": 0.8484308861776862,
+        "solver_gain": 0.7919684994603338
+      },
+      "pure_negative": {
+        "n": 192,
+        "rotation": 1.3104691907442296,
+        "identity": 4.8128454790989155,
+        "fractional": 0.3504003550078374,
+        "gain": 1.334432824826141,
+        "rotation_pass": 156,
+        "joint": 156,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.3586809195291538,
+        "focal_bias": 0.3519610490560038,
+        "focal_mape": 0.3519610490560038,
+        "solver_pass": 179,
+        "solver_missing": 0,
+        "solver_rotation": 0.827600061774767,
+        "solver_gain": 0.8008162507820726
+      },
+      "narrow_small": {
+        "n": 192,
+        "rotation": 1.6832339624600874,
+        "identity": 1.8716621307606893,
+        "fractional": 0.8984019101846933,
+        "gain": 1.6062410576195836,
+        "rotation_pass": 127,
+        "joint": 93,
+        "moving": 192,
+        "direction_pass": 145,
+        "undefined": 0,
+        "center_pass": 145,
+        "focal_ratio": 1.7765605041327386,
+        "focal_bias": 0.7727640650739408,
+        "focal_mape": 0.7728781369493694,
+        "solver_pass": 144,
+        "solver_missing": 0,
+        "solver_rotation": 0.6604188839485517,
+        "solver_gain": 0.6494094281357303
+      },
+      "narrow_large": {
+        "n": 192,
+        "rotation": 3.4471438625397117,
+        "identity": 7.754028827437142,
+        "fractional": 0.45525857825727717,
+        "gain": 1.4457011654221201,
+        "rotation_pass": 38,
+        "joint": 26,
+        "moving": 192,
+        "direction_pass": 109,
+        "undefined": 0,
+        "center_pass": 109,
+        "focal_ratio": 1.4392889864169633,
+        "focal_bias": 0.4283765853083445,
+        "focal_mape": 0.4302742135602853,
+        "solver_pass": 73,
+        "solver_missing": 0,
+        "solver_rotation": 1.9427604030642727,
+        "solver_gain": 0.7540012876995751
+      },
+      "narrow_positive": {
+        "n": 192,
+        "rotation": 2.4370713318958512,
+        "identity": 4.8128454790989155,
+        "fractional": 0.5832866443908798,
+        "gain": 1.2854027856991148,
+        "rotation_pass": 100,
+        "joint": 54,
+        "moving": 192,
+        "direction_pass": 62,
+        "undefined": 0,
+        "center_pass": 62,
+        "focal_ratio": 1.481410624172825,
+        "focal_bias": 0.4843440070526386,
+        "focal_mape": 0.4863557071800079,
+        "solver_pass": 115,
+        "solver_missing": 0,
+        "solver_rotation": 1.2165412161633402,
+        "solver_gain": 0.7475481486457068
+      },
+      "narrow_negative": {
+        "n": 192,
+        "rotation": 2.693306493103948,
+        "identity": 4.8128454790989155,
+        "fractional": 0.7703738440510907,
+        "gain": 1.766539437342589,
+        "rotation_pass": 65,
+        "joint": 65,
+        "moving": 192,
+        "direction_pass": 192,
+        "undefined": 0,
+        "center_pass": 192,
+        "focal_ratio": 1.7344388663768768,
+        "focal_bias": 0.7167966433296467,
+        "focal_mape": 0.7167966433296467,
+        "solver_pass": 102,
+        "solver_missing": 0,
+        "solver_rotation": 1.386638070849484,
+        "solver_gain": 0.6558625671895987
+      },
+      "wide_small": {
+        "n": 192,
+        "rotation": 1.988890041570812,
+        "identity": 1.8716621307606893,
+        "fractional": 1.0474510661806626,
+        "gain": 1.1734188712650129,
+        "rotation_pass": 116,
+        "joint": 109,
+        "moving": 192,
+        "direction_pass": 185,
+        "undefined": 0,
+        "center_pass": 184,
+        "focal_ratio": 1.8895133803956783,
+        "focal_bias": 0.9226378303296516,
+        "focal_mape": 0.9226378303296516,
+        "solver_pass": 186,
+        "solver_missing": 0,
+        "solver_rotation": 0.7084614762693621,
+        "solver_gain": 0.6315563636237015
+      },
+      "wide_large": {
+        "n": 192,
+        "rotation": 3.9325947310660196,
+        "identity": 7.754028827437142,
+        "fractional": 0.51213707691786,
+        "gain": 1.3882226338208057,
+        "rotation_pass": 48,
+        "joint": 46,
+        "moving": 192,
+        "direction_pass": 155,
+        "undefined": 0,
+        "center_pass": 156,
+        "focal_ratio": 1.4013585600142295,
+        "focal_bias": 0.4004907886487845,
+        "focal_mape": 0.40335206988479727,
+        "solver_pass": 117,
+        "solver_missing": 0,
+        "solver_rotation": 1.7260286095808686,
+        "solver_gain": 0.7860860515117559
+      },
+      "wide_positive": {
+        "n": 192,
+        "rotation": 2.87595752316386,
+        "identity": 4.8128454790989155,
+        "fractional": 0.728037740009932,
+        "gain": 0.7544188439771647,
+        "rotation_pass": 96,
+        "joint": 87,
+        "moving": 192,
+        "direction_pass": 148,
+        "undefined": 0,
+        "center_pass": 148,
+        "focal_ratio": 1.490556656024777,
+        "focal_bias": 0.5102992253237564,
+        "focal_mape": 0.5131605065597692,
+        "solver_pass": 159,
+        "solver_missing": 0,
+        "solver_rotation": 0.9660018074759945,
+        "solver_gain": 0.7674799984796913
+      },
+      "wide_negative": {
+        "n": 192,
+        "rotation": 3.0455272494729706,
+        "identity": 4.8128454790989155,
+        "fractional": 0.8315504030885906,
+        "gain": 1.8072226611086537,
+        "rotation_pass": 68,
+        "joint": 68,
+        "moving": 192,
+        "direction_pass": 192,
+        "undefined": 0,
+        "center_pass": 192,
+        "focal_ratio": 1.8003152843851309,
+        "focal_bias": 0.8128293936546798,
+        "focal_mape": 0.8128293936546798,
+        "solver_pass": 144,
+        "solver_missing": 0,
+        "solver_rotation": 1.4684882783742361,
+        "solver_gain": 0.6501624166557659
+      }
+    },
+    "cells": [
+      {
+        "condition": [
+          0.0,
+          0.035,
+          -1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 1.1844079971294916,
+        "identity": 1.8716621307606893,
+        "fractional": 0.6493341491484798,
+        "gain": 1.640042510071285,
+        "rotation_pass": 46,
+        "joint": 46,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.4180084936893904,
+        "focal_bias": 0.6682452866934006,
+        "focal_mape": 0.6682452866934006,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.6075173412662543,
+        "solver_gain": 0.6773524485190715
+      },
+      {
+        "condition": [
+          0.0,
+          0.035,
+          -1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 0.5110368553036385,
+        "identity": 1.8716621307606893,
+        "fractional": 0.2816840904957321,
+        "gain": 1.234829086536356,
+        "rotation_pass": 48,
+        "joint": 48,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.5188450400645916,
+        "focal_bias": 0.26570420005382633,
+        "focal_mape": 0.26570420005382633,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.3328347195603256,
+        "solver_gain": 0.823669963499554
+      },
+      {
+        "condition": [
+          0.0,
+          0.035,
+          1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 1.2835659359513112,
+        "identity": 1.8716621307606893,
+        "fractional": 0.687876045179288,
+        "gain": 1.6805268980885752,
+        "rotation_pass": 44,
+        "joint": 44,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.4715963487441723,
+        "focal_bias": 0.7312898220519677,
+        "focal_mape": 0.7312898220519677,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.6484361474356891,
+        "solver_gain": 0.6560146212433585
+      },
+      {
+        "condition": [
+          0.0,
+          0.035,
+          1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 0.5742688176116185,
+        "identity": 1.8716621307606893,
+        "fractional": 0.3142439265340197,
+        "gain": 1.288435313211964,
+        "rotation_pass": 48,
+        "joint": 48,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.5380196983997638,
+        "focal_bias": 0.2816830819998032,
+        "focal_mape": 0.2816830819998032,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.35014055470815436,
+        "solver_gain": 0.8142296974869362
+      },
+      {
+        "condition": [
+          0.0,
+          0.145,
+          -1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 2.589057858840541,
+        "identity": 7.75402882743714,
+        "fractional": 0.33869615765323163,
+        "gain": 1.3377047094833288,
+        "rotation_pass": 16,
+        "joint": 16,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.1433799455945308,
+        "focal_bias": 0.3451528771700364,
+        "focal_mape": 0.3451528771700364,
+        "solver_pass": 35,
+        "solver_missing": 0,
+        "solver_rotation": 1.608051815867989,
+        "solver_gain": 0.795892915831835
+      },
+      {
+        "condition": [
+          0.0,
+          0.145,
+          -1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 0.9573740517032471,
+        "identity": 7.75402882743714,
+        "fractional": 0.1318870227339061,
+        "gain": 1.125154993213595,
+        "rotation_pass": 46,
+        "joint": 46,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.3544901987681022,
+        "focal_bias": 0.12874183230675187,
+        "focal_mape": 0.12874183230675187,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.7619963704044991,
+        "solver_gain": 0.9063496752778301
+      },
+      {
+        "condition": [
+          0.0,
+          0.145,
+          1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 2.403572954329622,
+        "identity": 7.75402882743714,
+        "fractional": 0.3122581446439725,
+        "gain": 1.3107745802211979,
+        "rotation_pass": 18,
+        "joint": 18,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.140264561543098,
+        "focal_bias": 0.34148771946246825,
+        "focal_mape": 0.34148771946246825,
+        "solver_pass": 34,
+        "solver_missing": 0,
+        "solver_rotation": 1.5943395098605064,
+        "solver_gain": 0.7976628493297745
+      },
+      {
+        "condition": [
+          0.0,
+          0.145,
+          1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 0.8992878789550623,
+        "identity": 7.75402882743714,
+        "fractional": 0.11998932808243339,
+        "gain": 1.1123847043118467,
+        "rotation_pass": 45,
+        "joint": 45,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.3647707780966392,
+        "focal_bias": 0.13730898174719935,
+        "focal_mape": 0.13730898174719935,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.8008073327063953,
+        "solver_gain": 0.899966829781266
+      },
+      {
+        "condition": [
+          0.16,
+          0.035,
+          -1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 2.4959524902338113,
+        "identity": 1.8716621307606893,
+        "fractional": 1.3240833661879277,
+        "gain": 2.3192608811225734,
+        "rotation_pass": 15,
+        "joint": 15,
+        "moving": 48,
+        "direction_pass": 48,
+        "undefined": 0,
+        "center_pass": 48,
+        "focal_ratio": 1.8720291153742716,
+        "focal_bias": 1.202387194557967,
+        "focal_mape": 1.202387194557967,
+        "solver_pass": 34,
+        "solver_missing": 0,
+        "solver_rotation": 0.8910235182218068,
+        "solver_gain": 0.5269743518547717
+      },
+      {
+        "condition": [
+          0.16,
+          0.035,
+          -1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 1.6841672629693303,
+        "identity": 1.8716621307606893,
+        "fractional": 0.8875604054506132,
+        "gain": 1.879489406240955,
+        "rotation_pass": 35,
+        "joint": 35,
+        "moving": 48,
+        "direction_pass": 48,
+        "undefined": 0,
+        "center_pass": 48,
+        "focal_ratio": 2.188913870316285,
+        "focal_bias": 0.8240948919302379,
+        "focal_mape": 0.8240948919302379,
+        "solver_pass": 32,
+        "solver_missing": 0,
+        "solver_rotation": 0.7637655828973129,
+        "solver_gain": 0.5931803332730714
+      },
+      {
+        "condition": [
+          0.16,
+          0.035,
+          1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 1.5692072611665553,
+        "identity": 1.8716621307606893,
+        "fractional": 0.8490884930536561,
+        "gain": 1.2763947482294518,
+        "rotation_pass": 33,
+        "joint": 16,
+        "moving": 48,
+        "direction_pass": 19,
+        "undefined": 0,
+        "center_pass": 19,
+        "focal_ratio": 1.5353185173410635,
+        "focal_bias": 0.8062570792247807,
+        "focal_mape": 0.8062570792247807,
+        "solver_pass": 30,
+        "solver_missing": 0,
+        "solver_rotation": 0.6708170998073353,
+        "solver_gain": 0.6440526038366803
+      },
+      {
+        "condition": [
+          0.16,
+          0.035,
+          1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 0.9836088354706526,
+        "identity": 1.8716621307606893,
+        "fractional": 0.5328753760465766,
+        "gain": 0.9498191948853544,
+        "rotation_pass": 44,
+        "joint": 27,
+        "moving": 48,
+        "direction_pass": 30,
+        "undefined": 0,
+        "center_pass": 30,
+        "focal_ratio": 1.5099805134993334,
+        "focal_bias": 0.25831709458277774,
+        "focal_mape": 0.25877338208449197,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.31606933486775185,
+        "solver_gain": 0.8334304235783981
+      },
+      {
+        "condition": [
+          0.16,
+          0.145,
+          -1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 3.9102591492193013,
+        "identity": 7.75402882743714,
+        "fractional": 0.5181912527646563,
+        "gain": 1.5173022857967384,
+        "rotation_pass": 0,
+        "joint": 0,
+        "moving": 48,
+        "direction_pass": 48,
+        "undefined": 0,
+        "center_pass": 48,
+        "focal_ratio": 1.2920799106359482,
+        "focal_bias": 0.5200940125128803,
+        "focal_mape": 0.5200940125128803,
+        "solver_pass": 11,
+        "solver_missing": 0,
+        "solver_rotation": 2.219900636312901,
+        "solver_gain": 0.7173319575446896
+      },
+      {
+        "condition": [
+          0.16,
+          0.145,
+          -1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 2.6828470699933504,
+        "identity": 7.75402882743714,
+        "fractional": 0.35166035180116584,
+        "gain": 1.35010517621009,
+        "rotation_pass": 15,
+        "joint": 15,
+        "moving": 48,
+        "direction_pass": 48,
+        "undefined": 0,
+        "center_pass": 48,
+        "focal_ratio": 1.5847325691810021,
+        "focal_bias": 0.3206104743175018,
+        "focal_mape": 0.3206104743175018,
+        "solver_pass": 25,
+        "solver_missing": 0,
+        "solver_rotation": 1.6718625459659158,
+        "solver_gain": 0.7859636260858617
+      },
+      {
+        "condition": [
+          0.16,
+          0.145,
+          1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 4.564798945304379,
+        "identity": 7.75402882743714,
+        "fractional": 0.6042424875878641,
+        "gain": 1.6030523267402108,
+        "rotation_pass": 1,
+        "joint": 0,
+        "moving": 48,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.37704555862225,
+        "focal_bias": 0.6200535983791181,
+        "focal_mape": 0.6200535983791181,
+        "solver_pass": 4,
+        "solver_missing": 0,
+        "solver_rotation": 2.540832851434508,
+        "solver_gain": 0.6756895612943866
+      },
+      {
+        "condition": [
+          0.16,
+          0.145,
+          1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 2.630670285641818,
+        "identity": 7.75402882743714,
+        "fractional": 0.3469402208754224,
+        "gain": 1.3123448729414413,
+        "rotation_pass": 22,
+        "joint": 11,
+        "moving": 48,
+        "direction_pass": 13,
+        "undefined": 0,
+        "center_pass": 13,
+        "focal_ratio": 1.5032979072286532,
+        "focal_bias": 0.25274825602387774,
+        "focal_mape": 0.2603387690316408,
+        "solver_pass": 33,
+        "solver_missing": 0,
+        "solver_rotation": 1.3384455785437657,
+        "solver_gain": 0.8370200058733627
+      },
+      {
+        "condition": [
+          0.72,
+          0.035,
+          -1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 2.7630147689393394,
+        "identity": 1.8716621307606893,
+        "fractional": 1.4520990093106014,
+        "gain": 2.4387775964985736,
+        "rotation_pass": 15,
+        "joint": 15,
+        "moving": 48,
+        "direction_pass": 48,
+        "undefined": 0,
+        "center_pass": 48,
+        "focal_ratio": 2.2198519970362005,
+        "focal_bias": 1.611590584748471,
+        "focal_mape": 1.611590584748471,
+        "solver_pass": 47,
+        "solver_missing": 0,
+        "solver_rotation": 1.0274149795440615,
+        "solver_gain": 0.4540627306284175
+      },
+      {
+        "condition": [
+          0.72,
+          0.035,
+          -1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 1.62847816280752,
+        "identity": 1.8716621307606893,
+        "fractional": 0.8561285965995399,
+        "gain": 1.7760702504448436,
+        "rotation_pass": 36,
+        "joint": 36,
+        "moving": 48,
+        "direction_pass": 48,
+        "undefined": 0,
+        "center_pass": 48,
+        "focal_ratio": 1.947428971529007,
+        "focal_bias": 0.6228574762741725,
+        "focal_mape": 0.6228574762741725,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.6292249975818576,
+        "solver_gain": 0.6817808484274271
+      },
+      {
+        "condition": [
+          0.72,
+          0.035,
+          1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 1.8780527353804926,
+        "identity": 1.8716621307606893,
+        "fractional": 0.9870347702825223,
+        "gain": 0.1876923543077339,
+        "rotation_pass": 30,
+        "joint": 23,
+        "moving": 48,
+        "direction_pass": 41,
+        "undefined": 0,
+        "center_pass": 40,
+        "focal_ratio": 1.8373390155342908,
+        "focal_bias": 1.1615753123932837,
+        "focal_mape": 1.1615753123932837,
+        "solver_pass": 43,
+        "solver_missing": 0,
+        "solver_rotation": 0.8393412827728973,
+        "solver_gain": 0.5547324127157668
+      },
+      {
+        "condition": [
+          0.72,
+          0.035,
+          1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 1.6860144991558952,
+        "identity": 1.8716621307606893,
+        "fractional": 0.8945418885299876,
+        "gain": 0.2911352838089001,
+        "rotation_pass": 35,
+        "joint": 35,
+        "moving": 48,
+        "direction_pass": 48,
+        "undefined": 0,
+        "center_pass": 48,
+        "focal_ratio": 1.5534335374832153,
+        "focal_bias": 0.29452794790267944,
+        "focal_mape": 0.29452794790267944,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.3378646451786322,
+        "solver_gain": 0.8356494627231944
+      },
+      {
+        "condition": [
+          0.72,
+          0.145,
+          -1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 5.026866266199954,
+        "identity": 7.75402882743714,
+        "fractional": 0.6572321593191425,
+        "gain": 1.6559217582838308,
+        "rotation_pass": 1,
+        "joint": 1,
+        "moving": 48,
+        "direction_pass": 48,
+        "undefined": 0,
+        "center_pass": 48,
+        "focal_ratio": 1.4237821721113646,
+        "focal_bias": 0.675037849542782,
+        "focal_mape": 0.675037849542782,
+        "solver_pass": 17,
+        "solver_missing": 0,
+        "solver_rotation": 2.5844313591106354,
+        "solver_gain": 0.669754503576061
+      },
+      {
+        "condition": [
+          0.72,
+          0.145,
+          -1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 2.7637497999450713,
+        "identity": 7.75402882743714,
+        "fractional": 0.36074184712507895,
+        "gain": 1.3581210392073668,
+        "rotation_pass": 16,
+        "joint": 16,
+        "moving": 48,
+        "direction_pass": 48,
+        "undefined": 0,
+        "center_pass": 48,
+        "focal_ratio": 1.6101979968639522,
+        "focal_bias": 0.3418316640532934,
+        "focal_mape": 0.3418316640532934,
+        "solver_pass": 32,
+        "solver_missing": 0,
+        "solver_rotation": 1.6328817772603887,
+        "solver_gain": 0.7950515839911582
+      },
+      {
+        "condition": [
+          0.72,
+          0.145,
+          1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 5.482006280073161,
+        "identity": 7.75402882743714,
+        "fractional": 0.7174672303085282,
+        "gain": 1.507542272036008,
+        "rotation_pass": 7,
+        "joint": 6,
+        "moving": 48,
+        "direction_pass": 15,
+        "undefined": 0,
+        "center_pass": 16,
+        "focal_ratio": 1.2887415811419487,
+        "focal_bias": 0.5161665660493516,
+        "focal_mape": 0.5161665660493516,
+        "solver_pass": 20,
+        "solver_missing": 0,
+        "solver_rotation": 2.1890894592071177,
+        "solver_gain": 0.7217474110052421
+      },
+      {
+        "condition": [
+          0.72,
+          0.145,
+          1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 2.4577565780458905,
+        "identity": 7.75402882743714,
+        "fractional": 0.31310707091869033,
+        "gain": 1.0313054657560166,
+        "rotation_pass": 24,
+        "joint": 23,
+        "moving": 48,
+        "direction_pass": 44,
+        "undefined": 0,
+        "center_pass": 44,
+        "focal_ratio": 1.282712489939653,
+        "focal_bias": 0.06892707494971083,
+        "focal_mape": 0.08037219989376193,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.4977118427453317,
+        "solver_gain": 0.9577907074745623
+      }
+    ]
+  },
+  "swap": {
+    "contrasts": {
+      "magnitude": {
+        "rotation": {
+          "mean": 2.8805854472191417,
+          "low": 2.662494872288537,
+          "high": 3.125036746018175
+        },
+        "gain": {
+          "mean": 0.06549347042742922,
+          "low": -0.04397773181876776,
+          "high": 0.17047365653614724
+        },
+        "fractional": {
+          "mean": -0.6552540972697739,
+          "low": -0.7485083229427123,
+          "high": -0.5569840773722008
+        }
+      },
+      "sign": {
+        "rotation": {
+          "mean": -0.04436543175076385,
+          "low": -0.4020555775232707,
+          "high": 0.297655811867404
+        },
+        "gain": {
+          "mean": -0.5324860543348999,
+          "low": -0.7188104007753535,
+          "high": -0.3400267077646594
+        },
+        "fractional": {
+          "mean": -0.07574653248561433,
+          "low": -0.17556235520440572,
+          "high": 0.02338275781041569
+        }
+      },
+      "baseline": {
+        "rotation": {
+          "mean": 0.7292434795108522,
+          "low": 0.39382833193543,
+          "high": 1.104269733272938
+        },
+        "gain": {
+          "mean": -0.26049399757378044,
+          "low": -0.3772651114607345,
+          "high": -0.15256595016025734
+        },
+        "fractional": {
+          "mean": 0.3244613622618988,
+          "low": 0.1906268777033908,
+          "high": 0.4809520704893035
+        }
+      },
+      "lens": {
+        "rotation": {
+          "mean": -1.2344402120558522,
+          "low": -1.6171269159792392,
+          "high": -0.8766391347431837
+        },
+        "gain": {
+          "mean": -0.29333943192900125,
+          "low": -0.4184532789360285,
+          "high": -0.15995266716689913
+        },
+        "fractional": {
+          "mean": -0.32187100006424096,
+          "low": -0.4558302349606026,
+          "high": -0.19691161728750894
+        }
+      },
+      "narrow_zero": {
+        "rotation": {
+          "mean": 0.9913750845155707,
+          "low": 0.7509060396714868,
+          "high": 1.258278153941685
+        },
+        "gain": {
+          "mean": 0.23411730633994876,
+          "low": 0.1431277113816401,
+          "high": 0.3366953581952921
+        },
+        "fractional": {
+          "mean": 0.25183380094250857,
+          "low": 0.16032878653550595,
+          "high": 0.3458692305667614
+        }
+      },
+      "wide_zero": {
+        "rotation": {
+          "mean": 1.7206185640264229,
+          "low": 1.3838903591783207,
+          "high": 2.077394878255456
+        },
+        "gain": {
+          "mean": -0.026376691233831656,
+          "low": -0.15793559563239576,
+          "high": 0.09774963425996071
+        },
+        "fractional": {
+          "mean": 0.5762951632044073,
+          "low": 0.4460096651373765,
+          "high": 0.7111452174689509
+        }
+      },
+      "pure_sign": {
+        "rotation": {
+          "mean": -0.12640830001985162,
+          "low": -0.4008480278148223,
+          "high": 0.18482165775219428
+        },
+        "gain": {
+          "mean": -0.07810467189884536,
+          "low": -0.2196172148241693,
+          "high": 0.06362170432929747
+        },
+        "fractional": {
+          "mean": -0.05291198920409917,
+          "low": -0.15667127167697317,
+          "high": 0.049912289997340126
+        }
+      },
+      "pure_magnitude": {
+        "rotation": {
+          "mean": 2.6678751028057066,
+          "low": 2.4069587748450605,
+          "high": 2.9517453505944835
+        },
+        "gain": {
+          "mean": -0.06580271946065656,
+          "low": -0.16554272303825254,
+          "high": 0.03960829427236145
+        },
+        "fractional": {
+          "mean": -0.3829859412000084,
+          "low": -0.5046686154855498,
+          "high": -0.2603219682740311
+        }
+      },
+      "pure_lens": {
+        "rotation": {
+          "mean": -0.746954933844792,
+          "low": -1.2216690727928443,
+          "high": -0.2853764569926672
+        },
+        "gain": {
+          "mean": -0.3622174427465929,
+          "low": -0.46384100824352503,
+          "high": -0.25720346578513475
+        },
+        "fractional": {
+          "mean": -0.1792107272294504,
+          "low": -0.3253601211253468,
+          "high": -0.02406601303265279
+        }
+      },
+      "narrow_sign": {
+        "rotation": {
+          "mean": -0.23540806269712683,
+          "low": -0.7516885464529988,
+          "high": 0.280189390565372
+        },
+        "gain": {
+          "mean": -0.23939644778002273,
+          "low": -0.4405159566904333,
+          "high": -0.038701265253564654
+        },
+        "fractional": {
+          "mean": -0.13118493170285409,
+          "low": -0.24455944351148654,
+          "high": -0.010688141749559009
+        }
+      },
+      "narrow_magnitude": {
+        "rotation": {
+          "mean": 3.35585855296247,
+          "low": 3.0415997808392947,
+          "high": 3.661606285008648
+        },
+        "gain": {
+          "mean": -0.16745832375925643,
+          "low": -0.32259350089532923,
+          "high": -0.02302194721015776
+        },
+        "fractional": {
+          "mean": -0.5192695037846076,
+          "low": -0.6413000598808689,
+          "high": -0.41718039851953875
+        }
+      },
+      "narrow_lens": {
+        "rotation": {
+          "mean": -1.1690360718148272,
+          "low": -1.6058549877805188,
+          "high": -0.7199455173191801
+        },
+        "gain": {
+          "mean": -0.4401721774189107,
+          "low": -0.5800816324778436,
+          "high": -0.276266809845792
+        },
+        "fractional": {
+          "mean": -0.3038547378382589,
+          "low": -0.41536627145804794,
+          "high": -0.1821634235595179
+        }
+      },
+      "wide_sign": {
+        "rotation": {
+          "mean": 0.22872006746468723,
+          "low": -0.3812336138622575,
+          "high": 0.8415364043694415
+        },
+        "gain": {
+          "mean": -1.2799570433258314,
+          "low": -1.6664200820342099,
+          "high": -0.895165348054496
+        },
+        "fractional": {
+          "mean": -0.043142676549889764,
+          "low": -0.2815223572375014,
+          "high": 0.21584173288861075
+        }
+      },
+      "wide_magnitude": {
+        "rotation": {
+          "mean": 2.618022685889249,
+          "low": 2.147531723775783,
+          "high": 3.065100104117178
+        },
+        "gain": {
+          "mean": 0.4297414545022007,
+          "low": 0.21150760767972476,
+          "high": 0.6777249194571381
+        },
+        "fractional": {
+          "mean": -1.0635068468247058,
+          "low": -1.294683152178253,
+          "high": -0.853260917510048
+        }
+      },
+      "wide_lens": {
+        "rotation": {
+          "mean": -1.787329630507937,
+          "low": -2.4478552849303528,
+          "high": -1.1981838652931869
+        },
+        "gain": {
+          "mean": -0.07762867562150022,
+          "low": -0.3238867563165353,
+          "high": 0.2134805510078017
+        },
+        "fractional": {
+          "mean": -0.48254753512501347,
+          "low": -0.7848567946056784,
+          "high": -0.22553068294829268
+        }
+      }
+    },
+    "groups": {
+      "all": {
+        "n": 1152,
+        "rotation": 3.947454122394717,
+        "identity": 4.812845479098915,
+        "fractional": 1.0684329489746782,
+        "gain": 1.6506964829078399,
+        "rotation_pass": 349,
+        "joint": 203,
+        "moving": 768,
+        "direction_pass": 304,
+        "undefined": 0,
+        "center_pass": 323,
+        "focal_ratio": 1.593189382376388,
+        "focal_bias": 0.5974151996976208,
+        "focal_mape": 0.5974151996976208,
+        "solver_pass": 807,
+        "solver_missing": 0,
+        "solver_rotation": 1.3389153726172043,
+        "solver_gain": 0.7038942428729092
+      },
+      "moving": {
+        "n": 768,
+        "rotation": 4.399453063818382,
+        "identity": 4.8128454790989155,
+        "fractional": 1.2064544429991642,
+        "gain": 1.6853199187588592,
+        "rotation_pass": 195,
+        "joint": 49,
+        "moving": 768,
+        "direction_pass": 304,
+        "undefined": 0,
+        "center_pass": 323,
+        "focal_ratio": 1.6367496599156697,
+        "focal_bias": 0.6445965018983072,
+        "focal_mape": 0.6445965018983072,
+        "solver_pass": 500,
+        "solver_missing": 0,
+        "solver_rotation": 1.4000270824412038,
+        "solver_gain": 0.6911882540369962
+      },
+      "pure": {
+        "n": 384,
+        "rotation": 3.043456239547386,
+        "identity": 4.8128454790989155,
+        "fractional": 0.7923899609257062,
+        "gain": 1.581449611205801,
+        "rotation_pass": 154,
+        "joint": 154,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.506068827297825,
+        "focal_bias": 0.5030525952962481,
+        "focal_mape": 0.5030525952962481,
+        "solver_pass": 307,
+        "solver_missing": 0,
+        "solver_rotation": 1.2166919529692055,
+        "solver_gain": 0.7293062205447353
+      },
+      "narrow": {
+        "n": 384,
+        "rotation": 4.034831324062956,
+        "identity": 4.8128454790989155,
+        "fractional": 1.0442237618682149,
+        "gain": 1.8155669175457494,
+        "rotation_pass": 119,
+        "joint": 18,
+        "moving": 384,
+        "direction_pass": 121,
+        "undefined": 0,
+        "center_pass": 133,
+        "focal_ratio": 1.6714787765477712,
+        "focal_bias": 0.6762788674329179,
+        "focal_mape": 0.6762788674329179,
+        "solver_pass": 198,
+        "solver_missing": 0,
+        "solver_rotation": 1.4867896875809858,
+        "solver_gain": 0.671523668827232
+      },
+      "wide": {
+        "n": 384,
+        "rotation": 4.764074803573809,
+        "identity": 4.8128454790989155,
+        "fractional": 1.3686851241301135,
+        "gain": 1.555072919971969,
+        "rotation_pass": 76,
+        "joint": 31,
+        "moving": 384,
+        "direction_pass": 183,
+        "undefined": 0,
+        "center_pass": 190,
+        "focal_ratio": 1.602020543283568,
+        "focal_bias": 0.6129141363636965,
+        "focal_mape": 0.6129141363636965,
+        "solver_pass": 302,
+        "solver_missing": 0,
+        "solver_rotation": 1.313264477301422,
+        "solver_gain": 0.7108528392467605
+      },
+      "small": {
+        "n": 576,
+        "rotation": 2.5071613987851458,
+        "identity": 1.871662130760689,
+        "fractional": 1.396059997609565,
+        "gain": 1.6179497476941254,
+        "rotation_pass": 298,
+        "joint": 171,
+        "moving": 384,
+        "direction_pass": 153,
+        "undefined": 0,
+        "center_pass": 167,
+        "focal_ratio": 1.7137584246886084,
+        "focal_bias": 0.7264787865219224,
+        "focal_mape": 0.7264787865219224,
+        "solver_pass": 520,
+        "solver_missing": 0,
+        "solver_rotation": 0.6389661852644216,
+        "solver_gain": 0.6657332166320143
+      },
+      "large": {
+        "n": 576,
+        "rotation": 5.387746846004288,
+        "identity": 7.754028827437139,
+        "fractional": 0.7408059003397913,
+        "gain": 1.6834432181215544,
+        "rotation_pass": 51,
+        "joint": 32,
+        "moving": 384,
+        "direction_pass": 151,
+        "undefined": 0,
+        "center_pass": 156,
+        "focal_ratio": 1.472620340064168,
+        "focal_bias": 0.46835161287331933,
+        "focal_mape": 0.46835161287331933,
+        "solver_pass": 287,
+        "solver_missing": 0,
+        "solver_rotation": 2.038864559969987,
+        "solver_gain": 0.7420552691138043
+      },
+      "positive": {
+        "n": 576,
+        "rotation": 3.925271406519335,
+        "identity": 4.812845479098915,
+        "fractional": 1.030559682731871,
+        "gain": 1.3844534557403898,
+        "rotation_pass": 188,
+        "joint": 97,
+        "moving": 384,
+        "direction_pass": 70,
+        "undefined": 0,
+        "center_pass": 74,
+        "focal_ratio": 1.551927568582006,
+        "focal_bias": 0.5579529632493488,
+        "focal_mape": 0.5579529632493488,
+        "solver_pass": 418,
+        "solver_missing": 0,
+        "solver_rotation": 1.2864311205238297,
+        "solver_gain": 0.7174014314062238
+      },
+      "negative": {
+        "n": 576,
+        "rotation": 3.969636838270099,
+        "identity": 4.812845479098915,
+        "fractional": 1.1063062152174854,
+        "gain": 1.9169395100752895,
+        "rotation_pass": 161,
+        "joint": 106,
+        "moving": 384,
+        "direction_pass": 234,
+        "undefined": 0,
+        "center_pass": 249,
+        "focal_ratio": 1.6344511961707702,
+        "focal_bias": 0.636877436145893,
+        "focal_mape": 0.636877436145893,
+        "solver_pass": 389,
+        "solver_missing": 0,
+        "solver_rotation": 1.391399624710579,
+        "solver_gain": 0.6903870543395948
+      },
+      "short": {
+        "n": 576,
+        "rotation": 4.564674228422643,
+        "identity": 4.812845479098915,
+        "fractional": 1.2293684490067984,
+        "gain": 1.7973661988723402,
+        "rotation_pass": 130,
+        "joint": 76,
+        "moving": 384,
+        "direction_pass": 176,
+        "undefined": 0,
+        "center_pass": 186,
+        "focal_ratio": 1.5723001638379617,
+        "focal_bias": 0.8497648986328962,
+        "focal_mape": 0.8497648986328962,
+        "solver_pass": 313,
+        "solver_missing": 0,
+        "solver_rotation": 1.7105935165402404,
+        "solver_gain": 0.6182073370022622
+      },
+      "long": {
+        "n": 576,
+        "rotation": 3.330234016366791,
+        "identity": 4.812845479098915,
+        "fractional": 0.9074974489425579,
+        "gain": 1.5040267669433391,
+        "rotation_pass": 219,
+        "joint": 127,
+        "moving": 384,
+        "direction_pass": 128,
+        "undefined": 0,
+        "center_pass": 137,
+        "focal_ratio": 1.6140786009148145,
+        "focal_bias": 0.3450655007623455,
+        "focal_mape": 0.3450655007623455,
+        "solver_pass": 494,
+        "solver_missing": 0,
+        "solver_rotation": 0.9672372286941684,
+        "solver_gain": 0.7895811487435562
+      },
+      "pure_small": {
+        "n": 192,
+        "rotation": 1.7095186881445326,
+        "identity": 1.8716621307606893,
+        "fractional": 0.9838829315257106,
+        "gain": 1.614350970936129,
+        "rotation_pass": 132,
+        "joint": 132,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.602306365680236,
+        "focal_bias": 0.607396972111425,
+        "focal_mape": 0.607396972111425,
+        "solver_pass": 192,
+        "solver_missing": 0,
+        "solver_rotation": 0.5770575125491105,
+        "solver_gain": 0.6932206236710851
+      },
+      "pure_large": {
+        "n": 192,
+        "rotation": 4.377393790950239,
+        "identity": 7.754028827437142,
+        "fractional": 0.6008969903257021,
+        "gain": 1.5485482514754727,
+        "rotation_pass": 22,
+        "joint": 22,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.409831288915414,
+        "focal_bias": 0.3987082184810714,
+        "focal_mape": 0.3987082184810714,
+        "solver_pass": 115,
+        "solver_missing": 0,
+        "solver_rotation": 1.8563263933893002,
+        "solver_gain": 0.7653918174183856
+      },
+      "pure_positive": {
+        "n": 192,
+        "rotation": 2.9802520895374602,
+        "identity": 4.8128454790989155,
+        "fractional": 0.7659339663236567,
+        "gain": 1.5423972752563782,
+        "rotation_pass": 76,
+        "joint": 76,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.5175964514223428,
+        "focal_bias": 0.5161711878816108,
+        "focal_mape": 0.5161711878816108,
+        "solver_pass": 154,
+        "solver_missing": 0,
+        "solver_rotation": 1.2206739646317917,
+        "solver_gain": 0.7248356162170446
+      },
+      "pure_negative": {
+        "n": 192,
+        "rotation": 3.106660389557311,
+        "identity": 4.8128454790989155,
+        "fractional": 0.8188459555277557,
+        "gain": 1.6205019471552238,
+        "rotation_pass": 78,
+        "joint": 78,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.4945412031733072,
+        "focal_bias": 0.4899340027108856,
+        "focal_mape": 0.4899340027108856,
+        "solver_pass": 153,
+        "solver_missing": 0,
+        "solver_rotation": 1.212709941306619,
+        "solver_gain": 0.733776824872426
+      },
+      "narrow_small": {
+        "n": 192,
+        "rotation": 2.356902047581721,
+        "identity": 1.8716621307606893,
+        "fractional": 1.3038585137605188,
+        "gain": 1.899296079425378,
+        "rotation_pass": 106,
+        "joint": 15,
+        "moving": 192,
+        "direction_pass": 55,
+        "undefined": 0,
+        "center_pass": 63,
+        "focal_ratio": 1.8042699488309712,
+        "focal_bias": 0.8185884905993085,
+        "focal_mape": 0.8185884905993085,
+        "solver_pass": 141,
+        "solver_missing": 0,
+        "solver_rotation": 0.6903868024396838,
+        "solver_gain": 0.6334133026643868
+      },
+      "narrow_large": {
+        "n": 192,
+        "rotation": 5.712760600544191,
+        "identity": 7.754028827437142,
+        "fractional": 0.7845890099759111,
+        "gain": 1.7318377556661213,
+        "rotation_pass": 13,
+        "joint": 3,
+        "moving": 192,
+        "direction_pass": 66,
+        "undefined": 0,
+        "center_pass": 70,
+        "focal_ratio": 1.5386876042645712,
+        "focal_bias": 0.5339692442665274,
+        "focal_mape": 0.5339692442665274,
+        "solver_pass": 57,
+        "solver_missing": 0,
+        "solver_rotation": 2.2831925727222875,
+        "solver_gain": 0.7096340349900773
+      },
+      "narrow_positive": {
+        "n": 192,
+        "rotation": 3.9171272927143925,
+        "identity": 4.8128454790989155,
+        "fractional": 0.9786312960167879,
+        "gain": 1.6958686936557381,
+        "rotation_pass": 70,
+        "joint": 2,
+        "moving": 192,
+        "direction_pass": 7,
+        "undefined": 0,
+        "center_pass": 9,
+        "focal_ratio": 1.617035990437636,
+        "focal_bias": 0.6281688385846749,
+        "focal_mape": 0.6281688385846749,
+        "solver_pass": 107,
+        "solver_missing": 0,
+        "solver_rotation": 1.409451622808991,
+        "solver_gain": 0.6924294044800274
+      },
+      "narrow_negative": {
+        "n": 192,
+        "rotation": 4.15253535541152,
+        "identity": 4.8128454790989155,
+        "fractional": 1.109816227719642,
+        "gain": 1.935265141435761,
+        "rotation_pass": 49,
+        "joint": 16,
+        "moving": 192,
+        "direction_pass": 114,
+        "undefined": 0,
+        "center_pass": 124,
+        "focal_ratio": 1.7259215626579065,
+        "focal_bias": 0.724388896281161,
+        "focal_mape": 0.724388896281161,
+        "solver_pass": 91,
+        "solver_missing": 0,
+        "solver_rotation": 1.5641277523529802,
+        "solver_gain": 0.6506179331744366
+      },
+      "wide_small": {
+        "n": 192,
+        "rotation": 3.455063460629184,
+        "identity": 1.8716621307606893,
+        "fractional": 1.900438547542466,
+        "gain": 1.340202192720869,
+        "rotation_pass": 60,
+        "joint": 24,
+        "moving": 192,
+        "direction_pass": 98,
+        "undefined": 0,
+        "center_pass": 104,
+        "focal_ratio": 1.7346989595546172,
+        "focal_bias": 0.7534508968550337,
+        "focal_mape": 0.7534508968550337,
+        "solver_pass": 187,
+        "solver_missing": 0,
+        "solver_rotation": 0.6494542408044702,
+        "solver_gain": 0.6705657235605712
+      },
+      "wide_large": {
+        "n": 192,
+        "rotation": 6.073086146518434,
+        "identity": 7.754028827437142,
+        "fractional": 0.8369317007177609,
+        "gain": 1.7699436472230694,
+        "rotation_pass": 16,
+        "joint": 7,
+        "moving": 192,
+        "direction_pass": 85,
+        "undefined": 0,
+        "center_pass": 86,
+        "focal_ratio": 1.4693421270125187,
+        "focal_bias": 0.4723773758723592,
+        "focal_mape": 0.4723773758723592,
+        "solver_pass": 115,
+        "solver_missing": 0,
+        "solver_rotation": 1.9770747137983733,
+        "solver_gain": 0.7511399549329495
+      },
+      "wide_positive": {
+        "n": 192,
+        "rotation": 4.878434837306153,
+        "identity": 4.8128454790989155,
+        "fractional": 1.3471137858551687,
+        "gain": 0.9150943983090535,
+        "rotation_pass": 42,
+        "joint": 19,
+        "moving": 192,
+        "direction_pass": 63,
+        "undefined": 0,
+        "center_pass": 65,
+        "focal_ratio": 1.521150263886039,
+        "focal_bias": 0.5295188632817606,
+        "focal_mape": 0.5295188632817606,
+        "solver_pass": 157,
+        "solver_missing": 0,
+        "solver_rotation": 1.229167774130706,
+        "solver_gain": 0.7349392735215994
+      },
+      "wide_negative": {
+        "n": 192,
+        "rotation": 4.649714769841466,
+        "identity": 4.8128454790989155,
+        "fractional": 1.3902564624050584,
+        "gain": 2.195051441634885,
+        "rotation_pass": 34,
+        "joint": 12,
+        "moving": 192,
+        "direction_pass": 120,
+        "undefined": 0,
+        "center_pass": 125,
+        "focal_ratio": 1.6828908226810968,
+        "focal_bias": 0.6963094094456322,
+        "focal_mape": 0.6963094094456322,
+        "solver_pass": 145,
+        "solver_missing": 0,
+        "solver_rotation": 1.3973611804721378,
+        "solver_gain": 0.6867664049719213
+      }
+    },
+    "cells": [
+      {
+        "condition": [
+          0.0,
+          0.035,
+          -1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 2.0359001970506814,
+        "identity": 1.8716621307606893,
+        "fractional": 1.1727038514832964,
+        "gain": 1.993686680582141,
+        "rotation_pass": 27,
+        "joint": 27,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.5416780778994927,
+        "focal_bias": 0.8137389151758738,
+        "focal_mape": 0.8137389151758738,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.6991426184806891,
+        "solver_gain": 0.6287254536069772
+      },
+      {
+        "condition": [
+          0.0,
+          0.035,
+          -1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 1.4732915979946688,
+        "identity": 1.8716621307606893,
+        "fractional": 0.8685149880576007,
+        "gain": 1.368083079817769,
+        "rotation_pass": 39,
+        "joint": 39,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.6144166256372745,
+        "focal_bias": 0.3453471880310621,
+        "focal_mape": 0.3453471880310621,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.4196551428360073,
+        "solver_gain": 0.7766086110080851
+      },
+      {
+        "condition": [
+          0.0,
+          0.035,
+          1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 1.8330503668791212,
+        "identity": 1.8716621307606893,
+        "fractional": 1.0219307552818375,
+        "gain": 1.7548851444277338,
+        "rotation_pass": 29,
+        "joint": 29,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.6307162161056812,
+        "focal_bias": 0.9184896660066839,
+        "focal_mape": 0.9184896660066839,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.7626206166394095,
+        "solver_gain": 0.5936520891793534
+      },
+      {
+        "condition": [
+          0.0,
+          0.035,
+          1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 1.4958325906536587,
+        "identity": 1.8716621307606893,
+        "fractional": 0.8723821312801072,
+        "gain": 1.3407489789168725,
+        "rotation_pass": 37,
+        "joint": 37,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.622414543078496,
+        "focal_bias": 0.35201211923208,
+        "focal_mape": 0.35201211923208,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.4268116722403364,
+        "solver_gain": 0.7738963408899244
+      },
+      {
+        "condition": [
+          0.0,
+          0.145,
+          -1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 4.9087390047008554,
+        "identity": 7.75402882743714,
+        "fractional": 0.6718510089881521,
+        "gain": 1.6515079834786839,
+        "rotation_pass": 3,
+        "joint": 3,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.3082951800181315,
+        "focal_bias": 0.5391708000213313,
+        "focal_mape": 0.5391708000213313,
+        "solver_pass": 17,
+        "solver_missing": 0,
+        "solver_rotation": 2.2992192896183883,
+        "solver_gain": 0.7076080658959825
+      },
+      {
+        "condition": [
+          0.0,
+          0.145,
+          -1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 4.0087107584830415,
+        "identity": 7.75402882743714,
+        "fractional": 0.5623139735819743,
+        "gain": 1.4687300447422997,
+        "rotation_pass": 9,
+        "joint": 9,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.5137749291383302,
+        "focal_bias": 0.26147910761527526,
+        "focal_mape": 0.26147910761527526,
+        "solver_pass": 40,
+        "solver_missing": 0,
+        "solver_rotation": 1.4328227142913912,
+        "solver_gain": 0.8221651689786595
+      },
+      {
+        "condition": [
+          0.0,
+          0.145,
+          1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 4.890045257248471,
+        "identity": 7.75402882743714,
+        "fractional": 0.6614956824084398,
+        "gain": 1.6501535218278303,
+        "rotation_pass": 3,
+        "joint": 3,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.3011423888114781,
+        "focal_bias": 0.5307557515429157,
+        "focal_mape": 0.5307557515429157,
+        "solver_pass": 17,
+        "solver_missing": 0,
+        "solver_rotation": 2.2841383497280803,
+        "solver_gain": 0.7088448106567085
+      },
+      {
+        "condition": [
+          0.0,
+          0.145,
+          1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 3.7020801433685904,
+        "identity": 7.75402882743714,
+        "fractional": 0.5079272963242422,
+        "gain": 1.4238014558530763,
+        "rotation_pass": 7,
+        "joint": 7,
+        "moving": 0,
+        "direction_pass": 0,
+        "undefined": 0,
+        "center_pass": 0,
+        "focal_ratio": 1.5161126576937163,
+        "focal_bias": 0.2634272147447635,
+        "focal_mape": 0.2634272147447635,
+        "solver_pass": 41,
+        "solver_missing": 0,
+        "solver_rotation": 1.4091252199193403,
+        "solver_gain": 0.8229492241421923
+      },
+      {
+        "condition": [
+          0.16,
+          0.035,
+          -1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 2.9993401048560684,
+        "identity": 1.8716621307606893,
+        "fractional": 1.6553566827496347,
+        "gain": 2.507645160413583,
+        "rotation_pass": 13,
+        "joint": 5,
+        "moving": 48,
+        "direction_pass": 33,
+        "undefined": 0,
+        "center_pass": 35,
+        "focal_ratio": 1.8836897749167223,
+        "focal_bias": 1.216105617549085,
+        "focal_mape": 1.216105617549085,
+        "solver_pass": 29,
+        "solver_missing": 0,
+        "solver_rotation": 0.8941335546603334,
+        "solver_gain": 0.5253675134649471
+      },
+      {
+        "condition": [
+          0.16,
+          0.035,
+          -1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 2.226034597473982,
+        "identity": 1.8716621307606893,
+        "fractional": 1.22519072154079,
+        "gain": 1.8104177878764507,
+        "rotation_pass": 29,
+        "joint": 9,
+        "moving": 48,
+        "direction_pass": 19,
+        "undefined": 0,
+        "center_pass": 23,
+        "focal_ratio": 1.8806633937817354,
+        "focal_bias": 0.5672194948181128,
+        "focal_mape": 0.5672194948181128,
+        "solver_pass": 43,
+        "solver_missing": 0,
+        "solver_rotation": 0.5886352672401395,
+        "solver_gain": 0.6870581336183168
+      },
+      {
+        "condition": [
+          0.16,
+          0.035,
+          1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 2.5274254335802504,
+        "identity": 1.8716621307606893,
+        "fractional": 1.3691977917587435,
+        "gain": 1.8937823935243483,
+        "rotation_pass": 28,
+        "joint": 0,
+        "moving": 48,
+        "direction_pass": 1,
+        "undefined": 0,
+        "center_pass": 2,
+        "focal_ratio": 1.7886622697114944,
+        "focal_bias": 1.1043085526017584,
+        "focal_mape": 1.1043085526017584,
+        "solver_pass": 27,
+        "solver_missing": 0,
+        "solver_rotation": 0.8274137003019363,
+        "solver_gain": 0.5595889282838028
+      },
+      {
+        "condition": [
+          0.16,
+          0.035,
+          1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 1.6748080544165844,
+        "identity": 1.8716621307606893,
+        "fractional": 0.9656888589929067,
+        "gain": 1.3853389758871284,
+        "rotation_pass": 36,
+        "joint": 1,
+        "moving": 48,
+        "direction_pass": 2,
+        "undefined": 0,
+        "center_pass": 3,
+        "focal_ratio": 1.6640643569139333,
+        "focal_bias": 0.38672029742827785,
+        "focal_mape": 0.38672029742827785,
+        "solver_pass": 42,
+        "solver_missing": 0,
+        "solver_rotation": 0.45136468755632597,
+        "solver_gain": 0.7616386352904803
+      },
+      {
+        "condition": [
+          0.16,
+          0.145,
+          -1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 6.131617804570586,
+        "identity": 7.75402882743714,
+        "fractional": 0.8259701938294285,
+        "gain": 1.8147253945114965,
+        "rotation_pass": 1,
+        "joint": 0,
+        "moving": 48,
+        "direction_pass": 41,
+        "undefined": 0,
+        "center_pass": 42,
+        "focal_ratio": 1.4516627501982908,
+        "focal_bias": 0.7078385296450483,
+        "focal_mape": 0.7078385296450483,
+        "solver_pass": 3,
+        "solver_missing": 0,
+        "solver_rotation": 2.7710985308035525,
+        "solver_gain": 0.6465468530114706
+      },
+      {
+        "condition": [
+          0.16,
+          0.145,
+          -1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 5.253148914745443,
+        "identity": 7.75402882743714,
+        "fractional": 0.7327473127587143,
+        "gain": 1.608272222941513,
+        "rotation_pass": 6,
+        "joint": 2,
+        "moving": 48,
+        "direction_pass": 21,
+        "undefined": 0,
+        "center_pass": 24,
+        "focal_ratio": 1.6876703317348773,
+        "focal_bias": 0.4063919431123978,
+        "focal_mape": 0.4063919431123978,
+        "solver_pass": 16,
+        "solver_missing": 0,
+        "solver_rotation": 2.002643656707896,
+        "solver_gain": 0.743499232603012
+      },
+      {
+        "condition": [
+          0.16,
+          0.145,
+          1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 6.819014096874575,
+        "identity": 7.75402882743714,
+        "fractional": 0.9340798548115709,
+        "gain": 1.9264590765713914,
+        "rotation_pass": 2,
+        "joint": 0,
+        "moving": 48,
+        "direction_pass": 1,
+        "undefined": 0,
+        "center_pass": 2,
+        "focal_ratio": 1.4827848558242505,
+        "focal_bias": 0.7444527715579419,
+        "focal_mape": 0.7444527715579419,
+        "solver_pass": 3,
+        "solver_missing": 0,
+        "solver_rotation": 2.8810379496670717,
+        "solver_gain": 0.6320248531053468
+      },
+      {
+        "condition": [
+          0.16,
+          0.145,
+          1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 4.647261585986161,
+        "identity": 7.75402882743714,
+        "fractional": 0.6455586785039306,
+        "gain": 1.5778943286400846,
+        "rotation_pass": 4,
+        "joint": 1,
+        "moving": 48,
+        "direction_pass": 3,
+        "undefined": 0,
+        "center_pass": 2,
+        "focal_ratio": 1.5326324793008657,
+        "focal_bias": 0.2771937327507215,
+        "focal_mape": 0.2771937327507215,
+        "solver_pass": 35,
+        "solver_missing": 0,
+        "solver_rotation": 1.4779901537106304,
+        "solver_gain": 0.8164652012404798
+      },
+      {
+        "condition": [
+          0.72,
+          0.035,
+          -1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 4.3284908874505215,
+        "identity": 1.8716621307606893,
+        "fractional": 2.3508625580709737,
+        "gain": 3.1040831246715643,
+        "rotation_pass": 8,
+        "joint": 2,
+        "moving": 48,
+        "direction_pass": 30,
+        "undefined": 0,
+        "center_pass": 33,
+        "focal_ratio": 1.9451053933455393,
+        "focal_bias": 1.2883592862888702,
+        "focal_mape": 1.2883592862888702,
+        "solver_pass": 45,
+        "solver_missing": 0,
+        "solver_rotation": 0.9077678642295051,
+        "solver_gain": 0.5188326573965174
+      },
+      {
+        "condition": [
+          0.72,
+          0.035,
+          -1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 3.0885160590466403,
+        "identity": 1.8716621307606893,
+        "fractional": 1.723278193201698,
+        "gain": 2.234863176330785,
+        "rotation_pass": 18,
+        "joint": 5,
+        "moving": 48,
+        "direction_pass": 21,
+        "undefined": 0,
+        "center_pass": 22,
+        "focal_ratio": 1.7351337797366655,
+        "focal_bias": 0.44594481644722134,
+        "focal_mape": 0.44594481644722134,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.4892222869446045,
+        "solver_gain": 0.7617142851269922
+      },
+      {
+        "condition": [
+          0.72,
+          0.035,
+          1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 3.832108909848568,
+        "identity": 1.8716621307606893,
+        "fractional": 2.109382563695102,
+        "gain": -0.6600386998329577,
+        "rotation_pass": 12,
+        "joint": 6,
+        "moving": 48,
+        "direction_pass": 26,
+        "undefined": 0,
+        "center_pass": 29,
+        "focal_ratio": 1.6437608828911414,
+        "focal_bias": 0.9338363328131079,
+        "focal_mape": 0.9338363328131079,
+        "solver_pass": 46,
+        "solver_missing": 0,
+        "solver_rotation": 0.7759021500031767,
+        "solver_gain": 0.5893562190262859
+      },
+      {
+        "condition": [
+          0.72,
+          0.035,
+          1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 2.5711379861710077,
+        "identity": 1.8716621307606893,
+        "fractional": 1.4182308752020916,
+        "gain": 0.6819011697140832,
+        "rotation_pass": 22,
+        "joint": 11,
+        "moving": 48,
+        "direction_pass": 21,
+        "undefined": 0,
+        "center_pass": 20,
+        "focal_ratio": 1.6147957822451224,
+        "focal_bias": 0.34566315187093544,
+        "focal_mape": 0.34566315187093544,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 0.4249246620405949,
+        "solver_gain": 0.8123597326924893
+      },
+      {
+        "condition": [
+          0.72,
+          0.145,
+          -1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 6.966913081183978,
+        "identity": 7.75402882743714,
+        "fractional": 0.9237775878593677,
+        "gain": 1.9145253241762727,
+        "rotation_pass": 1,
+        "joint": 0,
+        "moving": 48,
+        "direction_pass": 41,
+        "undefined": 0,
+        "center_pass": 41,
+        "focal_ratio": 1.4809334450043166,
+        "focal_bias": 0.7422746411815491,
+        "focal_mape": 0.7422746411815491,
+        "solver_pass": 15,
+        "solver_missing": 0,
+        "solver_rotation": 2.7388811990691084,
+        "solver_gain": 0.6497299838299718
+      },
+      {
+        "condition": [
+          0.72,
+          0.145,
+          -1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 4.214939051684721,
+        "identity": 7.75402882743714,
+        "fractional": 0.5631075104881943,
+        "gain": 1.526734141360917,
+        "rotation_pass": 7,
+        "joint": 5,
+        "moving": 48,
+        "direction_pass": 28,
+        "undefined": 0,
+        "center_pass": 29,
+        "focal_ratio": 1.570390672637866,
+        "focal_bias": 0.30865889386488843,
+        "focal_mape": 0.30865889386488843,
+        "solver_pass": 37,
+        "solver_missing": 0,
+        "solver_rotation": 1.4535733716453334,
+        "solver_gain": 0.8167886935342041
+      },
+      {
+        "condition": [
+          0.72,
+          0.145,
+          1,
+          0.85
+        ],
+        "n": 48,
+        "rotation": 7.503445596828041,
+        "identity": 7.75402882743714,
+        "fractional": 1.0558128571450378,
+        "gain": 2.0169792821159978,
+        "rotation_pass": 3,
+        "joint": 1,
+        "moving": 48,
+        "direction_pass": 3,
+        "undefined": 0,
+        "center_pass": 2,
+        "focal_ratio": 1.409170731329001,
+        "focal_bias": 0.6578479192105895,
+        "focal_mape": 0.6578479192105895,
+        "solver_pass": 15,
+        "solver_missing": 0,
+        "solver_rotation": 2.685766375281631,
+        "solver_gain": 0.6582106165697829
+      },
+      {
+        "condition": [
+          0.72,
+          0.145,
+          1,
+          1.2
+        ],
+        "n": 48,
+        "rotation": 5.607046856376992,
+        "identity": 7.75402882743714,
+        "fractional": 0.8050288473784436,
+        "gain": 1.6215358412390906,
+        "rotation_pass": 5,
+        "joint": 1,
+        "moving": 48,
+        "direction_pass": 13,
+        "undefined": 0,
+        "center_pass": 14,
+        "focal_ratio": 1.4168736590788915,
+        "focal_bias": 0.1807280492324096,
+        "focal_mape": 0.1807280492324096,
+        "solver_pass": 48,
+        "solver_missing": 0,
+        "solver_rotation": 1.0300779091974208,
+        "solver_gain": 0.8798305257978397
+      }
+    ]
+  },
+  "secondary": {
+    "translation": {
+      "mean": -0.453125,
+      "low": -0.5286458333333334,
+      "high": -0.3802083333333333
+    },
+    "center": {
+      "mean": -0.453125,
+      "low": -0.5286458333333333,
+      "high": -0.38020833333333326
+    },
+    "lens_response": {
+      "mean": 0.07811552950013909,
+      "low": 0.04853544303407077,
+      "high": 0.11097254328286414
+    }
+  },
+  "rotation_swap_minus_intact": {
+    "mean": 1.6720365082125899,
+    "low": 1.444998675085934,
+    "high": 1.8951402006829794
+  }
+}
