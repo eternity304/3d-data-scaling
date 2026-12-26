@@ -1,0 +1,36 @@
+# Local credentials and machine settings
+.env
+.env.*
+!.env.example
+.netrc
+*.pem
+*.key
+.huggingface/
+token
+stored_tokens
+secrets/
+
+# Local environments and caches
+.venv/
+__pycache__/
+*.py[cod]
+.pytest_cache/
+.ruff_cache/
+.mypy_cache/
+.cache/
+*.egg-info/
+build/
+dist/
+
+# Large artifacts belong in scratch
+/datasets/
+/runs/
+/logs/
+/outputs/
+/checkpoints/
+/wandb/
+slurm-*.out
+*.ckpt
+*.safetensors
+*.pt
+*.pth

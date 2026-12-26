@@ -1,0 +1,46 @@
+# Research handoff
+
+Last checked 2026-12-25, Toronto time. Start with [AGENTS.md](AGENTS.md).
+
+## State and next action
+
+The user chose **VGGT-Ω** for the first experiments. Step 1 covers reconnaissance and access checks. Read the [review](research/literature-review.md) and [experiment plan](research/experiment-plan.md). There is no local benchmark result, training environment, staged dataset or queued job. The earlier 20,000 B200-hour figure was a planning estimate. No allocation of that size has been established.
+
+Next, build a CPU-only deterministic fixture for two alternative view tuples from one scene, using the [Ω loader contract](https://github.com/facebookresearch/vggt-omega/blob/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6/training/README.md). Check pose direction, depth units, masks, frame ordering, known reprojection and exact replay. Then verify one accessible source's image and annotation pairs before scaling storage. Run a checkpoint smoke test before any attribution study. Keep the first experiments deliverable even if DINOv3 access remains unavailable.
+
+## Cluster observations
+
+- Clone at `/project/def-jacobson/harryscz/3d-data-scaling`. Initial checkout had an unborn main branch and an origin remote.
+- Login host observed as tlogin03. Environment reports Killarney, Slurm association reports tidewater. User harryscz has the **def-jacobson** association. Use that account even if datasets use another project's storage.
+- Source `scripts/cluster-env.sh` in Bash. Private work root is `/scratch/harryscz/3d-data-scaling`. Subdirectories include datasets, cache, logs, runs and papers. Scratch quota reported by the user was 2048 GiB. Use scratch first. Fallback storage is `/project/temposparse4d-jacobson` (user reported 10 TiB project quota). Recheck free space and write access before using shared space. Keep irreplaceable manifests out of temporary storage.
+- Slurm rejects requests from /home. A dry run from the clone succeeded with the command below. Observed B200 partition wall limits were b200_b1 8 hours, b200_b2 3 days, b200_b3 7 days, b200_b4 14 days and interac 3 hours. These observations do not guarantee capacity, queue time or actual execution.
+- Login Python was 3.11.4, without huggingface_hub in the base interpreter. Record modules, pinned dependencies, CUDA and PyTorch versions when building the environment. No site defaults were changed.
+
+```bash
+cd /project/def-jacobson/harryscz/3d-data-scaling
+source scripts/cluster-env.sh
+sbatch --test-only --account=def-jacobson --gres=gpu:b200:1 \
+  --cpus-per-task=2 --mem=8G --time=00:05:00 --wrap='true'
+```
+
+## Private authentication and verified access
+
+The existing Hugging Face file is `~/.cache/huggingface/token`, owner-only mode 0600. The user can replace its single token line privately if rotating credentials. No additional file is needed. Use [standard Hub credential discovery](https://huggingface.co/docs/huggingface_hub/main/en/package_reference/environment_variables). The environment script moves bulk caches and leaves the credential location alone. Never print token values or signed download URLs.
+
+An authenticated identity request returned 200. These checks used metadata and HEAD requests on the login node. A redirect indicates permission to attempt a file download at check time. File contents, checksums and compute-node connectivity remain untested.
+
+| Resource | Revision and evidence | Consequence |
+| --- | --- | --- |
+| [VGGT-Ω reference](https://huggingface.co/facebook/VGGT-Omega/blob/1041e80fc0e911235d3426b0a3d9a81075111a53/vggt_omega_1b_416_reproduce.pt) | `1041e80fc0e911235d3426b0a3d9a81075111a53`, HEAD 302, 4,576,703,488 bytes | Use 416 resolution for the initial reference. |
+| [UCo3D annotations](https://huggingface.co/datasets/facebook/uco3d/tree/56f6662a6aada86f8da7a6087330ba46e7e48dd3/vggt_omega_anno) | `56f6662a6aada86f8da7a6087330ba46e7e48dd3`, 228 matching paths, 00.tar HEAD 302, 47,183,534,080 bytes | Inspect shard indexes and match source RGB first. Avoid a bulk mirror. |
+| [DINOv3 ViT-L/16](https://huggingface.co/facebook/dinov3-vitl16-pretrain-lvd1689m) | `ea8dc2863c51be0a264bab82070e3e8836b02d51`, model.safetensors HEAD 403 GatedRepo | Independent initialization may require user access approval. Check the upstream checkpoint format and conversion separately. The Ω checkpoint pilot can proceed. |
+
+## Upstream source audit
+
+These are pinned source inspections, not training reproductions. Keep upstream source separate from local wrappers and record any patches.
+
+- [VGGT-Ω training](https://github.com/facebookresearch/vggt-omega/blob/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6/training/README.md) is the primary implementation. Its released training cleanup was checked over a few steps. The [config](https://github.com/facebookresearch/vggt-omega/blob/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6/training/config/default.yaml) uses AdamW, a multitask loss and synthetic-specific terms. Save a resolved config per run. Use a fresh checkpoint directory per intervention because auto-resume takes priority over initialization.
+- The [Ω loader](https://github.com/facebookresearch/vggt-omega/blob/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6/training/data/datasets/unified.py) can sample frames within a scene. Persist realized IDs including order, reference, augmentation and valid masks. Use camera-from-world OpenCV poses, aligned optical-axis z depth and consistent translations. The [released scene lists](https://github.com/facebookresearch/vggt-omega/tree/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6/training/valid_seqs) cover DL3DV, EDEN, Hypersim, MegaSynth, Mid-Air, MVS-Synth, SAIL-VOS and UCo3D. These are IDs. Each corresponding data source still needs checking.
+- [Original VGGT](https://github.com/facebookresearch/vggt/blob/a288dd0f14786c93483e45524328726ab7b1b4ce/training/README.md#L55) freezes the aggregator in its default fine-tuning configuration. [π³](https://github.com/yyfz/Pi3/blob/a65e87ee9fb84ee4fd7a15ff8d8a26d16119da99/README.md#L54) points to a separate training branch. Neither is the current experiment target.
+- [MapAnything](https://github.com/facebookresearch/map-anything/blob/b9e220cd778b8559e8a868a553bc6890e684ae94/mapanything/datasets/wai/blendedmvs.py#L76) is a sampling reference. Its BlendedMVS loader consumes a co-visibility map. Compare sampling policies inside Ω with the same tensors and budgets.
+- [dattri TracIn](https://github.com/TRAIS-Lab/dattri/blob/ef50a35e6cdfa358ca104b7655ef15dcb9650afe/dattri/algorithm/tracin.py#L63-L64) separates target and loss gradients. Test a single query and tuple manually before vectorization. [TRAK](https://github.com/MadryLab/trak/blob/35f8446f05342f116b798fcd918a0718cac0d597/trak/modelout_functions.py#L26-L83) requires explicit output and output-to-loss derivative definitions. Verify dense loss reduction before trusting a projected score.
