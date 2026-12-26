@@ -12,7 +12,7 @@ Last checked 2026-12-25, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 **Reversal complete.** [Protocol](research/reciprocal-protocol.md), code cd54806, same scratch folder under reverse. Off-path assignment gaps exceeded on-path gaps for both training directions in five of six pools. Training scenes with both paths proved competitive as scoring sources. Frozen comparisons indicated positive average change on both paths in every pool.
 
-**Next action.** Run the [equal-budget mixed training experiment](research/diversity-protocol.md) from the existing caches. No new GPU work.
+**User direction, 2026-12-25.** Ground experiments in published LLM attribution protocols. Mixed training is deferred without a run. The [reference protocol](research/tda-protocol.md) now takes priority. Reproduced five GPT-2 aggregate metrics and their intervals from the public files in scratch datasets/bergson-a9917de8. Next run the local per-query LDS and removal benchmark on CPU with fixed baselines before any further curation work.
 
 **Previous baseline study.** See the [results](research/regime-results.md) and [protocol](research/regime-protocol.md). Job 28370 ran from ea7de73. All eight fresh pools passed feature verification. The [replay guide](research/regime-replay.md) uses private scratch runs/regimes-28370. Never commit model features, projection weights or credentials.
 

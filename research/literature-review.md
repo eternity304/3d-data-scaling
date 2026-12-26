@@ -80,3 +80,7 @@ Continue with the [falsification plan](experiment-plan.md).
 ## Calibration control
 
 Schöps, Sattler and Pollefeys (CVPR 2019) introduced the [ETH3D SLAM benchmark](https://www.eth3d.net/). Its [camera and trajectory documentation](https://www.eth3d.net/slam_documentation) supports a small rotation-only check on measured poses. See the [motion protocol](motion-protocol.md) for the sequence, license and evaluation limits.
+
+## 5. LLM attribution as an experimental reference
+
+Use the [Bergson fine-tuning leaderboard](https://bergson.readthedocs.io/en/latest/leaderboard.html) and its [public GPT-2 retraining bank](https://huggingface.co/datasets/EleutherAI/bergson-wikitext-gpt2-leaderboard-bank) to check two different questions. Can summed attribution scores predict held-out query changes over random deletions? Does removing the strongest predicted proponents actually change each query's loss? [MAGIC](https://arxiv.org/abs/2504.16430) differentiates through training to estimate sensitivity to individual example weights. The [reference protocol](tda-protocol.md) fixes the local adaptation, baselines and cross-order test. Use LESS as a later selection reference once prediction and targeted interventions have been evaluated.

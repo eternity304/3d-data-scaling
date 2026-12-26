@@ -1,0 +1,55 @@
+{
+  "source": "https://huggingface.co/datasets/EleutherAI/bergson-wikitext-gpt2-leaderboard-bank",
+  "revision": "a9917de8a494bdf4ee272e4b1ac1eaab17f169bd",
+  "results": {
+    "magic": {
+      "lds": 0.9310632583122483,
+      "ci95": [
+        0.9244695384866283,
+        0.9362302842946678
+      ],
+      "removal": {
+        "qld": 0.10011552810668946,
+        "ci95": [
+          0.08982263422012329,
+          0.11167057180404663
+        ]
+      }
+    },
+    "magic_seed43": {
+      "lds": 0.8293983600937063,
+      "ci95": [
+        0.8154440306600858,
+        0.8403285513549488
+      ]
+    },
+    "gradient_dot": {
+      "lds": 0.1558787623895288,
+      "ci95": [
+        0.12992429922644036,
+        0.18029331416310124
+      ],
+      "removal": {
+        "qld": 0.01880545139312744,
+        "ci95": [
+          0.014685825586318969,
+          0.023599225401878355
+        ]
+      }
+    }
+  },
+  "sha256": {
+    "bank/validation.csv": "818f9979d5b3b0e04bfb0ab593623cef96c912a036448dc2fad49b9081e076ba",
+    "bank/subsets.json": "834f785b480b8d1bc38280cabe9248afbd1c6886389d045eee9451432d762aa2",
+    "magic_seed43/validation.csv": "e7c291618ff1dda2c8340c4b9041fa2c0a92d64ef4fb0186164df6be09aef24e",
+    "scores/gradient_dot/info.json": "7697ef5c87cecd1af75bc900e84e1db1f375a4e0e6b5e6c1a716ddc6d019b132",
+    "scores/gradient_dot/scores.bin": "b2112c65dc7cb4ebd6a80c542b7e82013ee84545b69e89da9345278910d10910",
+    "lds/lds_magic.json": "1c060ff3556a4b3ce5bbfd896d48d3f19c3011a0a871965f4dfc8d86e2c7ca5e",
+    "lds/lds_magic_seed43.json": "f03d6a9109843b2c0731b48b085f0bde18b2f79ffa7790826ae92a6f48a4e815",
+    "lds/lds_gradient_dot.json": "0fd64ff01a8f5bbe8cbfe7a76000aafd29ecc26af3f119e5b30232533e9598dc",
+    "qld/qld_magic.json": "8701dc4a8c7b3e9a24824e4b3022378718392b41a186380a9a15317d7602b44e",
+    "qld/qld_gradient_dot.json": "c3e8cad9b163ae331c7bc623ec880a1eee3b761d8b60c1be1a3e1ee2142d1a5c",
+    "filters/filter_magic/filter_proponents.csv": "de8723ccea7cdc8c19e1af4bf24020ee74d20f48519c30cf8aa9095eb5ffdafe",
+    "filters/filter_gradient_dot/filter_proponents.csv": "87951d4c98f183fe710ffda0f01f82df11a27aa34972a01edf02969a1d1c65be"
+  }
+}
