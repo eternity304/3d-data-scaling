@@ -8,10 +8,8 @@ import numpy as np
 import torch
 
 from .balanced_run import write
-from .tda_design import METHODS, order, proponents, removals
+from .tda_design import METHODS, REPEAT_SEEDS, order, proponents, removals
 from .tda_run import load, replay
-
-REPEAT_SEEDS = (44, 45, 46, 47)
 
 
 def run(cache: Path, original: Path, output: Path) -> None:

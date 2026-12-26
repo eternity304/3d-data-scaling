@@ -8,6 +8,12 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Current evidence from the LLM attribution benchmark
+
+Start with the [results and decision](research/tda-results.md), [protocol](research/tda-protocol.md) and [replication](research/tda-repeat.md). We verified five published GPT-2 statistics against EleutherAI's released measurements. On VGGT-Ω the same-order removal ranking was strong, but it did not transfer reliably to other training orders. Keep large-scale data selection on hold.
+
+The [direction study](research/motion-results.md) and [mixture controls](research/mixture-results.md) are earlier exploratory tests of assignment choice.
+
 ## Prospective comparison of scoring cameras
 
 [Eight fresh scene pools](research/regime-results.md) showed little average benefit from switching scoring views to match evaluation. Read the [protocol](research/regime-protocol.md), [measurements](research/regimes-28370) and [CPU replay instructions](research/regime-replay.md).
@@ -22,4 +28,4 @@ The [VGGT-Ω pilot and replication](research/pilot-results.md) measured final-la
 
 ## Local checks
 
-Run `python3 -m unittest discover -s tests -v` from the repository root. The offline analysis and repository checks run with the standard library. Use the [pilot environment](research/reproduce.md) for all geometry and model tests. No tests require GPU allocation or credentials.
+Run `python3 -m unittest discover -s tests -v` from the repository root. Use Python 3.11 with NumPy and Pillow for the archived analyses and camera tests. Use the [pilot environment](research/reproduce.md) for all geometry and model tests. No tests require GPU allocation or credentials.

@@ -11,6 +11,7 @@ K = 3
 EPOCHS = 4
 BATCH = 32
 SEEDS = (42, 43)
+REPEAT_SEEDS = (44, 45, 46, 47)
 REMOVAL_SEED = 20261225
 METHODS = ("trajectory", "dot", "cosine", "norm", "wrong_query")
 

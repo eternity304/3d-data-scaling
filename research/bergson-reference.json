@@ -38,6 +38,7 @@
       }
     }
   },
+  "observed_seed_agreement": 0.8808929288047359,
   "sha256": {
     "bank/validation.csv": "818f9979d5b3b0e04bfb0ab593623cef96c912a036448dc2fad49b9081e076ba",
     "bank/subsets.json": "834f785b480b8d1bc38280cabe9248afbd1c6886389d045eee9451432d762aa2",

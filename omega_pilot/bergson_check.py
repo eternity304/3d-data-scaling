@@ -67,6 +67,7 @@ def verify(root: Path) -> dict:
         changes = np.array([float(r["filtered_loss"])-float(r["baseline_loss"]) for r in rows])
         results[name]["removal"] = checked(qld(changes), "qld", name)
     return dict(source=SOURCE, revision=REVISION, results=results,
+                observed_seed_agreement=lds(diff, cross)["lds"],
                 sha256={name: hashlib.sha256((root/name).read_bytes()).hexdigest() for name in FILES})
 
 
