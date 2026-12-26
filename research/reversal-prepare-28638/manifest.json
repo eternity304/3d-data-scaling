@@ -1,0 +1,190 @@
+{
+  "checks": {
+    "eligible": true,
+    "total": 4608,
+    "passed": 4608,
+    "min_visible": 74,
+    "control_pairs": 768,
+    "matched_layouts": 16,
+    "matched": {
+      "5": 309,
+      "10": 495,
+      "20": 636
+    },
+    "arms": {
+      "opposing": [
+        0.8590144170576769,
+        34.4894256224251,
+        5.443374758938834
+      ],
+      "reinforcing": [
+        0.7438882079115049,
+        81.35608364903057,
+        5.335253909443182
+      ],
+      "depth_control": [
+        0.716626906536035,
+        77.1260684754774,
+        14.091623822576961
+      ]
+    }
+  },
+  "files": [
+    {
+      "name": "780000-416.npy",
+      "sha256": "82c7e426e50b2515168f12c7b1e85e51b070a1f1c82ae2afd6135a5857a48802"
+    },
+    {
+      "name": "780000-512.npy",
+      "sha256": "03eb3c08a586cb94e6045a4c146fd8047b2de5665a1c1e38ff9c802d8f5ed7af"
+    },
+    {
+      "name": "780001-416.npy",
+      "sha256": "967a6b493e2665b9974714c39156c8ec37fca47df9e9f43ac1ed1c4307e0ddce"
+    },
+    {
+      "name": "780001-512.npy",
+      "sha256": "2af3da8b9aa48a1e14db5f89343cd08772440e530d0b862505ec9d4fd155b943"
+    },
+    {
+      "name": "780002-416.npy",
+      "sha256": "d70c986de8a27d210b72a5b42a8c890fdf85d98f75d752b6be1cc483625bcd33"
+    },
+    {
+      "name": "780002-512.npy",
+      "sha256": "7502d75ec1294e0771744d7894938e4ed48f4f020c4cf4d4e8df4c4c27ebf633"
+    },
+    {
+      "name": "780003-416.npy",
+      "sha256": "11df20bdfd30887d4f19c92fe9d3c97d019d63f0c980a8575597ddd152f4cfa1"
+    },
+    {
+      "name": "780003-512.npy",
+      "sha256": "4937b7de90aa177814f52a460c25121bfa8db171d48d3657706ec71650681b3d"
+    },
+    {
+      "name": "780004-416.npy",
+      "sha256": "7f47e62a9f9cc0e943347d915a8e1eb4b2510846744461033f9bc49ac6dc3776"
+    },
+    {
+      "name": "780004-512.npy",
+      "sha256": "4f1507686a6a04a9a1a0ecdb5fe98e52de10c2a2f8cf6df6906c7b6f6f885e43"
+    },
+    {
+      "name": "780005-416.npy",
+      "sha256": "33311a847106593b39dc574dedc5ade43edb09181e10a31a0b460e56cef41703"
+    },
+    {
+      "name": "780005-512.npy",
+      "sha256": "d61e6e9340889e55e0f0a15654baa0515d4ceb3cc9a9dc1a175bc9122b018e54"
+    },
+    {
+      "name": "780006-416.npy",
+      "sha256": "012d24b2949d1577dacdd50ac6773934ffe0b9628c784041516a71da0431eae5"
+    },
+    {
+      "name": "780006-512.npy",
+      "sha256": "de5e46121b9e80ce1c4d02f2b619efe46015598bc29795ea955049d601cacfb5"
+    },
+    {
+      "name": "780007-416.npy",
+      "sha256": "8683cb6bb1baecaf3f72a815e2075f4da22a88722ac66cfac55643f56b1f3036"
+    },
+    {
+      "name": "780007-512.npy",
+      "sha256": "d7b363795547b79ba3fb636a8d8ccbf3a0956be6748e0067389dc24d0596bb7d"
+    },
+    {
+      "name": "780008-416.npy",
+      "sha256": "206f3081670492a0381c497a3e5124a6a13c503e1e1cf16ed97f43ca26c1f296"
+    },
+    {
+      "name": "780008-512.npy",
+      "sha256": "3d7e19c3fc3fb746a4222899d776c5128f4c71397418b01f8c05acf94e45c0be"
+    },
+    {
+      "name": "780009-416.npy",
+      "sha256": "c1145ec1eb7f1abf856fb1be0e86e2a281c604ae6f80de051cda01d8db20ff90"
+    },
+    {
+      "name": "780009-512.npy",
+      "sha256": "60c3c154ce1f8283a2ba277f7681571e3ba0a9ec4a81aeab54d0431e18d177bf"
+    },
+    {
+      "name": "780010-416.npy",
+      "sha256": "fb6234eefbdf67a4f3161540afabd48fbae89ec71854750878d1d032ac4e47da"
+    },
+    {
+      "name": "780010-512.npy",
+      "sha256": "f3b5149758c1c3953fe8252d6806948aab36a9bfe2f2383277e39f6c035fe0e9"
+    },
+    {
+      "name": "780011-416.npy",
+      "sha256": "f6d9917ec9ce7c073e38f611aff84e240e0776c8751f3d5e6289d2af5c67e89e"
+    },
+    {
+      "name": "780011-512.npy",
+      "sha256": "4580dd61d3ede1f72942e3bbc1a0fcee59bb835ee62fefb390576f7214609b96"
+    },
+    {
+      "name": "780012-416.npy",
+      "sha256": "c20d90bc16bceffd06bccb14b6b930568287eb96291ae3fbdfc9a22888393922"
+    },
+    {
+      "name": "780012-512.npy",
+      "sha256": "9cdcb1c1d7e5e98a1bcb79eb5c6448d05a93f844f2e1fed388716501063d338c"
+    },
+    {
+      "name": "780013-416.npy",
+      "sha256": "f4d675bfe4dedb06cf1060577cb910464692eb678d14a644953071c35befa98d"
+    },
+    {
+      "name": "780013-512.npy",
+      "sha256": "2945c49f201680eb15c9ced2cd50a135d9c164c5a55c59d0b5858d9c94994ec6"
+    },
+    {
+      "name": "780014-416.npy",
+      "sha256": "2bc0bd99c809492cc6fce5a808b18d2ea8aa41528be2f6c06a87c9fb09bde666"
+    },
+    {
+      "name": "780014-512.npy",
+      "sha256": "7e0334605831a0aeca6926c324c250f1eaa4e112f1aba9384098c423991b78a6"
+    },
+    {
+      "name": "780015-416.npy",
+      "sha256": "d9a626ac7046fe3023bb02f13d283fca6068bb64ec066e04d8101c98d1ed855e"
+    },
+    {
+      "name": "780015-512.npy",
+      "sha256": "e2a73dfa456cbf89cf38dd8909512afee907571284149e9c4b5c55bcee4963f5"
+    }
+  ],
+  "sha256": "a1db520fe97fcc0b7ab2a8d594fa4b1990416ac81d7ff707d1181d76cece95fe",
+  "arms": [
+    "opposing",
+    "reinforcing",
+    "depth_control"
+  ],
+  "sizes": [
+    416,
+    512
+  ],
+  "columns": [
+    "seed",
+    "baseline",
+    "magnitude",
+    "lens",
+    "travel",
+    "arm"
+  ],
+  "geometry": [
+    "visibility",
+    "shift416",
+    "parallax_deg"
+  ],
+  "oracle": [
+    "rotation",
+    "direction",
+    "gain"
+  ]
+}
