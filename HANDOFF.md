@@ -76,3 +76,7 @@ Live Tidewater config showed PriorityDecayHalfLife=4-00:00:00, PriorityCalcPerio
 Jobs 28339, 28342 and 28347 together incurred 21,300 × 179 = 3,812,700 weighted seconds before decay, or 0.04972 B200-hours. At the snapshot, sshare reported RawUsage=3809034 for both the account and user, user FairShare=0.231788 and account LevelFS=0.484894. No before-run factor was recorded. FairShare is a relative rank, not a remaining allowance. An ended job's usage contribution decays by 50% every four days. The rank also depends on other users and accounts. No fixed queue recovery time follows from the half-life.
 
 Recheck with `sshare -l -A def-jacobson -u "$USER"`, `scontrol show config | grep Priority`, `scontrol show partition b200_b1` and `sacct -X -j JOBID -o JobID,ElapsedRaw,AllocTRES%130`. Capture a timestamped pre-run snapshot before scaling up. See Slurm's [Fair Tree](https://slurm.schedmd.com/fair_tree.html), [sshare](https://slurm.schedmd.com/sshare.html) and [TRES billing](https://slurm.schedmd.com/tres.html) documentation.
+
+## Balanced experiment · 2026-12-25
+
+The offline audit found exactly two complementary arms balanced in every batch across the three archived conditions. No saved features supported new assignments. CPU design and gradient tests passed. [Protocol](research/balanced-protocol.md) freezes evaluation before new observations. One five-minute maximum B200 job is planned to extract 160 camera feature sets and compare projection updates. At 22:03 Toronto time the user FairShare was 0.231788, RawUsage 3802166.

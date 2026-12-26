@@ -1,0 +1,19 @@
+# Balanced rotation experiment · protocol before submission
+
+## Decision
+
+Does matching the scoring rule to the optimizer improve view selection over gradient magnitude and simple camera descriptors? This is a follow-up to the [earlier pilot](pilot-results.md). Only one of its 16 AdamW pair assignments in the original order or repeat history had an order with two wide observations in each batch. Feature tensors were discarded. The new run will save them on scratch so alternative scores can use a CPU.
+
+## Fixed design
+
+- Four fresh procedural pools. For pool p from 0 through 3, add 1000 + 100p to scene IDs 0–15 for training, 20–23 for scoring and 30–33 for development. Scoring and development alternate narrow and wide. Use the [same renderer and model](pilot-protocol.md), unchanged. Preserve the original four-view baseline definitions and frame ordering.
+- Use four fixed groups of four training scenes. Choose two wide and two narrow within each group. There are 6⁴/2 = 648 unordered complementary assignments. Sample 24 pairs per pool without replacement with RNG seed 7300+p. Compare both forward and reverse batch order. Each scene and frame count stays fixed, while its supporting views change. The experimental unit for transfer is a scene pool. Pairs reuse scenes.
+- Run one 416 checkpoint pass per tuple on GPU. Verify replay against full forward angles. Save the penultimate camera features and quaternion projection on private scratch. Replay the last quaternion rows on CPU. Depth is excluded because its final projection shares no parameters with the camera projection and the earlier runs used no joint gradient clipping. Report only rotation. No natural-scene claim.
+- Use the same rotation loss, anchor-relative angles, SGD (0.0003) and AdamW (0.00001, no decay) as before. Independent projection copies and optimizer state per arm. Sum per-arm batch means for vectorized differentiation. Verify single-arm equivalence in tests.
+- Compute training gradients and the mean scoring-angle gradient at initialization. The matched predictor uses each optimizer's actual update equations on the ordered batch gradients **held fixed at initialization**, then takes the inner product of the predicted parameter decrease with the scoring gradient. The actual run recomputes gradients after every update. Compare to raw dot product, rotation gradient norm, co-visibility and mean absolute ground-truth yaw, preferring higher values. Replace the scoring gradient by the next pool's scoring gradient (cyclically) to test query specificity. No development data enter any predictor. Persist forecasts before intervention.
+- Primary endpoint is four-step AdamW selection on development scenes. For each assignment order, choose the predicted better arm. Report mean regret in degrees relative to choosing the lower-error arm, averaging over orders, pairs and then pools equally. Use half gap for score ties. Report sign accuracy, half credit for predicted or observed ties (observed absolute gaps at most 0.000001°). Exact score ties only. Do not count the two orders as independent replications. Report each pool separately. Check step one, scoring scenes and SGD as diagnostics. At step one only three distinct complementary choices exist per active batch.
+- An exploratory threshold for further study is 20% lower mean regret than the best of the three query-free controls (norm, visibility, yaw) and advantage over that same control in at least three pools. This is a screening decision. Require improvement over the other-query control before attributing gains to query specificity. Four pools cannot justify a large training run. Compare magnitudes against typical arm gaps before claiming practical value.
+
+## Cost
+
+Plan one B200 allocation with a five-minute maximum on def-jacobson. From the previous pilot expect roughly 0.02–0.04 GPU-hours. Run no sweeps. Reuse the cached features for subsequent analysis.
