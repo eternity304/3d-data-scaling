@@ -1,0 +1,8 @@
+{
+  "elapsed_seconds": 50.197535724029876,
+  "peak_allocated_gib": 7.416400909423828,
+  "arms": 24,
+  "steps": 96,
+  "replay_steps": 4,
+  "restored": true
+}

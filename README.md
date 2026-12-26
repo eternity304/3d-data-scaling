@@ -8,8 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
-The first milestone is evidence gathering. No model results are claimed. Start with the within-scene view substitution test proposed in the review before planning large runs.
+## First controlled experiment
+
+The [VGGT-Ω pilot and replication](research/pilot-results.md) measured final-layer adaptation on synthetic scenes. The primary gradient ranking was inconsistent across scene pools. Read the [protocol](research/pilot-protocol.md) and [reproduction instructions](research/reproduce.md) before extending it. All per-scene metrics are available for [offline analysis](research/runs).
 
 ## Local checks
 
-Run `python3 -m unittest discover -s tests -v` from the repository root. This checks the research references and scratch environment without network access, GPU allocation or knowledge of any token value.
+Run `python3 -m unittest discover -s tests -v` from the repository root. The offline analysis and repository checks run with the standard library. Use the [pilot environment](research/reproduce.md) for all geometry and model tests. No tests require GPU allocation or credentials.

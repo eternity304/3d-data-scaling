@@ -27,3 +27,16 @@ The script requires clean tracked pilot code. Each job creates its own directory
 ## Interpretation
 
 The runner records the full per-scene pose matrices, intrinsics, depth and image hashes in manifest.json. Exact inputs are procedural. pre.json records all original metrics and the predictions made before fitting. arms.json records each arm's assignments, order, losses and per-query outcomes. These three files plus settings.json, repeat.json and complete.json are sufficient to run the analysis. The evaluation order within an arm is four scoring scenes followed by four development scenes. The primary result pools the repeated pairs by averaging error differences across orders before counting signs. The rank correlation between paired contrasts is descriptive and differs from LDS.
+## Fresh-scene replication and offline audit
+
+Append `replication` after `scripts/pilot.sbatch` in both Slurm commands to run the fresh-scene comparison. The replication uses one common cache, then restores the checkpoint between the two optimizers. The output directories are `pilot-$job/adamw` and `pilot-$job/sgd`. Wall times in complete.json run from the start of the shared process and are cumulative.
+
+The [run records](runs) provide offline copies of the measured values. The JSON whitespace is compacted for storage. Compare any summary with the archived results via
+
+```bash
+python3 -B -m omega_pilot.analyze research/runs/28342-adamw
+python3 -B -m omega_pilot.analyze research/runs/28347-adamw
+python3 -B -m omega_pilot.analyze research/runs/28347-sgd
+```
+
+Each run has a revision.txt. For the exact first experiment use the runner at that revision. The joint analyzer was added later and understands both layouts. In scratch, pilot-28339 intentionally has no completion marker because exact replay failed. Do not analyze its predictions as a completed intervention.

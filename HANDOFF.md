@@ -4,9 +4,11 @@ Last checked 2026-12-25, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 ## State and next action
 
-The user chose **VGGT-Ω** for the first experiments. Step 1 covers reconnaissance and access checks. Read the [review](research/literature-review.md) and [experiment plan](research/experiment-plan.md). There is no local benchmark result, training environment, staged dataset or queued job. The earlier 20,000 B200-hour figure was a planning estimate. No allocation of that size has been established.
+**Pilot complete.** Start with the [results and limitations](research/pilot-results.md), [locked protocol](research/pilot-protocol.md) and [reproduction guide](research/reproduce.md). User-selected model is VGGT-Ω. The [review](research/literature-review.md) and [original proposal](research/experiment-plan.md) are background. The earlier 20,000 B200-hour estimate was provisional.
 
-Next, build a CPU-only deterministic fixture for two alternative view tuples from one scene, using the [Ω loader contract](https://github.com/facebookresearch/vggt-omega/blob/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6/training/README.md). Check pose direction, depth units, masks, frame ordering, known reprojection and exact replay. Then verify one accessible source's image and annotation pairs before scaling storage. Run a checkpoint smoke test before any attribution study. Keep the first experiments deliverable even if DINOv3 access remains unavailable.
+Job 28347 completed from 4bffa4f. Fresh AdamW rotation dot agreement was 7/8 versus 1/8 initially. Depth cosine fell from 8/8 to 2/8. Fresh SGD dot agreement was 8/8 on both metrics. Gradient norm matched all eight SGD rotation directions. All completed runs replayed exactly. The [records](research/runs) support analysis without a GPU. Scratch retains inputs, logs and run directories. No pilot jobs remain active.
+
+**Next action.** Before scaling, design paired assignments with exactly two wide scenes per four-scene batch in both arms and the same scene order. Unit-test balance and complement symmetry. On fresh SGD masks a simple wide-count rule already predicted all seven non-tied rotation signs. Quantify incremental benefit over gradient magnitude and geometry, then check calibrated real imagery. Keep the observed pilot separate from any confirmatory data. DINOv3 access is only relevant to independent initialization.
 
 ## Cluster observations
 
@@ -27,7 +29,7 @@ sbatch --test-only --account=def-jacobson --gres=gpu:b200:1 \
 
 The existing Hugging Face file is `~/.cache/huggingface/token`, owner-only mode 0600. The user can replace its single token line privately if rotating credentials. No additional file is needed. Use [standard Hub credential discovery](https://huggingface.co/docs/huggingface_hub/main/en/package_reference/environment_variables). The environment script moves bulk caches and leaves the credential location alone. Never print token values or signed download URLs.
 
-An authenticated identity request returned 200. These checks used metadata and HEAD requests on the login node. A redirect indicates permission to attempt a file download at check time. File contents, checksums and compute-node connectivity remain untested.
+An authenticated identity request returned 200. These checks used metadata and HEAD requests on the login node. A redirect indicates permission to attempt a file download at check time. At preflight no file contents were checked. The Ω checkpoint was subsequently downloaded and verified as recorded below. The UCo3D data were not downloaded.
 
 | Resource | Revision and evidence | Consequence |
 | --- | --- | --- |
@@ -49,7 +51,7 @@ These are pinned source inspections, not training reproductions. Keep upstream s
 
 Run `python3 scripts/sign_power.py` for the secondary sign test. Eight independent non-tied pairs have only 10.0% power at 75% true sign agreement. Use them for debugging and noise estimation. See the [assumptions and decision criteria](research/experiment-plan.md) before proposing a larger study. No model was run for this calculation.
 
-## 2026-12-25 · Pilot setup in progress
+## 2026-12-25 · Pilot execution history
 
 The user authorized the first controlled experiment. Use synthetic scenes rendered from known camera poses, with paired four-view inputs. Cache inputs to the official camera and dense final projections, then verify replay against the full model before fitting those projections. All other Ω parameters remain frozen. This is a local adaptation experiment. The one-B200, four-CPU, 48 GiB, 20-minute Slurm dry run succeeded from the project clone. Check the latest entries before resuming.
 
@@ -62,3 +64,5 @@ Job 28339 stopped at the first exact arm replay assertion after 40 verified forw
 - Submitted job 28342 on def-jacobson from revision f62f73c. Check scratch logs/pilot-28342.log and runs/pilot-28342/complete.json before interpreting or resubmitting.
 
 Job 28342 completed from f62f73c. Duplicate losses and metrics matched exactly with deterministic settings. Across eight contrasts, raw gradients predicted scoring rotation 1/8, depth 5/8. Depth cosine agreement of 8/8 was exploratory. See the frozen follow-up in the protocol. The next job uses separate /adamw and /sgd output subdirectories for a fresh-scene check, sharing one cached backbone pass.
+
+- Submitted job 28347 on def-jacobson from revision 4bffa4f. Check scratch logs/pilot-28347.log and runs/pilot-28347/{adamw,sgd}/complete.json before interpreting or resubmitting.

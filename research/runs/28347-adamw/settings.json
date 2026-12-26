@@ -1,0 +1,20 @@
+{
+  "torch": "2.10.0",
+  "cuda": "12.9",
+  "device": "NVIDIA B200",
+  "plan": "replication",
+  "size": 416,
+  "batch": 4,
+  "seed": 530,
+  "checkpoint": "vggt_omega_1b_416_reproduce.pt",
+  "trainable": {
+    "camera_head.camera_branch.2.weight": 9216,
+    "camera_head.camera_branch.2.bias": 9,
+    "dense_head.proj.weight": 4096,
+    "dense_head.proj.bias": 16
+  },
+  "parameters": 1143814185,
+  "job": "28347",
+  "optimizer": "adamw",
+  "lr": 1e-05
+}
