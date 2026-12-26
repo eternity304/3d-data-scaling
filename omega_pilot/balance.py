@@ -26,11 +26,16 @@ def views(pool: int) -> list[View]:
     return train + queries
 
 
-def pairs(pool: int) -> list[tuple[int, ...]]:
-    """Sample without replacement from 648 unordered complementary pairs."""
+def balanced_masks() -> list[tuple[int, ...]]:
+    """Enumerate one orientation of each balanced complementary pair."""
     patterns = [tuple(int(j in selected) for j in range(4))
                 for selected in combinations(range(4), 2)]
-    choices = [sum(blocks, ()) for blocks in product(patterns, repeat=4) if not blocks[0][0]]
+    return [sum(blocks, ()) for blocks in product(patterns, repeat=4) if not blocks[0][0]]
+
+
+def pairs(pool: int) -> list[tuple[int, ...]]:
+    """Sample without replacement from 648 unordered complementary pairs."""
+    choices = balanced_masks()
     rng = Random(7300 + pool)
     return [m if rng.randrange(2) else complement(m) for m in rng.sample(choices, PAIRS)]
 
