@@ -1,3 +1,4 @@
+import importlib.util
 import unittest
 
 import numpy as np
@@ -65,3 +66,56 @@ class CalibrationTests(unittest.TestCase):
     def test_windows_disjoint(self):
         self.assertEqual(len({i for window in WINDOWS for i in window}), 32)
         self.assertLess(max(max(w) for w in WINDOWS), 98)
+
+
+@unittest.skipUnless(all(importlib.util.find_spec(name)
+                         for name in ("torch", "vggt_omega")), "requires VGGT-Ω environment")
+class ReplayTests(unittest.TestCase):
+    def test_roles_and_leakage(self):
+        import torch
+        from omega_pilot.motion_run import train_only
+
+        data = dict(weights=torch.zeros(1), features=torch.arange(48), target=torch.arange(48))
+        train = train_only(data)
+        for key in ("features", "target"):
+            self.assertEqual(train[key].tolist(), list(range(32)))
+
+    def test_equal_source_weighting(self):
+        from omega_pilot.motion_run import metrics
+
+        scores = {s: [0., 1.] if relation(10, s) == "opposite" else [1., 0.] for s in PATHS}
+        result = metrics(10, scores, [1., 4.])
+        self.assertEqual(result["regret"]["mismatched"], 1.)
+        self.assertEqual(result["regret"]["matched"], 0.)
+        self.assertEqual(result["regret"]["random"], 1.5)
+
+    def test_cosine_correction(self):
+        import torch
+        from omega_pilot.motion_run import geometry
+
+        g = {p: torch.tensor(path.direction, dtype=torch.float32) for p, path in PATHS.items()}
+        fixed = dict.fromkeys(g, g[10])
+        self.assertAlmostEqual(geometry(dict(fixed=fixed, varied=g))["contrast"], 4/3)
+        self.assertEqual(geometry(dict(fixed=g, varied=g))["contrast"], 0.)
+
+    def test_preserve_scene(self):
+        from dataclasses import asdict
+        from omega_pilot.motion_run import audit
+
+        old = [dict(asdict(v), anchor="a", focal=412., rgb="b") for v in views(12)]
+        new = [dict(v, direction=(-1, 0), rgb="c") for v in old]
+        audit(12, old, new)
+        new[-1]["anchor"] = "d"
+        with self.assertRaises(ValueError):
+            audit(12, old, new)
+
+    def test_evaluation_swap(self):
+        from omega_pilot.motion_crossover import compare, partner
+
+        for p in CHANGED:
+            self.assertNotEqual(p, partner(p))
+            self.assertEqual(partner(partner(p)), p)
+        result = compare({"fixed": [2., 1.], "varied": [1., 2.]},
+                         {"fixed": [0., 3.], "varied": [2., 0.]})
+        self.assertEqual(result["fixed_gain"], 3.)
+        self.assertEqual(result["varied_gain"], 2.)
