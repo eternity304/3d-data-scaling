@@ -73,7 +73,7 @@ class CameraPath:
 
 
 def render(seed: int, baseline: float, size: int = 416, *,
-           path: CameraPath = CameraPath()) -> SceneViews:
+           path: CameraPath = CameraPath(), texture_seed: int | None = None) -> SceneViews:
     """Ray cast random textured rectangles in front of a textured background."""
     rng = np.random.default_rng(seed)
     focal = size * rng.uniform(0.82, 1.22)
@@ -85,6 +85,9 @@ def render(seed: int, baseline: float, size: int = 416, *,
     layers = [(8.0, 0.0, 0.0, 50.0, 50.0)]
     for z in sorted(rng.uniform(2.3, 6.8, 13), reverse=True):
         layers.append((z, *rng.uniform(-0.45, 0.45, 2) * z, *rng.uniform(0.3, 1.15, 2)))
+    # A fresh surface realization preserves intrinsics, layout, and visibility.
+    if texture_seed is not None:
+        rng = np.random.default_rng(texture_seed)
     textures = rng.uniform(0.08, 0.95, (len(layers), 128, 128, 3)).astype(np.float32)
     frames, depths = [], []
     for camera, center in zip(cameras, centers, strict=True):

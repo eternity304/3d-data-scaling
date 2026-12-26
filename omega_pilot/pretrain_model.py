@@ -70,19 +70,21 @@ class SmallGeometry(nn.Module):
             nn.init.normal_(layer.weight, std=.002)
             nn.init.zeros_(layer.bias)
 
-    def forward(self, images: Tensor) -> Geometry:
+    def forward(self, images: Tensor, *, mix_views: bool = True) -> Geometry:
+        """Optionally isolate attention per view while retaining the camera readout."""
         b, v = images.shape[:2]
         patches = self.embed(images.flatten(0, 1)*2-1).flatten(2).transpose(1, 2)
         tokens = torch.cat([self.special[:1], self.special[1:].expand(v-1, -1, -1)])
         x = torch.cat([tokens.repeat(b, 1, 1), patches+self.position], 1)
         for i, (local, cross) in enumerate(zip(self.local, self.cross)):
             x = local(x)
+            group = b if mix_views else b*v
             if i % 4 == 3:
                 # Limit one in four cross-view blocks to the camera and registers.
-                summary = cross(x[:, :3].reshape(b, v*3, -1))
+                summary = cross(x[:, :3].reshape(group, -1, x.shape[-1]))
                 x = torch.cat([summary.reshape(b*v, 3, -1), x[:, 3:]], 1)
             else:
-                x = cross(x.reshape(b, v*x.shape[1], -1)).reshape_as(x)
+                x = cross(x.reshape(group, -1, x.shape[-1])).reshape_as(x)
         x = self.norm(x).unflatten(0, (b, v))
         camera = self.camera(x[:, :, 0])
         relative = .1*(camera[:, :, :6]-camera[:, :1, :6])

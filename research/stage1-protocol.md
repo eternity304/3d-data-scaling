@@ -1,0 +1,21 @@
+# Stage 1 • Does the frozen model recover direction?
+
+26 December 2026. Locked before inference on the [pilot checkpoints](pretrain-28447.json). Read-only CPU work. The [previous audit](pretrain-results.md) showed near-stationary predictions despite better point error. This study separates weak but correct direction, inconsistent response and reliance on single-image depth cues. It cannot measure the benefit of a training intervention.
+
+## Design
+
+Use 32 new development layouts (750000–750031, even horizontal, odd vertical), with the same four-view renderer, resolution, RGB quantization, patch sampling and normalization as [pretraining](pretrain-protocol.md). For each layout, cross two baseline magnitudes (0.16 and 0.72 scene units), two turn magnitudes (0.035 and 0.145 radians), both independent physical signs and two surface realizations. The second texture seed is layout + 100000. Hold geometry, intrinsics and anchor fixed across motion contrasts and permute the three support slots once per layout with seed layout + 200000. Verify matched poses and depth across textures. All 1024 clips share the same design across checkpoints. Keep all validation, gallery and real data closed.
+
+Use both seeds at each training size and steps 0, 100, 500, 900 and 1000. Step 0 is shared within seed. At 1000 repeat with the same weights and attention confined within each frame in every block. The anchor subtraction and focal pooling remain intact. Check that isolated anchor depth is invariant to support changes. No fine-tuning or model updates. The intervention can change activation distributions.
+
+## Measurements and decisions
+
+- **Motion.** Transform predictions to camera centers and signed turn along the known axis. Project the three predicted displacements onto their true path steps (−1, 0.55, 1.25) by least squares. This diagnostic uses axis and order only for evaluation. Compare the positive and negative coefficients while fixing every other factor. Count positive differences, splitting exact ties. A constant predictor scores 50%. Gain is predicted difference divided by true difference, averaged across pairs. Perfect recovery gives 100% and gain 1. Include single-path sign accuracy and ordinary 3D rotation error against the identity baseline.
+- **Gate.** Require lower mean angular error than stationary cameras and above-chance paired ordering for both turn and travel in each final 2000-scene model. Require the lower 95% scene-bootstrap bound on each ordering rate to exceed 50%. Failure keeps camera attribution on hold. Use 5000 paired scene draws with replacement stratified by axis, seed 750901. Keep all paths and textures together. Intervals condition on the two training seeds.
+- **Appearance and attention.** Report absolute change in predicted log depth after retexturing, log-depth MAE and joint point error. Measure how anchor log depth varies with support motion for fixed anchor and texture. Compare intact and isolated final runs on the same layouts. Small differences give limited evidence for exploiting cross-view cues. These controls do not prove a unique mechanism.
+- **Geometry.** Report metrics across each magnitude cell and by lower versus upper half of measured anchor visibility within each cell (rank once per path, excluding the texture duplicate). Use the renderer's depth-consistency overlap. Visibility also depends on layout and motion coupling. Treat it as descriptive.
+- **Representation.** At each checkpoint take the normalized camera token immediately before the final linear readout, subtract the anchor and project onto support steps. Compare RMS feature changes under matched travel, turn and texture swaps. Average signed motion contrasts per scene and check whether their dot product with the average contrast of all other same-axis scenes is positive. No learned probe. A consistent direction can coexist with a poorly calibrated head. This is exploratory and cannot exclude nonlinear codes.
+
+## Reproduction
+
+From the clone source scripts/cluster-env.sh. Use scripts/stage1.sbatch with --account=def-jacobson, test-only before submission and the log in private scratch. One CPU, 4 GB, seven minutes maximum. Checksums must match the original checkpoint manifest. Save only the small measurements, design and environment metadata in Git. Keep labels and weights private.
