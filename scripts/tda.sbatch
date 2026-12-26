@@ -20,4 +20,12 @@ git status --porcelain -- omega_pilot scripts/tda.sbatch > "$dest/status.txt"
 test ! -s "$dest/status.txt"
 module -t list > "$dest/modules.txt" 2>&1
 pip freeze --local > "$dest/packages.txt"
-python -u -B -m omega_pilot.tda_run "$GEOMETRY_ROOT/runs/regimes-28370" "$dest/replay"
+cache="$GEOMETRY_ROOT/runs/regimes-28370"
+if [[ $# == 0 ]]; then
+    python -u -B -m omega_pilot.tda_run "$cache" "$dest/replay"
+elif [[ $# == 1 && $1 =~ ^[0-9]+$ ]]; then
+    python -u -B -m omega_pilot.tda_repeat "$cache" "$GEOMETRY_ROOT/runs/tda-$1/replay" "$dest/replay"
+else
+    echo "Expected no arguments or a reference job ID" >&2
+    exit 2
+fi

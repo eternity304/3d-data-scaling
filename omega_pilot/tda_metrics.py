@@ -16,7 +16,8 @@ def ranks(x: np.ndarray) -> np.ndarray:
     return ranked
 
 
-def lds(predicted: np.ndarray, measured: np.ndarray, draws: int = BOOTSTRAPS) -> dict:
+def lds(predicted: np.ndarray, measured: np.ndarray, draws: int = BOOTSTRAPS, *,
+        return_samples: bool = False) -> dict:
     """Mean query Spearman. Follow Bergson's bootstrap of precomputed rank rows."""
     if predicted.shape != measured.shape:
         raise ValueError("incompatible banks")
@@ -39,7 +40,10 @@ def lds(predicted: np.ndarray, measured: np.ndarray, draws: int = BOOTSTRAPS) ->
         if np.any(dx <= 0) or np.any(dy <= 0):
             raise ValueError("constant bootstrap sample")
         corr = (weights @ (a*b) - x*y/n) / np.sqrt(dx*dy)
-        result["ci95"] = np.quantile(corr.mean(1), [.025, .975]).tolist()
+        samples = corr.mean(1)
+        result["ci95"] = np.quantile(samples, [.025, .975]).tolist()
+        if return_samples:
+            result["samples"] = samples
     return result
 
 

@@ -6,13 +6,14 @@ Last checked 2026-12-25, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 **Standing user preference, 2026-12-25.** Use shared compute sparingly. Start the next step with offline analysis and CPU tests of balanced assignments. Reuse cached inputs when available. Use the fair-share accounting notes below to plan and track any necessary GPU work. The historical 20,000-hour estimate is not a spending target.
 
+**Current direction, 2026-12-25.** The user wants published LLM attribution procedures as reference points. The [reference protocol](research/tda-protocol.md) supersedes the unrun mixed-training proposal. Verified the public GPT-2 results using scratch datasets/bergson-a9917de8. CPU job 28378 (12d502e) ran for 14 seconds under def-jacobson. Scores from order 42 had LDS 0.970 on order 42 and 0.056 on order 43. The prespecified generalization check failed. Keep scale-up on hold. Next run the [fixed-score repeat](research/tda-repeat.md) on orders 44–47 and then reassess.
+
 **Motion study complete.** [Results and reproduction](research/motion-results.md) and [protocol](research/motion-protocol.md). GPU extraction 1613ce4, job 28374, CPU replay f471a1a. Matching the scoring direction saved a corrected 0.000565° across synthetic pools (8/8 positive). The corrected real control split 4/8 on one clip. The post hoc camera swap favored the evaluation path in all six redirected pools. Restrict interpretation to four AdamW steps on the final rotation layer.
 
 **Mixed camera results, 2026-12-25.** [Protocol](research/mixture-protocol.md) 5689282, CPU code bcae6c8, scratch runs/mixture.72wVb32q. Exact weights beat equal weighting in all six pools. Gain 0.00006252° missed the 0.0001° threshold. Four partner scenes passed the exploratory budget screen. No GPU jobs submitted. The user prefers autonomous continuation without routine confirmations.
 
 **Reversal complete.** [Protocol](research/reciprocal-protocol.md), code cd54806, same scratch folder under reverse. Off-path assignment gaps exceeded on-path gaps for both training directions in five of six pools. Training scenes with both paths proved competitive as scoring sources. Frozen comparisons indicated positive average change on both paths in every pool.
 
-**User direction, 2026-12-25.** Ground experiments in published LLM attribution protocols. Mixed training is deferred without a run. The [reference protocol](research/tda-protocol.md) now takes priority. Reproduced five GPT-2 aggregate metrics and their intervals from the public files in scratch datasets/bergson-a9917de8. Next run the local per-query LDS and removal benchmark on CPU with fixed baselines before any further curation work.
 
 **Previous baseline study.** See the [results](research/regime-results.md) and [protocol](research/regime-protocol.md). Job 28370 ran from ea7de73. All eight fresh pools passed feature verification. The [replay guide](research/regime-replay.md) uses private scratch runs/regimes-28370. Never commit model features, projection weights or credentials.
 
