@@ -1,0 +1,568 @@
+{
+  "factors": [
+    "scene",
+    "baseline",
+    "turn",
+    "travel_sign",
+    "turn_sign",
+    "texture"
+  ],
+  "levels": [
+    [
+      0.16,
+      0.72
+    ],
+    [
+      0.035,
+      0.145
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      -1,
+      1
+    ],
+    [
+      0,
+      1
+    ]
+  ],
+  "scenes": [
+    {
+      "seed": 750000,
+      "axis": 0,
+      "order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "second_texture": 850000
+    },
+    {
+      "seed": 750001,
+      "axis": 1,
+      "order": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "second_texture": 850001
+    },
+    {
+      "seed": 750002,
+      "axis": 0,
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "second_texture": 850002
+    },
+    {
+      "seed": 750003,
+      "axis": 1,
+      "order": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "second_texture": 850003
+    },
+    {
+      "seed": 750004,
+      "axis": 0,
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "second_texture": 850004
+    },
+    {
+      "seed": 750005,
+      "axis": 1,
+      "order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "second_texture": 850005
+    },
+    {
+      "seed": 750006,
+      "axis": 0,
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "second_texture": 850006
+    },
+    {
+      "seed": 750007,
+      "axis": 1,
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "second_texture": 850007
+    },
+    {
+      "seed": 750008,
+      "axis": 0,
+      "order": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "second_texture": 850008
+    },
+    {
+      "seed": 750009,
+      "axis": 1,
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "second_texture": 850009
+    },
+    {
+      "seed": 750010,
+      "axis": 0,
+      "order": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "second_texture": 850010
+    },
+    {
+      "seed": 750011,
+      "axis": 1,
+      "order": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "second_texture": 850011
+    },
+    {
+      "seed": 750012,
+      "axis": 0,
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "second_texture": 850012
+    },
+    {
+      "seed": 750013,
+      "axis": 1,
+      "order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "second_texture": 850013
+    },
+    {
+      "seed": 750014,
+      "axis": 0,
+      "order": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "second_texture": 850014
+    },
+    {
+      "seed": 750015,
+      "axis": 1,
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "second_texture": 850015
+    },
+    {
+      "seed": 750016,
+      "axis": 0,
+      "order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "second_texture": 850016
+    },
+    {
+      "seed": 750017,
+      "axis": 1,
+      "order": [
+        0,
+        1,
+        2,
+        3
+      ],
+      "second_texture": 850017
+    },
+    {
+      "seed": 750018,
+      "axis": 0,
+      "order": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "second_texture": 850018
+    },
+    {
+      "seed": 750019,
+      "axis": 1,
+      "order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "second_texture": 850019
+    },
+    {
+      "seed": 750020,
+      "axis": 0,
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "second_texture": 850020
+    },
+    {
+      "seed": 750021,
+      "axis": 1,
+      "order": [
+        0,
+        2,
+        1,
+        3
+      ],
+      "second_texture": 850021
+    },
+    {
+      "seed": 750022,
+      "axis": 0,
+      "order": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "second_texture": 850022
+    },
+    {
+      "seed": 750023,
+      "axis": 1,
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "second_texture": 850023
+    },
+    {
+      "seed": 750024,
+      "axis": 0,
+      "order": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "second_texture": 850024
+    },
+    {
+      "seed": 750025,
+      "axis": 1,
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "second_texture": 850025
+    },
+    {
+      "seed": 750026,
+      "axis": 0,
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "second_texture": 850026
+    },
+    {
+      "seed": 750027,
+      "axis": 1,
+      "order": [
+        0,
+        3,
+        1,
+        2
+      ],
+      "second_texture": 850027
+    },
+    {
+      "seed": 750028,
+      "axis": 0,
+      "order": [
+        0,
+        1,
+        3,
+        2
+      ],
+      "second_texture": 850028
+    },
+    {
+      "seed": 750029,
+      "axis": 1,
+      "order": [
+        0,
+        2,
+        3,
+        1
+      ],
+      "second_texture": 850029
+    },
+    {
+      "seed": 750030,
+      "axis": 0,
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "second_texture": 850030
+    },
+    {
+      "seed": 750031,
+      "axis": 1,
+      "order": [
+        0,
+        3,
+        2,
+        1
+      ],
+      "second_texture": 850031
+    }
+  ],
+  "steps": [
+    -1.0,
+    0.55,
+    1.25
+  ],
+  "checkpoint_archive": "39e1714e7ad063cfc45a184d21f9821acb163199d19aaf37e6da54fe5b1a7f46",
+  "source": "pretrain-28447",
+  "runs": [
+    {
+      "seed": 74001,
+      "size": 200,
+      "step": 0,
+      "mixed": true,
+      "file": "arm-74001-200-0.pt"
+    },
+    {
+      "seed": 74001,
+      "size": 200,
+      "step": 100,
+      "mixed": true,
+      "file": "arm-74001-200-100.pt"
+    },
+    {
+      "seed": 74001,
+      "size": 200,
+      "step": 500,
+      "mixed": true,
+      "file": "arm-74001-200-500.pt"
+    },
+    {
+      "seed": 74001,
+      "size": 200,
+      "step": 900,
+      "mixed": true,
+      "file": "arm-74001-200-900.pt"
+    },
+    {
+      "seed": 74001,
+      "size": 200,
+      "step": 1000,
+      "mixed": true,
+      "file": "arm-74001-200-1000.pt"
+    },
+    {
+      "seed": 74001,
+      "size": 200,
+      "step": 1000,
+      "mixed": false,
+      "file": "arm-74001-200-1000.pt"
+    },
+    {
+      "seed": 74001,
+      "size": 2000,
+      "step": 0,
+      "mixed": true,
+      "file": "arm-74001-2000-0.pt"
+    },
+    {
+      "seed": 74001,
+      "size": 2000,
+      "step": 100,
+      "mixed": true,
+      "file": "arm-74001-2000-100.pt"
+    },
+    {
+      "seed": 74001,
+      "size": 2000,
+      "step": 500,
+      "mixed": true,
+      "file": "arm-74001-2000-500.pt"
+    },
+    {
+      "seed": 74001,
+      "size": 2000,
+      "step": 900,
+      "mixed": true,
+      "file": "arm-74001-2000-900.pt"
+    },
+    {
+      "seed": 74001,
+      "size": 2000,
+      "step": 1000,
+      "mixed": true,
+      "file": "arm-74001-2000-1000.pt"
+    },
+    {
+      "seed": 74001,
+      "size": 2000,
+      "step": 1000,
+      "mixed": false,
+      "file": "arm-74001-2000-1000.pt"
+    },
+    {
+      "seed": 74002,
+      "size": 200,
+      "step": 0,
+      "mixed": true,
+      "file": "arm-74002-200-0.pt"
+    },
+    {
+      "seed": 74002,
+      "size": 200,
+      "step": 100,
+      "mixed": true,
+      "file": "arm-74002-200-100.pt"
+    },
+    {
+      "seed": 74002,
+      "size": 200,
+      "step": 500,
+      "mixed": true,
+      "file": "arm-74002-200-500.pt"
+    },
+    {
+      "seed": 74002,
+      "size": 200,
+      "step": 900,
+      "mixed": true,
+      "file": "arm-74002-200-900.pt"
+    },
+    {
+      "seed": 74002,
+      "size": 200,
+      "step": 1000,
+      "mixed": true,
+      "file": "arm-74002-200-1000.pt"
+    },
+    {
+      "seed": 74002,
+      "size": 200,
+      "step": 1000,
+      "mixed": false,
+      "file": "arm-74002-200-1000.pt"
+    },
+    {
+      "seed": 74002,
+      "size": 2000,
+      "step": 0,
+      "mixed": true,
+      "file": "arm-74002-2000-0.pt"
+    },
+    {
+      "seed": 74002,
+      "size": 2000,
+      "step": 100,
+      "mixed": true,
+      "file": "arm-74002-2000-100.pt"
+    },
+    {
+      "seed": 74002,
+      "size": 2000,
+      "step": 500,
+      "mixed": true,
+      "file": "arm-74002-2000-500.pt"
+    },
+    {
+      "seed": 74002,
+      "size": 2000,
+      "step": 900,
+      "mixed": true,
+      "file": "arm-74002-2000-900.pt"
+    },
+    {
+      "seed": 74002,
+      "size": 2000,
+      "step": 1000,
+      "mixed": true,
+      "file": "arm-74002-2000-1000.pt"
+    },
+    {
+      "seed": 74002,
+      "size": 2000,
+      "step": 1000,
+      "mixed": false,
+      "file": "arm-74002-2000-1000.pt"
+    }
+  ],
+  "measurements": "eeed306a98423c1362af80b94cc5ead81da7951d0a82790920d7a04a611cca8f",
+  "scenes_count": 32,
+  "elapsed": 120.51933654898312,
+  "torch": "2.10.0",
+  "numpy": "1.26.4"
+}

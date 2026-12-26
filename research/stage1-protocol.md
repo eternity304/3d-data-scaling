@@ -19,3 +19,9 @@ Use both seeds at each training size and steps 0, 100, 500, 900 and 1000. Step 0
 ## Reproduction
 
 From the clone source scripts/cluster-env.sh. Use scripts/stage1.sbatch with --account=def-jacobson, test-only before submission and the log in private scratch. One CPU, 4 GB, seven minutes maximum. Checksums must match the original checkpoint manifest. Save only the small measurements, design and environment metadata in Git. Keep labels and weights private.
+
+## Exploratory positive control after the camera screen
+
+The sign test failed. Before changing the architecture or dataset, check whether the renderer retains recoverable motion cues. This additional diagnostic was designed after observing the frozen results. Keep the original gate unchanged. Use only quantized 64 × 64 RGB for predictions and compute both axes before applying the same evaluation axis and path projection as the models. No training or ground-truth camera input.
+
+In this renderer a surface texel keeps its exact color across views. Match colors unique within each image. For lateral pixel coordinates u and p, transverse coordinates v and q, turn a and focal f, the inverse rotation gives q = v (cos a − p sin a / f). Fit q − v on v and −vp/f, assuming f equals the image width. Start with transverse shifts at most 6 pixels. Refit after rejecting residuals over 1.5 pixels. Clip estimated sine to ±0.3. Undo estimated rotation before measuring median lateral shift. Report raw flow as a simpler comparison. With fewer than 12 inliers, return zero and keep ties. Displacement is in pixels, so compare sign and ordering only. This method exploits a special simulator property and lateral motion prior. Success establishes that the images carry information under these assumptions. It does not imply that all networks can learn these correspondences or that the method transfers to real images.
