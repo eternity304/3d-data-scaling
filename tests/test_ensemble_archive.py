@@ -60,3 +60,19 @@ class ArchivedEnsembleTests(unittest.TestCase):
                 row = summary["methods"][m]["top_overlap"]
                 self.assertEqual(int(common.sum()), row["shared"])
                 self.assertEqual(int(common.all(1).sum()), row["identical"])
+
+    def test_within_baseline_ranks(self):
+        groups = json.loads((OUT/"geometry.json").read_text())
+        ids = np.array(json.loads((OUT/"design.json").read_text())["removed"])
+        counts = (ids % 2).sum(1)
+        with np.load(OUT/"scores.npz") as models, np.load(OUT/"outcomes.npz") as effects:
+            y = effects["bank"].mean(0)
+            for method in METHODS:
+                x = models[method].mean(0)[ids].sum(1)
+                total = 0.
+                for count in range(4):
+                    selected = counts == count
+                    rho = ordinal_lds(x[selected], y[selected])
+                    self.assertAlmostEqual(rho, groups["by_count"][str(count)][method])
+                    total += selected.mean()*rho
+                self.assertAlmostEqual(total, groups["weighted"][method])

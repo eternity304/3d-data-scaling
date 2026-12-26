@@ -12,7 +12,7 @@ Last checked 2026-12-26, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 **Order-averaged comparison completed, 2026-12-26.** [Locked protocol](research/ensemble-protocol.md) and [results](research/ensemble-results.md). 16 independent scoring schedules, 16 evaluation schedules and 100 new triples. Trajectory LDS improved from 0.235 to 0.489. Gradient cosine reached 0.450. Paired comparisons do not resolve a winner. The two scoring halves shared 15/150 top trajectory selections versus 150/150 for cosine. Keep cosine as the reference and do not deploy either ranking.
 
-**Next diagnostic.** Trajectory selected 96.7% wide tuples. Check within-count LDS on the saved bank, separately for removal sets with 0, 1, 2 and 3 wide tuples. Treat this as exploratory. Preserve the original decision. No new training.
+**Exploratory follow-up complete.** [Within-count ranks](research/ensemble-28398/geometry.json) were 0.515 versus 0.389 after grouping by the number of wide tuples removed. Both fell with shifted queries. The between-method schedule interval crossed zero. The primary verdict stands. Next design a matched top-removal test on fresh data controlling training scene and baseline exposure. Check precision, reference protocol and scoring cost before allocating compute.
 
 Job 28396 stopped during numerical checks. Job 28398 (951c1e5) passed with the same schedules and tolerances after reducing the finite-difference step. See the [replay guide](research/ensemble-replay.md). Private scratch runs/ensemble-28398/replay. Both jobs together used 126 CPU-seconds or 191,646 weighted seconds before decay, no GPU. Cumulative project GPU time remains 511 B200-seconds. FairShare read 0.199779 at both snapshots. The queue was clear at 00:24 EST.
 

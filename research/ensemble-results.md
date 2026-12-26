@@ -53,4 +53,17 @@ The two evaluation halves agreed at 0.444 LDS. Against individual evaluation ord
 
 The first two rows were planned. The overlap audit is exploratory. It counts shared IDs within each query, ignoring rank within the three. Cosine's stability does not prove its choices are optimal. Across all 16 scorers, trajectory assigned 96.7% of its proponent slots to wide views, covering 31 unique tuples. Cosine assigned 53.3% to wide views, covering 101. The methods shared only nine slots. Trajectory produced larger mean QLD on eight of the 16 evaluation orders. Dropping any one scorer or evaluator still gave a positive LDS difference for trajectory, but neither paired uncertainty interval for that comparison excluded zero.
 
-**Next decision.** Check whether the trajectory ranking offers query-specific information beyond its preference for wide views. Use the archived random-deletion bank to design a comparison conditioning on the number of wide tuples removed. Check support and uncertainty within each group before any new runs. Keep gradient cosine and a geometry-only reference. No GPU scale-up or sampler deployment.
+## Exploratory check for camera baseline
+
+Could the trajectory method simply be counting wide views? Ranking all 100 sets by their count of wide tuples alone gave LDS 0.278. In a [post hoc check](ensemble-28398/geometry.json), we compared rankings only within groups that shared the same count.
+
+| Wide tuples in each triple | Sets | Trajectory | Cosine |
+| ---: | ---: | ---: | ---: |
+| 0 | 17 | 0.793 | 0.535 |
+| 1 | 36 | 0.435 | 0.316 |
+| 2 | 36 | 0.431 | 0.335 |
+| 3 | 11 | 0.617 | 0.577 |
+
+Weighting within-group correlations by the number of removal sets gave 0.515 for trajectory and 0.389 for cosine. Wrong-query scores dropped to 0.058 and 0.112 respectively. This gives evidence for a query-specific signal beyond counting wide tuples. The trajectory advantage of 0.126 has a paired schedule interval of −0.084 to +0.230. These groups are small, especially at the extremes. The analysis does not measure the utility of the actual selected triples after matching their geometry, or the isolated effect of baseline.
+
+**Next decision.** Retain cosine as the low-cost reference. A stronger prospective test would compare top removals against alternatives with the same scene IDs and baseline counts on fresh data. Require a plan for precision and scoring cost first. No GPU scaling or deployment is justified by the current result.

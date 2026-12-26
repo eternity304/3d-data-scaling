@@ -1,0 +1,62 @@
+{
+  "count_only": 0.2775240939082051,
+  "by_count": {
+    "0": {
+      "n": 17,
+      "trajectory": 0.7932352941176471,
+      "trajectory_wrong": 0.006421568627450973,
+      "cosine": 0.5347549019607843,
+      "cosine_wrong": 0.09955882352941177
+    },
+    "1": {
+      "n": 36,
+      "trajectory": 0.435037323037323,
+      "trajectory_wrong": 0.001230373230373233,
+      "cosine": 0.315969111969112,
+      "cosine_wrong": 0.08333075933075935
+    },
+    "2": {
+      "n": 36,
+      "trajectory": 0.43125868725868727,
+      "trajectory_wrong": 0.04006692406692406,
+      "cosine": 0.3349343629343629,
+      "cosine_wrong": 0.0971891891891892
+    },
+    "3": {
+      "n": 11,
+      "trajectory": 0.6165454545454545,
+      "trajectory_wrong": 0.38309090909090915,
+      "cosine": 0.5772727272727273,
+      "cosine_wrong": 0.2741818181818182
+    }
+  },
+  "weighted": {
+    "trajectory": 0.5145365637065638,
+    "trajectory_wrong": 0.05809869369369369,
+    "cosine": 0.3887335842985843,
+    "cosine_wrong": 0.11207218146718148
+  },
+  "contrasts": {
+    "trajectory_minus_cosine": {
+      "estimate": 0.12580297940797946,
+      "schedule_interval": [
+        -0.08376566441441442,
+        0.22990075112612604
+      ]
+    },
+    "trajectory_minus_trajectory_wrong": {
+      "estimate": 0.45643787001287006,
+      "schedule_interval": [
+        0.30638684990347487,
+        0.42477569288931794
+      ]
+    },
+    "cosine_minus_cosine_wrong": {
+      "estimate": 0.27666140283140284,
+      "schedule_interval": [
+        0.22127319433719433,
+        0.2938486433397683
+      ]
+    }
+  }
+}

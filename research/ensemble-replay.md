@@ -14,7 +14,8 @@ out=research/ensemble-28398
 python3 -B -m omega_pilot.ensemble_analysis "$out" research/tda > "$dest/summary.json"
 python3 -B -m omega_pilot.ensemble_audit "$out" research/tda > "$dest/audit.json"
 python3 -B -m omega_pilot.ensemble_figure "$dest/summary.json" > "$dest/curve.svg"
-for f in summary.json audit.json curve.svg; do cmp "$out/$f" "$dest/$f"; done
+python3 -B -m omega_pilot.ensemble_geometry "$out" research/tda > "$dest/geometry.json"
+for f in summary.json audit.json curve.svg geometry.json; do cmp "$out/$f" "$dest/$f"; done
 python3 -B -m unittest discover -s tests -p 'test_ensemble*.py' -v
 ```
 
