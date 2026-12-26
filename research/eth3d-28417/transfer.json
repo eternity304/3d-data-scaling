@@ -1,0 +1,36 @@
+{
+  "chord_loss": {
+    "initial": 0.0037844524135235403,
+    "adapted_mean": 0.002449092472156169,
+    "minimum": 0.0024325565797740705,
+    "maximum": 0.002482438498442238,
+    "lower": 736,
+    "total": 736
+  },
+  "anchor_deg": {
+    "initial": 2.851878086558078,
+    "adapted_mean": 2.2548215556251856,
+    "minimum": 2.2465021709107846,
+    "maximum": 2.2677781022600856,
+    "lower": 736,
+    "total": 736
+  },
+  "all_pair_deg": {
+    "initial": 3.6842202443520207,
+    "adapted_mean": 2.9507389412695972,
+    "minimum": 2.9401403089785525,
+    "maximum": 2.9701554403701116,
+    "lower": 736,
+    "total": 736
+  },
+  "official": {
+    "minimum_increase": 0.7054004592087582,
+    "higher": 2208,
+    "total": 2208
+  },
+  "so3": {
+    "minimum_increase": 0.7063390249346528,
+    "higher": 2208,
+    "total": 2208
+  }
+}

@@ -8,6 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Real-data reference
+
+[ETH3D poses on three scenes](research/eth3d-results.md). The unadapted VGGT-Ω checkpoint averaged 1.323° rotation error. Synthetic head updates degraded all three scenes despite improvements on development queries. Keep the ten remaining scenes outside model evaluation. [Reproduce from measurements](research/eth3d-replay.md).
+
 ## Paired validation and test scene
 
 [Exchanging recipients of a fixed deletion](research/specificity-results.md) separates scene and camera specificity. Gradient cosine, activation cosine, trajectory and TRAK passed both controls. The [gallery test scene](research/gallery.md) independently varies travel, yaw, foreground occlusion and color. Only the preview layout has been rendered for inspection.
