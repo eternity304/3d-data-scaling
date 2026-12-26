@@ -10,7 +10,9 @@ Last checked 2026-12-25, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 **Mixed camera results, 2026-12-25.** [Protocol](research/mixture-protocol.md) 5689282, CPU code bcae6c8, scratch runs/mixture.72wVb32q. Exact weights beat equal weighting in all six pools. Gain 0.00006252° missed the 0.0001° threshold. Four partner scenes passed the exploratory budget screen. No GPU jobs submitted. The user prefers autonomous continuation without routine confirmations.
 
-**Next action.** Run the [reverse-training diagnostic](research/reciprocal-protocol.md) from the same caches to investigate the strong +x asymmetry.
+**Reversal complete.** [Protocol](research/reciprocal-protocol.md), code cd54806, same scratch folder under reverse. Off-path assignment gaps exceeded on-path gaps for both training directions in five of six pools. Training scenes with both paths proved competitive as scoring sources. Frozen comparisons indicated positive average change on both paths in every pool.
+
+**Next action.** Run the [equal-budget mixed training experiment](research/diversity-protocol.md) from the existing caches. No new GPU work.
 
 **Previous baseline study.** See the [results](research/regime-results.md) and [protocol](research/regime-protocol.md). Job 28370 ran from ea7de73. All eight fresh pools passed feature verification. The [replay guide](research/regime-replay.md) uses private scratch runs/regimes-28370. Never commit model features, projection weights or credentials.
 
