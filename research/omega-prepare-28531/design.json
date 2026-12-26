@@ -1,0 +1,684 @@
+{
+  "checkpoint": "e900833330eb0e570e10543e6108d0dd704fa7c8dbc32738a645987875298896",
+  "side": 416,
+  "patch": 16,
+  "scenes": [
+    760000,
+    760001,
+    760002,
+    760003,
+    760004,
+    760005,
+    760006,
+    760007,
+    760008,
+    760009,
+    760010,
+    760011,
+    760012,
+    760013,
+    760014,
+    760015
+  ],
+  "conditions": [
+    [
+      0.16,
+      0.035
+    ],
+    [
+      0.16,
+      -0.145
+    ],
+    [
+      0.72,
+      0.035
+    ],
+    [
+      0.72,
+      -0.145
+    ],
+    [
+      0.0,
+      0.145
+    ]
+  ],
+  "metrics": [
+    "top1",
+    "top5",
+    "mrr",
+    "pixel_error"
+  ],
+  "bins": [
+    "visible",
+    "one_patch",
+    "one_eighth"
+  ],
+  "layers": {
+    "dino": [
+      1,
+      4,
+      676,
+      1024
+    ],
+    "frame4": [
+      1,
+      4,
+      676,
+      1024
+    ],
+    "cross4": [
+      1,
+      4,
+      676,
+      1024
+    ],
+    "frame11": [
+      1,
+      4,
+      676,
+      1024
+    ],
+    "cross11": [
+      1,
+      4,
+      676,
+      1024
+    ],
+    "frame17": [
+      1,
+      4,
+      676,
+      1024
+    ],
+    "cross17": [
+      1,
+      4,
+      676,
+      1024
+    ],
+    "frame23": [
+      1,
+      4,
+      676,
+      1024
+    ],
+    "cross23": [
+      1,
+      4,
+      676,
+      1024
+    ]
+  },
+  "pose_shape": [
+    1,
+    4,
+    9
+  ],
+  "parameters": 1143814185,
+  "files": [
+    {
+      "seed": 760000,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-000.npz",
+      "sha256": "95adee085600823bdc084c756f5ff5696eb643d5b3c8bd460220bc263c82607f"
+    },
+    {
+      "seed": 760000,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-001.npz",
+      "sha256": "a621b18679d592cf4cb7560d82fc807fcfd0f70298b4a4cd351c8b24f61fb150"
+    },
+    {
+      "seed": 760000,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-002.npz",
+      "sha256": "9d4d61f98960a9edac1a6d4bacd3ac7ed1fe13e98aa2e79f6655910c28d572e6"
+    },
+    {
+      "seed": 760000,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-003.npz",
+      "sha256": "51ab6b6ee1174938dc4f541c4d22357e59799618d02b6646cc629c2a97b36ac0"
+    },
+    {
+      "seed": 760000,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-004.npz",
+      "sha256": "75a3e15c53ef55af003b73d53e6af7d0cb3acd3dcd892c1671524c94b3531e85"
+    },
+    {
+      "seed": 760001,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-005.npz",
+      "sha256": "aa86b98f6610205fedb8697a704a856aa0c478d39c859e91443564ddbf5c9858"
+    },
+    {
+      "seed": 760001,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-006.npz",
+      "sha256": "fe452e86c7e028f1abf6a7ed6f2936db8519e29307345285632be47c818ecc06"
+    },
+    {
+      "seed": 760001,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-007.npz",
+      "sha256": "10d01e58aacf8fd26d3470383b71ca3e9b1d7f0f1aaa4bf8722d8191f1efa986"
+    },
+    {
+      "seed": 760001,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-008.npz",
+      "sha256": "640a523460e613683c96fa2139e35ec2a6bf34c1327e868dc3c8261da19eab17"
+    },
+    {
+      "seed": 760001,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-009.npz",
+      "sha256": "2e64c99738b46d7a03c912729726bce3ba7e6cffb49cedac353b3b856f23ed62"
+    },
+    {
+      "seed": 760002,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-010.npz",
+      "sha256": "8ca95f72622257ea895700ca5352a71194e79d2f5562f193182fde449752609a"
+    },
+    {
+      "seed": 760002,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-011.npz",
+      "sha256": "bae4fa7ab5e6ff427216feba4f002c57c9a0d6060c36c412a0ddea1dc8c3eb23"
+    },
+    {
+      "seed": 760002,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-012.npz",
+      "sha256": "7df5778d541b1a68708f75ffc4e114e65801affc5cbf69c656ec61672a0b52b9"
+    },
+    {
+      "seed": 760002,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-013.npz",
+      "sha256": "b7e2f147ccfcec47fa321fd6580e8e4eb16bbc455f10394e6c05863f5bf46b09"
+    },
+    {
+      "seed": 760002,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-014.npz",
+      "sha256": "db90c2d7a7194d4b57f7679c55012e287fc965e0c8f70f71b73dd9706f5897c1"
+    },
+    {
+      "seed": 760003,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-015.npz",
+      "sha256": "e7b7096f5f629cfec48590166257242746240fed34e17d0bfbf9e58902ddd4a3"
+    },
+    {
+      "seed": 760003,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-016.npz",
+      "sha256": "ddd8fae9aa74d0b9d8738387c3547373f75180ac0b2535a32d9f31ce8b98f6c0"
+    },
+    {
+      "seed": 760003,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-017.npz",
+      "sha256": "ee72466ee03b623e3381fe6c7355bbdf7a423ddd4cd502f05b12a4234429ccab"
+    },
+    {
+      "seed": 760003,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-018.npz",
+      "sha256": "9dcf1c7511bd92d991439b04bd498e501a03ac891b70ee4f5d1bf176fc2bb913"
+    },
+    {
+      "seed": 760003,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-019.npz",
+      "sha256": "997fed60e382789846bbddb3357eb6af1d77dcc0d01f9241fb50177a01bdc924"
+    },
+    {
+      "seed": 760004,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-020.npz",
+      "sha256": "6221e96bfa0eee83d42fd83b254ca62d0f5a14038c2aec03e6fe2a8fcdfded0d"
+    },
+    {
+      "seed": 760004,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-021.npz",
+      "sha256": "93999eadfded15a3c783d41123f49792bf77e61af5499743e3104d71091e7944"
+    },
+    {
+      "seed": 760004,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-022.npz",
+      "sha256": "12080a1eafa534fcd826fd2c5be69c795c394b2337bc3ab19f023c34d6758bb9"
+    },
+    {
+      "seed": 760004,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-023.npz",
+      "sha256": "6262ad6791c4fe3ac721fe2a42c0cc67dbd3d59abe6d7cd4d822beaeed79209f"
+    },
+    {
+      "seed": 760004,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-024.npz",
+      "sha256": "fa82ca778254692936954eb8389561a2dccc0963548f66a86bf617c25a15d73c"
+    },
+    {
+      "seed": 760005,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-025.npz",
+      "sha256": "f1b6c5ef595cbf908b06cf4556bc4ac950e505fd76ffece7a1f4303ecb94a680"
+    },
+    {
+      "seed": 760005,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-026.npz",
+      "sha256": "b466e06f83f6460de74379badf1e0cba615ebdfb4ddffa3ab77e08eea6a0af94"
+    },
+    {
+      "seed": 760005,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-027.npz",
+      "sha256": "30acc0b3197011d3c285603501165e04421761e3b707f8923f2cfd85f0c5ae29"
+    },
+    {
+      "seed": 760005,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-028.npz",
+      "sha256": "56d685298ff0021edbda2d8b11776fc06164a81f006a423e227fdf7b4f212ef0"
+    },
+    {
+      "seed": 760005,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-029.npz",
+      "sha256": "e5800bec1214410ca5dff2031b7f06f35ccea44e2594b82481935a17a3b30ff6"
+    },
+    {
+      "seed": 760006,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-030.npz",
+      "sha256": "9c833607d548a4be3489a172e358e7b3a332dfd3da31584ecd1874056ebcaa80"
+    },
+    {
+      "seed": 760006,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-031.npz",
+      "sha256": "84599a7bb67ea58a7184c5642dae5c26fe668aaccfd2076d5f8e2c42abc34c31"
+    },
+    {
+      "seed": 760006,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-032.npz",
+      "sha256": "0130e362b446ebd589cee7aa575079272f696cb16098988f1466f916e925fd07"
+    },
+    {
+      "seed": 760006,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-033.npz",
+      "sha256": "6bd254d4f0d7ce5a15c2975000c967cbe31d3643731bba8983a00fb0f70ce037"
+    },
+    {
+      "seed": 760006,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-034.npz",
+      "sha256": "0c5db08d57f281f0469f2ac4419dae8233752a70bee5d267eb6c171b02093dd3"
+    },
+    {
+      "seed": 760007,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-035.npz",
+      "sha256": "5dccd7132feae3f6872fabe28554d40120f55fdfc1c97073baae059afd7f340c"
+    },
+    {
+      "seed": 760007,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-036.npz",
+      "sha256": "e207494fb1971fec5a74dcbf9d2f8890d7b1bae90c0903867a2f57b4f175cd82"
+    },
+    {
+      "seed": 760007,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-037.npz",
+      "sha256": "64250b78351d7724b7816bd5a3f4fc22c4ec3c0bf815f60d4c2d7232c98fd82d"
+    },
+    {
+      "seed": 760007,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-038.npz",
+      "sha256": "6cab31e384130a675b8684eb598c16fb994190c95d8f9d956f27fba783cd5b9c"
+    },
+    {
+      "seed": 760007,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-039.npz",
+      "sha256": "de807ea31b1a25bec9ad792ceb8d9a4ba38ab3280a52988605d55de6400566cf"
+    },
+    {
+      "seed": 760008,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-040.npz",
+      "sha256": "0b4bcbac9495fda9e7100dac502d3044e713b9def043f7edf74e6d7ec4ed45ac"
+    },
+    {
+      "seed": 760008,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-041.npz",
+      "sha256": "42374c61c4401057f57199580634c2c03f73b5da8ac3a3b171dce0f4b087b1f7"
+    },
+    {
+      "seed": 760008,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-042.npz",
+      "sha256": "ba97c41ca84a1cdd7bd26ef6b7d26334f0f8b7938878e70931fed5b71bce9093"
+    },
+    {
+      "seed": 760008,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-043.npz",
+      "sha256": "8236b369343b322d1daed8b49c2fd1c03ecac95a1d1adbc17e983681c83cffca"
+    },
+    {
+      "seed": 760008,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-044.npz",
+      "sha256": "c5e809175c7eb31c4a90e0b9d16b9d64ea707a69ff1d5486653de99332731aaa"
+    },
+    {
+      "seed": 760009,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-045.npz",
+      "sha256": "5b02a79f19b8f440eb300adc3455e004f07d4c5545db9d815ef72b44f2d375e1"
+    },
+    {
+      "seed": 760009,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-046.npz",
+      "sha256": "c5b72439b0a51cfd52aea79edde0e6ab50f4a3f686799cffccdb7e99a248248c"
+    },
+    {
+      "seed": 760009,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-047.npz",
+      "sha256": "fc049b4b608df2c4b21cc3f42cb5dae92a0c3b7a565bb253a394508eff2bc1f6"
+    },
+    {
+      "seed": 760009,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-048.npz",
+      "sha256": "02865bafbe5d93963b8a9f70daec56c4c0c7ae648ab5eeb1c669da49cff8a100"
+    },
+    {
+      "seed": 760009,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-049.npz",
+      "sha256": "8b5a9e3afe49962d6bd496a54ca7b0ee5ae988f1adbff345296bf165978e9549"
+    },
+    {
+      "seed": 760010,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-050.npz",
+      "sha256": "5e6957d386aa9813a3a6295a95c061eab0c1ace332037d6751977fc6395dfe0b"
+    },
+    {
+      "seed": 760010,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-051.npz",
+      "sha256": "0ebcbe41c1c7387ae93678896b5184445d461374913e211aa262f2bfe065e558"
+    },
+    {
+      "seed": 760010,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-052.npz",
+      "sha256": "30a3376d6f56431dcc21c1090738cdccddae2e44f4323f3d22df6928b5c43dcf"
+    },
+    {
+      "seed": 760010,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-053.npz",
+      "sha256": "03f65331b86ca7c7d5200824d6612ed2061b62473be029508ba77aee59df0980"
+    },
+    {
+      "seed": 760010,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-054.npz",
+      "sha256": "22c89df6b1b38625c71ffcfc89f265c7a3772447cb994f5d5913fda6898eb44b"
+    },
+    {
+      "seed": 760011,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-055.npz",
+      "sha256": "9a3c77c9fadcb058c12d05297abc6de2b3aaa67a410218db6c4f39886252d3aa"
+    },
+    {
+      "seed": 760011,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-056.npz",
+      "sha256": "d0433441751f3bb6f9fbf05b980ba38111bcd24ffe9333e4be3af5e74975a49e"
+    },
+    {
+      "seed": 760011,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-057.npz",
+      "sha256": "767568885bade3b0d8e6600c25d49c308d4461ee065c54bc8fec01642fa0f736"
+    },
+    {
+      "seed": 760011,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-058.npz",
+      "sha256": "0eefaa3f76d85593c32e3943ada4f32f8aa039f195e918a2a4560d81f37af7ff"
+    },
+    {
+      "seed": 760011,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-059.npz",
+      "sha256": "9f0fbb8a054d12b5e4acba5fa678dd346af984810d68e57be705f39a2934da99"
+    },
+    {
+      "seed": 760012,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-060.npz",
+      "sha256": "f158eed43a84387a42a3fd4736abe7ff55aec9b8b99f64208a7879dce9a0db9c"
+    },
+    {
+      "seed": 760012,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-061.npz",
+      "sha256": "3d3609ccf611bdba2673f98a98f4d86f4ae54e68ab734534f3a27a58967e9ad1"
+    },
+    {
+      "seed": 760012,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-062.npz",
+      "sha256": "ece25e6f8f273e9e234f926143d5c0889d155c33736d302babe1f7ad88b33b0a"
+    },
+    {
+      "seed": 760012,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-063.npz",
+      "sha256": "49f671a99506c718de02e0a346cc6c3a0598c5fe2a4a79e7e9ff51a8714ca8e7"
+    },
+    {
+      "seed": 760012,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-064.npz",
+      "sha256": "b15f4f31e046a520367797e59e9cf19b56704a2c3894dbb03f2d2af9f69ab5d9"
+    },
+    {
+      "seed": 760013,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-065.npz",
+      "sha256": "b78f84879fc149ac7a1f55b95a93a52d2389b84ec0e9c7ad3728c1e0ea78e7e3"
+    },
+    {
+      "seed": 760013,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-066.npz",
+      "sha256": "4fc3bf4d68657dac25a2685c6158f613675632b2c100ec36dabe76832a138800"
+    },
+    {
+      "seed": 760013,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-067.npz",
+      "sha256": "6ae395434984ce3f4acc7054040ba4880c66cbf20d0465acd2e7f7e3a55e29e1"
+    },
+    {
+      "seed": 760013,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-068.npz",
+      "sha256": "fc9eb36284d9e3087d92e45f6a044abfcb24cff12f90c25db71edee36af3948c"
+    },
+    {
+      "seed": 760013,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-069.npz",
+      "sha256": "a20ab194c4fbf555c751d95765663c621402d2f2fa73261bc408f253f1aa09b7"
+    },
+    {
+      "seed": 760014,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-070.npz",
+      "sha256": "e63fbbf7b055f9ad8616c215666e0e81d66a6a2e8138402d99c724f94e37e289"
+    },
+    {
+      "seed": 760014,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-071.npz",
+      "sha256": "76d2fcd1169e47ce3f4c10b64b303ab69746103033f187762ae5ca76149355a7"
+    },
+    {
+      "seed": 760014,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-072.npz",
+      "sha256": "bacf2be210e2568896bdb3bebd136f799bfd304181a4c361aa8bc5c6e6c72fed"
+    },
+    {
+      "seed": 760014,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-073.npz",
+      "sha256": "a9099e535354d6bd8c17acf1af75772333ba9f719a6cec139a9a4887217db796"
+    },
+    {
+      "seed": 760014,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-074.npz",
+      "sha256": "5ca83d723e2c1c6a058fe741f5c0b660b1ff35f9ea9831e0f6f75c1f2479780c"
+    },
+    {
+      "seed": 760015,
+      "baseline": 0.16,
+      "turn": 0.035,
+      "name": "clip-075.npz",
+      "sha256": "37faf67eb5b41bb317896ce030f34b997602bd84794dd985a9b4d40caddbd41c"
+    },
+    {
+      "seed": 760015,
+      "baseline": 0.16,
+      "turn": -0.145,
+      "name": "clip-076.npz",
+      "sha256": "90b14ed7cb037b3f105486008dcfe401c5c7bb2035e5cc6b151d281d7e55d95d"
+    },
+    {
+      "seed": 760015,
+      "baseline": 0.72,
+      "turn": 0.035,
+      "name": "clip-077.npz",
+      "sha256": "6cf85956bbcbe8b5c475febeb98fa10b8cd813f3e75af57bdfd93d9b26e553ff"
+    },
+    {
+      "seed": 760015,
+      "baseline": 0.72,
+      "turn": -0.145,
+      "name": "clip-078.npz",
+      "sha256": "12760174f1c9575d31173895c23bb8a8392c9ea9344b6d5dde8a57a2ce6c2e39"
+    },
+    {
+      "seed": 760015,
+      "baseline": 0.0,
+      "turn": 0.145,
+      "name": "clip-079.npz",
+      "sha256": "3c72f587ee7fcdef6067d3e6757c3ea0febc8103ea0a2fd534f7f3cec8dc805c"
+    }
+  ],
+  "controls": "8dc5f7357fbe0507440c29304075fa5897b65fd5faadb30945f211606c292a16",
+  "torch": "2.10.0",
+  "numpy": "1.26.4",
+  "numeric_model_inference": false
+}

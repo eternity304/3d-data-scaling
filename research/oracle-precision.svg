@@ -1,0 +1,55 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="940" height="500" viewBox="0 0 940 500" font-family="DejaVu Sans, sans-serif">
+<title>Pose success at different correspondence precision levels</title>
+<rect width="940" height="500" fill="#f6f9fc"/>
+<text x="32" y="43" font-size="24" font-weight="700" fill="#17324c" text-anchor="start">How precisely must a match locate the same point?</text>
+<text x="32" y="71" font-size="15" font-weight="400" fill="#17324c" text-anchor="start">768 mixed-motion camera pairs  /  32 layouts  /  pose success, including failed solves</text>
+<text x="32" y="118" font-size="15" font-weight="700" fill="#17324c" text-anchor="start">Target grid</text>
+<text x="204" y="118" font-size="16" font-weight="700" fill="#00756b" text-anchor="start">True anchor depth</text>
+<text x="32" y="158" font-size="15" font-weight="600" fill="#17324c" text-anchor="start">Exact</text>
+<rect x="204" y="142" width="250" height="21" fill="#dfe7ee"/>
+<rect x="204" y="142" width="250.000" height="21" fill="#00756b"/>
+<text x="525" y="158" font-size="14" font-weight="700" fill="#17324c" text-anchor="end">100.0%</text>
+<text x="32" y="210" font-size="15" font-weight="600" fill="#17324c" text-anchor="start">1 px</text>
+<rect x="204" y="194" width="250" height="21" fill="#dfe7ee"/>
+<rect x="204" y="194" width="249.674" height="21" fill="#00756b"/>
+<circle cx="453.674" cy="205" r="5" stroke="#132235" stroke-width="2" fill="#fff"/>
+<text x="525" y="210" font-size="14" font-weight="700" fill="#17324c" text-anchor="end">99.9%</text>
+<text x="32" y="262" font-size="15" font-weight="600" fill="#17324c" text-anchor="start">2 px</text>
+<rect x="204" y="246" width="250" height="21" fill="#dfe7ee"/>
+<rect x="204" y="246" width="220.378" height="21" fill="#00756b"/>
+<circle cx="432.516" cy="257" r="5" stroke="#132235" stroke-width="2" fill="#fff"/>
+<text x="525" y="262" font-size="14" font-weight="700" fill="#17324c" text-anchor="end">88.2%</text>
+<text x="32" y="314" font-size="15" font-weight="600" fill="#17324c" text-anchor="start">4 px</text>
+<rect x="204" y="298" width="250" height="21" fill="#dfe7ee"/>
+<rect x="204" y="298" width="115.234" height="21" fill="#00756b"/>
+<circle cx="363.180" cy="309" r="5" stroke="#132235" stroke-width="2" fill="#fff"/>
+<text x="525" y="314" font-size="14" font-weight="700" fill="#17324c" text-anchor="end">46.1%</text>
+<text x="32" y="366" font-size="15" font-weight="600" fill="#17324c" text-anchor="start">8 px</text>
+<rect x="204" y="350" width="250" height="21" fill="#dfe7ee"/>
+<rect x="204" y="350" width="45.573" height="21" fill="#00756b"/>
+<circle cx="259.990" cy="361" r="5" stroke="#132235" stroke-width="2" fill="#fff"/>
+<text x="525" y="366" font-size="14" font-weight="700" fill="#17324c" text-anchor="end">18.2%</text>
+<text x="571" y="118" font-size="16" font-weight="700" fill="#345ba0" text-anchor="start">Image coordinates only</text>
+<rect x="571" y="142" width="250" height="21" fill="#dfe7ee"/>
+<rect x="571" y="142" width="250.000" height="21" fill="#345ba0"/>
+<text x="892" y="158" font-size="14" font-weight="700" fill="#17324c" text-anchor="end">100.0%</text>
+<rect x="571" y="194" width="250" height="21" fill="#dfe7ee"/>
+<rect x="571" y="194" width="86.589" height="21" fill="#345ba0"/>
+<circle cx="657.589" cy="205" r="5" stroke="#132235" stroke-width="2" fill="#fff"/>
+<text x="892" y="210" font-size="14" font-weight="700" fill="#17324c" text-anchor="end">34.6%</text>
+<rect x="571" y="246" width="250" height="21" fill="#dfe7ee"/>
+<rect x="571" y="246" width="56.641" height="21" fill="#345ba0"/>
+<circle cx="614.945" cy="257" r="5" stroke="#132235" stroke-width="2" fill="#fff"/>
+<text x="892" y="262" font-size="14" font-weight="700" fill="#17324c" text-anchor="end">22.7%</text>
+<rect x="571" y="298" width="250" height="21" fill="#dfe7ee"/>
+<rect x="571" y="298" width="15.951" height="21" fill="#345ba0"/>
+<circle cx="595.414" cy="309" r="5" stroke="#132235" stroke-width="2" fill="#fff"/>
+<text x="892" y="314" font-size="14" font-weight="700" fill="#17324c" text-anchor="end">6.4%</text>
+<rect x="571" y="350" width="250" height="21" fill="#dfe7ee"/>
+<rect x="571" y="350" width="14.323" height="21" fill="#345ba0"/>
+<circle cx="585.323" cy="361" r="5" stroke="#132235" stroke-width="2" fill="#fff"/>
+<text x="892" y="366" font-size="14" font-weight="700" fill="#17324c" text-anchor="end">5.7%</text>
+<text x="32" y="414" font-size="15" font-weight="400" fill="#17324c" text-anchor="start">Bars show the original pixel grid. Open circles show rounding relative to each anchor.</text>
+<text x="32" y="444" font-size="14" font-weight="400" fill="#17324c" text-anchor="start">A successful pose is within 2° of the true rotation and 15° of the true translation direction.</text>
+<text x="32" y="470" font-size="14" font-weight="400" fill="#17324c" text-anchor="start">All targets come from ground truth. The two methods use the same visible points and calibration.</text>
+</svg>

@@ -15,3 +15,25 @@ Primary descriptor comparison is intact minus texture-swapped top-one accuracy i
 ## Reproduction boundary
 
 Run scripts/omega-prepare.sbatch on def-jacobson after test-only. It checks the actual checkpoint hash, tensor names and shapes, executes the model with storage-free meta tensors, and computes RGB baselines and reprojection labels on CPU. Each file is sealed for later use. This preflight cannot validate numerical behavior on the B200. Before any future GPU submission check current fair share, idle jobs, environment and cache hashes. One B200 estimated 0.02–0.04 GPU-hours based on previous extraction jobs, three minutes maximum. No automatic GPU submission.
+
+## Preparation completed 26 December 2026
+
+Job 28531 at b988dee completed in 48 CPU seconds on def-jacobson. The file hash, strict tensor keys and shapes passed for 1,143,814,185 parameters. The storage-free forward pass returned nine sets of 676 patch descriptors per view and the expected pose shape. Move the module to meta after construction for this check because normalization buffers start on CPU.
+
+The [archived design](omega-prepare-28531/design.json) pins the native files in private scratch `runs/omega-prepare-28531`. All 80 intact clips and their texture controls passed cache verification. The [RGB measurements](omega-prepare-28531/controls.npz) contain counts and sums per clip. There are 133,312 visible queries, 100,280 meeting the coverage and one-patch shift criteria, and 38,400 meeting coverage and the 52-pixel shift criterion.
+
+| RGB only, shift ≥52 px | Top one | Top five | Mean reciprocal rank | Mean pixel error |
+|---|---:|---:|---:|---:|
+| Intact | 43.17% | 58.15% | 0.505 | 107.24 |
+| Swapped support textures | 0.46% | 1.77% | 0.018 | 178.64 |
+
+Averages weight layouts equally after pooling their queries. This checks the texture intervention. Numerical VGGT-Ω inference remains pending.
+
+The [frozen runner](../omega_pilot/omega_frozen.py) verifies the archived manifest, file hashes and checkpoint before inference. Use the [batch script](../scripts/omega-frozen.sbatch) from a clean checkout. To validate resources without a submission, run the following from the project root.
+
+```bash
+source scripts/cluster-env.sh
+sbatch --test-only --account=def-jacobson --output="$GEOMETRY_ROOT/logs/omega-frozen-%j.log" scripts/omega-frozen.sbatch 28531
+```
+
+A future run would write per-clip totals, counts and pose errors to `runs/omega-frozen-<job>/diagnostic.npz`, plus `summary.json` and provenance. The three-minute cap limits exposure to 0.05 B200-hours. Verify the primary paired gap and the mixed-motion and pure-rotation results separately. If camera accuracy is strong despite weak retrieval, reconsider top-one matching as a proxy for camera learning. If the model fails on this renderer, investigate domain and calibration before drawing conclusions about the pilot.

@@ -7,6 +7,8 @@
       "pnp_0": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.5590785055558962e-13,
         "direction": 1.95007717726383e-12,
         "hit": 1.0,
@@ -15,6 +17,8 @@
       "rays_0": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 4.963534468848095e-13,
         "direction": 3.4258623839280195e-12,
         "depth10": 1.0,
@@ -24,6 +28,8 @@
       "pnp_1": {
         "success": 0.9986979166666666,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.21674487306144935,
         "direction": 1.5881093874659653,
         "hit": 1.0,
@@ -32,6 +38,8 @@
       "rays_1": {
         "success": 0.3463541666666667,
         "failed": 33,
+        "solver_failures": 33,
+        "undefined": 0,
         "rotation": 2.0053522829578108,
         "direction": 2.5066903537265914,
         "depth10": 0.13329550002562865,
@@ -41,6 +49,8 @@
       "pnp_2": {
         "success": 0.8815104166666666,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.8162148745821609,
         "direction": 3.982190227764195,
         "hit": 1.0,
@@ -49,6 +59,8 @@
       "rays_2": {
         "success": 0.2265625,
         "failed": 9,
+        "solver_failures": 9,
+        "undefined": 0,
         "rotation": 2.5066903541113765,
         "direction": 8.707453145812567,
         "depth10": 0.11664857841480165,
@@ -58,6 +70,8 @@
       "pnp_4": {
         "success": 0.4609375,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.6425244870831264,
         "direction": 8.659880396136876,
         "hit": 1.0,
@@ -66,6 +80,8 @@
       "rays_4": {
         "success": 0.06380208333333333,
         "failed": 12,
+        "solver_failures": 12,
+        "undefined": 0,
         "rotation": 3.4942133571502527,
         "direction": 35.102661260808986,
         "depth10": 0.09360658031949831,
@@ -75,7 +91,9 @@
       "pnp_8": {
         "success": 0.18229166666666666,
         "failed": 138,
-        "rotation": 2.5801118983309985,
+        "solver_failures": 0,
+        "undefined": 138,
+        "rotation": 2.450457963193799,
         "direction": 8.611383680145355,
         "hit": 1.0,
         "pixels": 2.017472262414922
@@ -83,6 +101,8 @@
       "rays_8": {
         "success": 0.057291666666666664,
         "failed": 180,
+        "solver_failures": 180,
+        "undefined": 0,
         "rotation": 4.569338416168371,
         "direction": 10.38486003642501,
         "depth10": 0.05957592418409733,
@@ -92,6 +112,8 @@
       "robust_oracle": {
         "success": 0.15364583333333334,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 2.506690340988306,
         "direction": 11.824706949927855,
         "hit": 1.0,
@@ -100,7 +122,9 @@
       "robust_rgb": {
         "success": 0.052083333333333336,
         "failed": 106,
-        "rotation": 15.355493074590326,
+        "solver_failures": 105,
+        "undefined": 1,
+        "rotation": 15.349062680605897,
         "direction": 72.41697907434832,
         "hit": 0.33546581613517407,
         "pixels": 21.352774119305366
@@ -108,6 +132,8 @@
       "robust_74001": {
         "success": 0.0078125,
         "failed": 64,
+        "solver_failures": 64,
+        "undefined": 0,
         "rotation": 92.13112916147168,
         "direction": 80.19807922747123,
         "hit": 0.1308828990206366,
@@ -116,7 +142,9 @@
       "robust_74002": {
         "success": 0.00390625,
         "failed": 82,
-        "rotation": 100.00634896265936,
+        "solver_failures": 81,
+        "undefined": 1,
+        "rotation": 99.87914446370183,
         "direction": 82.49257044573645,
         "hit": 0.12375538020698995,
         "pixels": 25.84200158647037
@@ -143,6 +171,8 @@
       "pnp_0": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.3707714978535797e-13,
         "direction": 3.275535990146024e-12,
         "hit": 1.0,
@@ -151,6 +181,8 @@
       "rays_0": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.144613348238562e-12,
         "direction": 1.3108993299896351e-11,
         "depth10": 1.0,
@@ -160,6 +192,8 @@
       "pnp_1": {
         "success": 0.9973958333333334,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.20413197983064946,
         "direction": 3.2819774352789013,
         "hit": 1.0,
@@ -168,6 +202,8 @@
       "rays_1": {
         "success": 0.2682291666666667,
         "failed": 32,
+        "solver_failures": 32,
+        "undefined": 0,
         "rotation": 2.0053522823237317,
         "direction": 8.161154804326284,
         "depth10": 0.0578733685254564,
@@ -177,6 +213,8 @@
       "pnp_2": {
         "success": 0.7734375,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.8006289235713331,
         "direction": 8.380759572365855,
         "hit": 1.0,
@@ -185,6 +223,8 @@
       "rays_2": {
         "success": 0.16145833333333334,
         "failed": 5,
+        "solver_failures": 5,
+        "undefined": 0,
         "rotation": 2.2138799940840874,
         "direction": 41.217772657484694,
         "depth10": 0.057254862529092516,
@@ -194,6 +234,8 @@
       "pnp_4": {
         "success": 0.2786458333333333,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.5931570221652929,
         "direction": 17.260361456353834,
         "hit": 1.0,
@@ -202,6 +244,8 @@
       "rays_4": {
         "success": 0.020833333333333332,
         "failed": 5,
+        "solver_failures": 5,
+        "undefined": 0,
         "rotation": 2.906772279088993,
         "direction": 69.1099897280095,
         "depth10": 0.03878682606956303,
@@ -211,7 +255,9 @@
       "pnp_8": {
         "success": 0.049479166666666664,
         "failed": 127,
-        "rotation": 2.84330964393961,
+        "solver_failures": 0,
+        "undefined": 127,
+        "rotation": 2.343499832779946,
         "direction": 25.253221794916946,
         "hit": 1.0,
         "pixels": 1.9108603466022718
@@ -219,6 +265,8 @@
       "rays_8": {
         "success": 0.0026041666666666665,
         "failed": 136,
+        "solver_failures": 136,
+        "undefined": 0,
         "rotation": 4.56933841616832,
         "direction": 69.81468828267396,
         "depth10": 0.008990778410354559,
@@ -228,6 +276,8 @@
       "robust_oracle": {
         "success": 0.033854166666666664,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 2.506689936668951,
         "direction": 48.138148153863774,
         "hit": 1.0,
@@ -236,6 +286,8 @@
       "robust_rgb": {
         "success": 0.059895833333333336,
         "failed": 45,
+        "solver_failures": 45,
+        "undefined": 0,
         "rotation": 4.829930830266814,
         "direction": 79.8968506915484,
         "hit": 0.3813149319555816,
@@ -244,6 +296,8 @@
       "robust_74001": {
         "success": 0.0026041666666666665,
         "failed": 31,
+        "solver_failures": 31,
+        "undefined": 0,
         "rotation": 86.70646318833259,
         "direction": 86.14429189610505,
         "hit": 0.1439515418530182,
@@ -252,7 +306,9 @@
       "robust_74002": {
         "success": 0.005208333333333333,
         "failed": 32,
-        "rotation": 97.73610541452376,
+        "solver_failures": 31,
+        "undefined": 1,
+        "rotation": 97.60142698318042,
         "direction": 86.22245487033803,
         "hit": 0.13599119868536644,
         "pixels": 25.980624833980283
@@ -279,6 +335,8 @@
       "pnp_0": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.7876329076976188e-13,
         "direction": 1.2122522446772482e-12,
         "hit": 1.0,
@@ -287,6 +345,8 @@
       "rays_0": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 2.099738122924954e-13,
         "direction": 6.798389389254293e-13,
         "depth10": 1.0,
@@ -296,6 +356,8 @@
       "pnp_1": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.23585420366944193,
         "direction": 0.8940831773859479,
         "hit": 1.0,
@@ -304,6 +366,8 @@
       "rays_1": {
         "success": 0.4244791666666667,
         "failed": 1,
+        "solver_failures": 1,
+        "undefined": 0,
         "rotation": 2.005352282957861,
         "direction": 2.5066903535019245,
         "depth10": 0.2087176315258009,
@@ -313,6 +377,8 @@
       "pnp_2": {
         "success": 0.9895833333333334,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.8363554845470333,
         "direction": 2.293512895936889,
         "hit": 1.0,
@@ -321,6 +387,8 @@
       "rays_2": {
         "success": 0.2916666666666667,
         "failed": 4,
+        "solver_failures": 4,
+        "undefined": 0,
         "rotation": 2.842997740506078,
         "direction": 4.2297475477950615,
         "depth10": 0.1760422943005108,
@@ -330,6 +398,8 @@
       "pnp_4": {
         "success": 0.6432291666666666,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.6753045321571034,
         "direction": 4.428360277709511,
         "hit": 1.0,
@@ -338,6 +408,8 @@
       "rays_4": {
         "success": 0.10677083333333333,
         "failed": 7,
+        "solver_failures": 7,
+        "undefined": 0,
         "rotation": 4.804601173832224,
         "direction": 10.200652371764859,
         "depth10": 0.14842633456943363,
@@ -347,7 +419,9 @@
       "pnp_8": {
         "success": 0.3151041666666667,
         "failed": 11,
-        "rotation": 2.4661805845655245,
+        "solver_failures": 0,
+        "undefined": 11,
+        "rotation": 2.503070778427435,
         "direction": 5.417058702204623,
         "hit": 1.0,
         "pixels": 2.1240841782275726
@@ -355,6 +429,8 @@
       "rays_8": {
         "success": 0.11197916666666667,
         "failed": 44,
+        "solver_failures": 44,
+        "undefined": 0,
         "rotation": 4.569338416169859,
         "direction": 7.56432398751359,
         "depth10": 0.1101610699578401,
@@ -364,6 +440,8 @@
       "robust_oracle": {
         "success": 0.2734375,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 2.6913058028740355,
         "direction": 5.81790924276099,
         "hit": 1.0,
@@ -372,7 +450,9 @@
       "robust_rgb": {
         "success": 0.044270833333333336,
         "failed": 61,
-        "rotation": 21.878248145764847,
+        "solver_failures": 60,
+        "undefined": 1,
+        "rotation": 21.848680023026102,
         "direction": 60.199584252913716,
         "hit": 0.28961670031476666,
         "pixels": 22.634170079203233
@@ -380,6 +460,8 @@
       "robust_74001": {
         "success": 0.013020833333333334,
         "failed": 33,
+        "solver_failures": 33,
+        "undefined": 0,
         "rotation": 94.34468471361569,
         "direction": 74.40730976876156,
         "hit": 0.11781425618825503,
@@ -388,6 +470,8 @@
       "robust_74002": {
         "success": 0.0026041666666666665,
         "failed": 50,
+        "solver_failures": 50,
+        "undefined": 0,
         "rotation": 105.29537001266485,
         "direction": 78.24343967217465,
         "hit": 0.11151956172861349,
@@ -415,6 +499,8 @@
       "pnp_0": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.3431156757207003e-13,
         "direction": 2.1548263584459362e-11,
         "hit": 1.0,
@@ -423,6 +509,8 @@
       "rays_0": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 7.818772317112564e-10,
         "direction": 6.651657617572384e-08,
         "depth10": 1.0,
@@ -432,6 +520,8 @@
       "pnp_1": {
         "success": 0.3072916666666667,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.2176480375400781,
         "direction": 22.339782831643262,
         "hit": 1.0,
@@ -440,6 +530,8 @@
       "rays_1": {
         "success": 0.08854166666666667,
         "failed": 1,
+        "solver_failures": 1,
+        "undefined": 0,
         "rotation": 0.754715962737504,
         "direction": 88.67418908919157,
         "depth10": 0.025675795165681147,
@@ -449,6 +541,8 @@
       "pnp_2": {
         "success": 0.08854166666666667,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.7545130621011746,
         "direction": 50.16734017982719,
         "hit": 1.0,
@@ -457,6 +551,8 @@
       "rays_2": {
         "success": 0.0026041666666666665,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.2898209810762375,
         "direction": 88.91040192801981,
         "depth10": 0.015059627994951289,
@@ -466,6 +562,8 @@
       "pnp_4": {
         "success": 0.010416666666666666,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.409107201632834,
         "direction": 81.69148473483835,
         "hit": 1.0,
@@ -474,6 +572,8 @@
       "rays_4": {
         "success": 0.0,
         "failed": 1,
+        "solver_failures": 1,
+        "undefined": 0,
         "rotation": 2.200751253052326,
         "direction": 90.34227292435666,
         "depth10": 0.009224824961486891,
@@ -483,7 +583,9 @@
       "pnp_8": {
         "success": 0.020833333333333332,
         "failed": 177,
-        "rotation": 1.8920105726122016,
+        "solver_failures": 0,
+        "undefined": 177,
+        "rotation": 2.0053522829578814,
         "direction": 63.450760631397024,
         "hit": 1.0,
         "pixels": 2.4070616487954037
@@ -491,6 +593,8 @@
       "rays_8": {
         "success": 0.0026041666666666665,
         "failed": 188,
+        "solver_failures": 188,
+        "undefined": 0,
         "rotation": 4.56933841616832,
         "direction": 89.66715251167057,
         "depth10": 0.001857149814243381,
@@ -500,6 +604,8 @@
       "robust_oracle": {
         "success": 0.018229166666666668,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 2.005352295660479,
         "direction": 81.71938289470967,
         "hit": 1.0,
@@ -508,6 +614,8 @@
       "robust_rgb": {
         "success": 0.0078125,
         "failed": 89,
+        "solver_failures": 89,
+        "undefined": 0,
         "rotation": 77.79198357842311,
         "direction": 91.75378706192389,
         "hit": 0.16118490010033634,
@@ -516,6 +624,8 @@
       "robust_74001": {
         "success": 0.0,
         "failed": 31,
+        "solver_failures": 31,
+        "undefined": 0,
         "rotation": 116.07399173934142,
         "direction": 89.9412159873057,
         "hit": 0.06813978964703261,
@@ -524,6 +634,8 @@
       "robust_74002": {
         "success": 0.0,
         "failed": 46,
+        "solver_failures": 46,
+        "undefined": 0,
         "rotation": 115.38030785703589,
         "direction": 87.39781438610197,
         "hit": 0.06560997794472699,
@@ -551,6 +663,8 @@
       "pnp_0": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.9184811114914572e-14,
         "direction": 3.7229023451051e-12,
         "hit": 1.0,
@@ -559,6 +673,8 @@
       "rays_0": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 2.074204058547612e-12,
         "direction": 3.3844829931734405e-11,
         "depth10": 1.0,
@@ -568,7 +684,9 @@
       "pnp_1": {
         "success": 0.8576388888888888,
         "failed": 34,
-        "rotation": 0.3524635789975814,
+        "solver_failures": 0,
+        "undefined": 34,
+        "rotation": 0.3219757966582832,
         "direction": 1.7709056799995957,
         "hit": 1.0,
         "pixels": 0.27233533990964776
@@ -576,6 +694,8 @@
       "rays_1": {
         "success": 0.7673611111111112,
         "failed": 52,
+        "solver_failures": 52,
+        "undefined": 0,
         "rotation": 1.1827547242478425e-12,
         "direction": 8.460759109166267e-12,
         "depth10": 0.48927831670104954,
@@ -585,6 +705,8 @@
       "pnp_2": {
         "success": 0.6423611111111112,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.993030422344725,
         "direction": 5.499885621352988,
         "hit": 1.0,
@@ -593,6 +715,8 @@
       "rays_2": {
         "success": 0.4756944444444444,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.8927092025754975,
         "direction": 11.240089525402256,
         "depth10": 0.25362539861320665,
@@ -602,6 +726,8 @@
       "pnp_4": {
         "success": 0.3298611111111111,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.9660069370211688,
         "direction": 9.415625630253672,
         "hit": 1.0,
@@ -610,6 +736,8 @@
       "rays_4": {
         "success": 0.2013888888888889,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.8645146996890811,
         "direction": 36.50551406676131,
         "depth10": 0.15642744500236916,
@@ -619,7 +747,9 @@
       "pnp_8": {
         "success": 0.1388888888888889,
         "failed": 142,
-        "rotation": 2.829542583486178,
+        "solver_failures": 0,
+        "undefined": 142,
+        "rotation": 0.6942006349197571,
         "direction": 5.180779687793885,
         "hit": 1.0,
         "pixels": 1.6318506149645566
@@ -627,6 +757,8 @@
       "rays_8": {
         "success": 0.2951388888888889,
         "failed": 169,
+        "solver_failures": 169,
+        "undefined": 0,
         "rotation": 9.780351418609575e-13,
         "direction": 7.66249440499821e-12,
         "depth10": 0.08516251542827719,
@@ -636,6 +768,8 @@
       "robust_oracle": {
         "success": 0.125,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.6942006363742291,
         "direction": 20.348563422722247,
         "hit": 1.0,
@@ -644,6 +778,8 @@
       "robust_rgb": {
         "success": 0.04861111111111111,
         "failed": 33,
+        "solver_failures": 33,
+        "undefined": 0,
         "rotation": 6.067258547770545,
         "direction": 78.33154934728691,
         "hit": 0.4550475839668273,
@@ -652,6 +788,8 @@
       "robust_74001": {
         "success": 0.013888888888888888,
         "failed": 12,
+        "solver_failures": 12,
+        "undefined": 0,
         "rotation": 63.303826254139295,
         "direction": 79.4802601164632,
         "hit": 0.2560048388261398,
@@ -660,6 +798,8 @@
       "robust_74002": {
         "success": 0.020833333333333332,
         "failed": 22,
+        "solver_failures": 22,
+        "undefined": 0,
         "rotation": 59.42794401630056,
         "direction": 82.27893134586584,
         "hit": 0.2424501036488395,
@@ -687,6 +827,8 @@
       "pnp_0": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.485512723722933e-13,
         "direction": null,
         "hit": 1.0,
@@ -695,6 +837,8 @@
       "rays_0": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.7605249593869248e-14,
         "direction": null,
         "hit": 1.0,
@@ -703,6 +847,8 @@
       "pnp_1": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.2027261079122769,
         "direction": null,
         "hit": 1.0,
@@ -711,6 +857,8 @@
       "rays_1": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.09644959845583821,
         "direction": null,
         "hit": 1.0,
@@ -719,6 +867,8 @@
       "pnp_2": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.7613527314659287,
         "direction": null,
         "hit": 1.0,
@@ -727,6 +877,8 @@
       "rays_2": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.8004221965653356,
         "direction": null,
         "hit": 1.0,
@@ -735,6 +887,8 @@
       "pnp_4": {
         "success": 0.9609375,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.4011943912391591,
         "direction": null,
         "hit": 1.0,
@@ -743,6 +897,8 @@
       "rays_4": {
         "success": 0.984375,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.540959868639654,
         "direction": null,
         "hit": 1.0,
@@ -751,6 +907,8 @@
       "pnp_8": {
         "success": 0.4401041666666667,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 2.0053522829578814,
         "direction": null,
         "hit": 1.0,
@@ -759,6 +917,8 @@
       "rays_8": {
         "success": 0.4973958333333333,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 2.005352282957861,
         "direction": null,
         "hit": 1.0,
@@ -767,6 +927,8 @@
       "robust_oracle": {
         "success": 0.421875,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 2.0053522713256973,
         "direction": null,
         "hit": 1.0,
@@ -775,6 +937,8 @@
       "robust_rgb": {
         "success": 0.12760416666666666,
         "failed": 98,
+        "solver_failures": 98,
+        "undefined": 0,
         "rotation": 74.02410477017855,
         "direction": null,
         "hit": 0.14116389725401082,
@@ -783,6 +947,8 @@
       "robust_74001": {
         "success": 0.0026041666666666665,
         "failed": 37,
+        "solver_failures": 37,
+        "undefined": 0,
         "rotation": 117.26260983249576,
         "direction": null,
         "hit": 0.06381873005060983,
@@ -791,6 +957,8 @@
       "robust_74002": {
         "success": 0.0,
         "failed": 35,
+        "solver_failures": 35,
+        "undefined": 0,
         "rotation": 116.8488231199095,
         "direction": null,
         "hit": 0.061692138508837424,
@@ -818,6 +986,8 @@
       "pnp_0": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.0,
         "direction": null,
         "hit": 1.0,
@@ -826,6 +996,8 @@
       "rays_0": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.7671768044335042e-14,
         "direction": null,
         "hit": 1.0,
@@ -834,6 +1006,8 @@
       "pnp_1": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.0,
         "direction": null,
         "hit": 1.0,
@@ -842,6 +1016,8 @@
       "rays_1": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.4919432945216982e-14,
         "direction": null,
         "hit": 1.0,
@@ -850,6 +1026,8 @@
       "pnp_2": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.008217285959826,
         "direction": null,
         "hit": 1.0,
@@ -858,6 +1036,8 @@
       "rays_2": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.1507573353680562,
         "direction": null,
         "hit": 1.0,
@@ -866,6 +1046,8 @@
       "pnp_4": {
         "success": 0.46875,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 2.011265679683583,
         "direction": null,
         "hit": 1.0,
@@ -874,6 +1056,8 @@
       "rays_4": {
         "success": 0.0625,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 2.300358138622209,
         "direction": null,
         "hit": 1.0,
@@ -882,6 +1066,8 @@
       "pnp_8": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 0.0,
         "direction": null,
         "hit": 1.0,
@@ -890,6 +1076,8 @@
       "rays_8": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.4919432945216982e-14,
         "direction": null,
         "hit": 1.0,
@@ -898,6 +1086,8 @@
       "robust_oracle": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.4291777809201816e-07,
         "direction": null,
         "hit": 1.0,
@@ -906,6 +1096,8 @@
       "robust_rgb": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.4291777809201816e-07,
         "direction": null,
         "hit": 1.0,
@@ -914,6 +1106,8 @@
       "robust_74001": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.4291777809201816e-07,
         "direction": null,
         "hit": 1.0,
@@ -922,6 +1116,8 @@
       "robust_74002": {
         "success": 1.0,
         "failed": 0,
+        "solver_failures": 0,
+        "undefined": 0,
         "rotation": 1.4291777809201816e-07,
         "direction": null,
         "hit": 1.0,

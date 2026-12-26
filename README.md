@@ -8,6 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Oracle camera reconstruction
+
+[Results](research/oracle-results.md) and [precision plot](research/oracle-precision.svg). Both calibrated solvers recovered all 768 primary poses from exact matches. With correct 8-pixel patch labels, only 18.23% passed with true anchor depth and 5.73% without. The [frozen VGGT-Ω diagnostic](research/omega-diagnostic.md) has verified inputs and RGB controls. Numerical model inference remains pending.
+
 ## Patch correspondence
 
 [Layer study](research/retrieval-results.md) and [retrieval figure](research/retrieval-28493/layers.svg). On large shifts the pilot's trained final features retrieved fewer correct matches than their own initializations. The study includes paired texture changes, attention heads and camera-token checks.

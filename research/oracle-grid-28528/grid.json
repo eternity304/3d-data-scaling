@@ -1,0 +1,17 @@
+{
+  "oracle_sha": "06fb24f27e9f138c5254428e03b1a67a93ec7bf1efcd4ee1d30e142dca3bec22",
+  "sha256": "3431498207b501bb9b8eb05cd3633a3050167e522cdfbe71428fe5fbaf5d8262",
+  "cv2": "4.10.0",
+  "methods": [
+    "pnp_1",
+    "rays_1",
+    "pnp_2",
+    "rays_2",
+    "pnp_4",
+    "rays_4",
+    "pnp_8",
+    "rays_8",
+    "pnp_center",
+    "rays_center"
+  ]
+}
