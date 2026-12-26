@@ -94,3 +94,7 @@ Use the [Bergson fine-tuning leaderboard](https://bergson.readthedocs.io/en/late
 ## Real pose reference
 
 [Schöps et al., CVPR 2017](https://www.eth3d.net/datasets) provide high-resolution calibrated DSLR scenes in the ETH3D multi-view benchmark. The [VGGT-Ω evaluator](https://github.com/facebookresearch/vggt-omega/blob/main/eval/README.md) releases pose and depth tests for ETH3D and Sintel. The [reproduction note](https://github.com/facebookresearch/vggt-omega/blob/main/reproduction.md) designates the retrained 416 checkpoint for benchmarking. Our [reference](eth3d-protocol.md) uses three prespecified real scenes and only the pose task. The other ten scenes remain a reserve.
+
+## Post-checkpoint observations, 26 December 2026
+
+The published training mix includes CO3Dv2 and DL3DV. For a stronger time boundary use the October flights by Matthew Guertin, [Früen Mill](https://huggingface.co/datasets/l2labs/abandoned-graffiti-mill-photogrammetry), [Thirteen Mission Waypoint Drone Survey, Plymouth](https://huggingface.co/datasets/l2labs/plymouth-mn-residential-survey-photogrammetry), [Stillwater Lift Bridge](https://huggingface.co/datasets/Matt1up/stillwater-lift-bridge-photogrammetry). The [split audit](drone-protocol.md) checks original capture dates against the exact checkpoint. This controls exact frame exposure conditional on the metadata. One photographer and three Minnesota sites give limited evidence about transfer to other domains.
