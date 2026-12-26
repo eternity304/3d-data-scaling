@@ -1,0 +1,698 @@
+{
+  "mini_raw": {
+    "random": {
+      "derivative": {
+        "n": 512,
+        "mean": {
+          "synthetic": -0.07422685309786972,
+          "clip": -0.012756390078616599,
+          "courtyard": -0.002821313074199058,
+          "office": -0.0040049553165803576,
+          "pipes": -0.06509143670868853,
+          "dslr_mean": -0.023972568366489304
+        },
+        "smaller": {
+          "synthetic": 512,
+          "clip": 512,
+          "courtyard": 496,
+          "office": 512,
+          "pipes": 512,
+          "dslr_mean": 512
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 16,
+          "office": 0,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 496
+      },
+      "0.01": {
+        "n": 512,
+        "mean": {
+          "synthetic": -0.0007422630213236511,
+          "clip": -0.00012753806469019456,
+          "courtyard": -2.781835433982591e-05,
+          "office": -3.976097878969579e-05,
+          "pipes": -0.0006498782723601292,
+          "dslr_mean": -0.00023915253516321698
+        },
+        "smaller": {
+          "synthetic": 512,
+          "clip": 512,
+          "courtyard": 496,
+          "office": 512,
+          "pipes": 512,
+          "dslr_mean": 512
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 16,
+          "office": 0,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 496
+      },
+      "1.0": {
+        "n": 512,
+        "mean": {
+          "synthetic": -0.0741715434832376,
+          "clip": -0.012508746438007295,
+          "courtyard": 0.0006618558884658216,
+          "office": -0.001148665737572311,
+          "pipes": -0.054098889020594905,
+          "dslr_mean": -0.018195232956567123
+        },
+        "smaller": {
+          "synthetic": 512,
+          "clip": 512,
+          "courtyard": 155,
+          "office": 492,
+          "pipes": 512,
+          "dslr_mean": 512
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 357,
+          "office": 20,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 153
+      }
+    },
+    "all": {
+      "derivative": {
+        "n": 736,
+        "mean": {
+          "synthetic": -0.07407563551995902,
+          "clip": -0.012493812137429852,
+          "courtyard": -0.0025113277887838987,
+          "office": -0.004090580912865041,
+          "pipes": -0.06504089756701062,
+          "dslr_mean": -0.023880935422886558
+        },
+        "smaller": {
+          "synthetic": 736,
+          "clip": 736,
+          "courtyard": 676,
+          "office": 736,
+          "pipes": 736,
+          "dslr_mean": 736
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 60,
+          "office": 0,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 676
+      },
+      "0.01": {
+        "n": 736,
+        "mean": {
+          "synthetic": -0.0007407508202200955,
+          "clip": -0.00012491180336522326,
+          "courtyard": -2.472044123025927e-05,
+          "office": -4.061751379316325e-05,
+          "pipes": -0.0006493772640296373,
+          "dslr_mean": -0.00023823840635101994
+        },
+        "smaller": {
+          "synthetic": 736,
+          "clip": 736,
+          "courtyard": 669,
+          "office": 736,
+          "pipes": 736,
+          "dslr_mean": 736
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 67,
+          "office": 0,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 669
+      },
+      "1.0": {
+        "n": 736,
+        "mean": {
+          "synthetic": -0.07402006770925638,
+          "clip": -0.012242120553175764,
+          "courtyard": 0.0009545444347944849,
+          "office": -0.0012368550765530977,
+          "pipes": -0.05409494005154984,
+          "dslr_mean": -0.01812575023110282
+        },
+        "smaller": {
+          "synthetic": 736,
+          "clip": 734,
+          "courtyard": 191,
+          "office": 709,
+          "pipes": 736,
+          "dslr_mean": 736
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 2,
+          "courtyard": 545,
+          "office": 27,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 189
+      }
+    }
+  },
+  "mini_adam": {
+    "random": {
+      "derivative": {
+        "n": 512,
+        "mean": {
+          "synthetic": -0.02502181088014361,
+          "clip": -0.007119808328405284,
+          "courtyard": 0.02627558694286866,
+          "office": -0.0026141932840574636,
+          "pipes": -0.05027586398179534,
+          "dslr_mean": -0.008871490107661386
+        },
+        "smaller": {
+          "synthetic": 512,
+          "clip": 512,
+          "courtyard": 0,
+          "office": 415,
+          "pipes": 512,
+          "dslr_mean": 484
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 512,
+          "office": 97,
+          "pipes": 0,
+          "dslr_mean": 28
+        },
+        "joint": 0
+      },
+      "0.01": {
+        "n": 512,
+        "mean": {
+          "synthetic": -0.00025020566048324956,
+          "clip": -7.118277328668852e-05,
+          "courtyard": 0.00026287465909153674,
+          "office": -2.5871262374765804e-05,
+          "pipes": -0.0005022434141657675,
+          "dslr_mean": -8.841333914966549e-05
+        },
+        "smaller": {
+          "synthetic": 512,
+          "clip": 512,
+          "courtyard": 0,
+          "office": 413,
+          "pipes": 512,
+          "dslr_mean": 484
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 512,
+          "office": 99,
+          "pipes": 0,
+          "dslr_mean": 28
+        },
+        "joint": 0
+      },
+      "1.0": {
+        "n": 512,
+        "mean": {
+          "synthetic": -0.02489659855090189,
+          "clip": -0.006967075535806147,
+          "courtyard": 0.0274633966236031,
+          "office": 7.440755479028172e-05,
+          "pipes": -0.04478844647095475,
+          "dslr_mean": -0.005750214097520444
+        },
+        "smaller": {
+          "synthetic": 512,
+          "clip": 512,
+          "courtyard": 0,
+          "office": 254,
+          "pipes": 507,
+          "dslr_mean": 463
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 512,
+          "office": 258,
+          "pipes": 5,
+          "dslr_mean": 49
+        },
+        "joint": 0
+      }
+    },
+    "all": {
+      "derivative": {
+        "n": 736,
+        "mean": {
+          "synthetic": -0.02497242476724596,
+          "clip": -0.007098113498292624,
+          "courtyard": 0.026087105419221455,
+          "office": -0.0027175824647843153,
+          "pipes": -0.050015069278815785,
+          "dslr_mean": -0.00888184877479287
+        },
+        "smaller": {
+          "synthetic": 736,
+          "clip": 736,
+          "courtyard": 0,
+          "office": 601,
+          "pipes": 730,
+          "dslr_mean": 686
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 736,
+          "office": 135,
+          "pipes": 6,
+          "dslr_mean": 50
+        },
+        "joint": 0
+      },
+      "0.01": {
+        "n": 736,
+        "mean": {
+          "synthetic": -0.0002497118239558513,
+          "clip": -7.096568616302448e-05,
+          "courtyard": 0.00026098981048156846,
+          "office": -2.691002517211425e-05,
+          "pipes": -0.0004996453955480165,
+          "dslr_mean": -8.852187007952079e-05
+        },
+        "smaller": {
+          "synthetic": 736,
+          "clip": 736,
+          "courtyard": 0,
+          "office": 599,
+          "pipes": 730,
+          "dslr_mean": 686
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 736,
+          "office": 137,
+          "pipes": 6,
+          "dslr_mean": 50
+        },
+        "joint": 0
+      },
+      "1.0": {
+        "n": 736,
+        "mean": {
+          "synthetic": -0.024847458064002993,
+          "clip": -0.006943927403108912,
+          "courtyard": 0.02727427056725449,
+          "office": -7.708328771268563e-05,
+          "pipes": -0.04463748102157047,
+          "dslr_mean": -0.005813431247342877
+        },
+        "smaller": {
+          "synthetic": 736,
+          "clip": 736,
+          "courtyard": 0,
+          "office": 387,
+          "pipes": 721,
+          "dslr_mean": 660
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 736,
+          "office": 349,
+          "pipes": 15,
+          "dslr_mean": 76
+        },
+        "joint": 0
+      }
+    }
+  },
+  "full_raw": {
+    "random": {
+      "derivative": {
+        "n": 32,
+        "mean": {
+          "synthetic": -0.0742748432469932,
+          "clip": -0.012764362308649631,
+          "courtyard": -0.0024774604426518495,
+          "office": -0.004033617745274225,
+          "pipes": -0.06540450058128901,
+          "dslr_mean": -0.02397185958973836
+        },
+        "smaller": {
+          "synthetic": 32,
+          "clip": 32,
+          "courtyard": 32,
+          "office": 32,
+          "pipes": 32,
+          "dslr_mean": 32
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 0,
+          "office": 0,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 32
+      },
+      "0.01": {
+        "n": 32,
+        "mean": {
+          "synthetic": -0.0007427429070320235,
+          "clip": -0.0001276180797140647,
+          "courtyard": -2.4380333121125364e-05,
+          "office": -4.004648237692504e-05,
+          "pipes": -0.0006530065326340179,
+          "dslr_mean": -0.0002391444493773561
+        },
+        "smaller": {
+          "synthetic": 32,
+          "clip": 32,
+          "courtyard": 32,
+          "office": 32,
+          "pipes": 32,
+          "dslr_mean": 32
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 0,
+          "office": 0,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 32
+      },
+      "1.0": {
+        "n": 32,
+        "mean": {
+          "synthetic": -0.07421938313386182,
+          "clip": -0.012519461965618164,
+          "courtyard": 0.001001499276665388,
+          "office": -0.0011657722617301747,
+          "pipes": -0.05438042693053355,
+          "dslr_mean": -0.01818156663853278
+        },
+        "smaller": {
+          "synthetic": 32,
+          "clip": 32,
+          "courtyard": 2,
+          "office": 32,
+          "pipes": 32,
+          "dslr_mean": 32
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 30,
+          "office": 0,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 2
+      }
+    },
+    "all": {
+      "derivative": {
+        "n": 46,
+        "mean": {
+          "synthetic": -0.07411526575547818,
+          "clip": -0.012489329097809093,
+          "courtyard": -0.002222142559052551,
+          "office": -0.0041374240716859955,
+          "pipes": -0.06529892881244699,
+          "dslr_mean": -0.023886165147728518
+        },
+        "smaller": {
+          "synthetic": 46,
+          "clip": 46,
+          "courtyard": 45,
+          "office": 46,
+          "pipes": 46,
+          "dslr_mean": 46
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 1,
+          "office": 0,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 45
+      },
+      "0.01": {
+        "n": 46,
+        "mean": {
+          "synthetic": -0.0007411471114886781,
+          "clip": -0.00012486724428367976,
+          "courtyard": -2.182894216896996e-05,
+          "office": -4.1085308141407204e-05,
+          "pipes": -0.0006519557485738394,
+          "dslr_mean": -0.00023828999962807217
+        },
+        "smaller": {
+          "synthetic": 46,
+          "clip": 46,
+          "courtyard": 45,
+          "office": 46,
+          "pipes": 46,
+          "dslr_mean": 46
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 1,
+          "office": 0,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 45
+      },
+      "1.0": {
+        "n": 46,
+        "mean": {
+          "synthetic": -0.07405959411374705,
+          "clip": -0.012240206399574339,
+          "courtyard": 0.0012408226524850117,
+          "office": -0.0012768503516091003,
+          "pipes": -0.054328434123884925,
+          "dslr_mean": -0.018121487274336327
+        },
+        "smaller": {
+          "synthetic": 46,
+          "clip": 46,
+          "courtyard": 3,
+          "office": 46,
+          "pipes": 46,
+          "dslr_mean": 46
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 43,
+          "office": 0,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 3
+      }
+    }
+  },
+  "full_adam": {
+    "random": {
+      "derivative": {
+        "n": 32,
+        "mean": {
+          "synthetic": -0.025078257689756963,
+          "clip": -0.007211008763637021,
+          "courtyard": 0.02657012499386546,
+          "office": -0.003802526655438283,
+          "pipes": -0.05283084605893398,
+          "dslr_mean": -0.010021082573502276
+        },
+        "smaller": {
+          "synthetic": 32,
+          "clip": 32,
+          "courtyard": 0,
+          "office": 32,
+          "pipes": 32,
+          "dslr_mean": 32
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 32,
+          "office": 0,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 0
+      },
+      "0.01": {
+        "n": 32,
+        "mean": {
+          "synthetic": -0.0002507702530738648,
+          "clip": -7.209482832631203e-05,
+          "courtyard": 0.00026582543304874695,
+          "office": -3.773171240428058e-05,
+          "pipes": -0.0005277618544808141,
+          "dslr_mean": -9.988937794544922e-05
+        },
+        "smaller": {
+          "synthetic": 32,
+          "clip": 32,
+          "courtyard": 0,
+          "office": 32,
+          "pipes": 32,
+          "dslr_mean": 32
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 32,
+          "office": 0,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 0
+      },
+      "1.0": {
+        "n": 32,
+        "mean": {
+          "synthetic": -0.024954305394572926,
+          "clip": -0.007058990442518176,
+          "courtyard": 0.027811129999297052,
+          "office": -0.0008884736582899025,
+          "pipes": -0.0469550161485719,
+          "dslr_mean": -0.0066774532691882505
+        },
+        "smaller": {
+          "synthetic": 32,
+          "clip": 32,
+          "courtyard": 0,
+          "office": 20,
+          "pipes": 32,
+          "dslr_mean": 32
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 32,
+          "office": 12,
+          "pipes": 0,
+          "dslr_mean": 0
+        },
+        "joint": 0
+      }
+    },
+    "all": {
+      "derivative": {
+        "n": 46,
+        "mean": {
+          "synthetic": -0.025021503776697835,
+          "clip": -0.007218347943646608,
+          "courtyard": 0.026634468357166187,
+          "office": -0.003836365372006884,
+          "pipes": -0.05218506089697339,
+          "dslr_mean": -0.009795652637271364
+        },
+        "smaller": {
+          "synthetic": 46,
+          "clip": 46,
+          "courtyard": 0,
+          "office": 45,
+          "pipes": 45,
+          "dslr_mean": 45
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 46,
+          "office": 1,
+          "pipes": 1,
+          "dslr_mean": 1
+        },
+        "joint": 0
+      },
+      "0.01": {
+        "n": 46,
+        "mean": {
+          "synthetic": -0.00025020284799417617,
+          "clip": -7.216784259513597e-05,
+          "courtyard": 0.0002664664552467258,
+          "office": -3.807248128261049e-05,
+          "pipes": -0.0005213115768818298,
+          "dslr_mean": -9.763920097257153e-05
+        },
+        "smaller": {
+          "synthetic": 46,
+          "clip": 46,
+          "courtyard": 0,
+          "office": 45,
+          "pipes": 45,
+          "dslr_mean": 45
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 46,
+          "office": 1,
+          "pipes": 1,
+          "dslr_mean": 1
+        },
+        "joint": 0
+      },
+      "1.0": {
+        "n": 46,
+        "mean": {
+          "synthetic": -0.024898900679786725,
+          "clip": -0.007062391991994365,
+          "courtyard": 0.027851464295718286,
+          "office": -0.0009455789893849702,
+          "pipes": -0.046397643541121275,
+          "dslr_mean": -0.0064972527449293155
+        },
+        "smaller": {
+          "synthetic": 46,
+          "clip": 46,
+          "courtyard": 0,
+          "office": 31,
+          "pipes": 45,
+          "dslr_mean": 45
+        },
+        "larger": {
+          "synthetic": 0,
+          "clip": 0,
+          "courtyard": 46,
+          "office": 15,
+          "pipes": 1,
+          "dslr_mean": 1
+        },
+        "joint": 0
+      }
+    }
+  }
+}

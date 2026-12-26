@@ -1,0 +1,134 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1060" height="565" viewBox="0 0 1060 565">
+<title>Rotation error changes over 32 actual AdamW steps at two rates</title>
+<rect width="1060" height="565" fill="#fcfbf8"/>
+<g font-family="DejaVu Sans, sans-serif" fill="#172f43">
+<text x="34" y="40" text-anchor="start" font-weight="700" font-size="24">Does a smaller step preserve real camera accuracy?</text>
+<text x="34" y="68" text-anchor="start" font-weight="400" font-size="16">Change in mean pairwise rotation error from the pretrained head. Below zero is better.</text>
+<line x1="45" x2="71" y1="102" y2="102" stroke="#b74a19" stroke-width="4"/>
+<text x="80" y="107" text-anchor="start" font-weight="400" font-size="15">Courtyard</text>
+<line x1="232" x2="258" y1="102" y2="102" stroke="#7651aa" stroke-width="4"/>
+<text x="267" y="107" text-anchor="start" font-weight="400" font-size="15">Office</text>
+<line x1="390" x2="416" y1="102" y2="102" stroke="#1567b1" stroke-width="4"/>
+<text x="425" y="107" text-anchor="start" font-weight="400" font-size="15">Pipes</text>
+<line x1="540" x2="566" y1="102" y2="102" stroke="#172f43" stroke-width="4"/>
+<text x="575" y="107" text-anchor="start" font-weight="400" font-size="15">Three-scene mean</text>
+<line x1="832" x2="858" y1="102" y2="102" stroke="#008270" stroke-width="4"/>
+<text x="867" y="107" text-anchor="start" font-weight="400" font-size="15">Synthetic</text>
+<text x="90" y="156" text-anchor="start" font-weight="700" font-size="17">Original rate (10⁻⁵)   ·   degrees</text>
+<path d="M90 446.0h395" stroke="#dae0e3" stroke-width="1.2"/>
+<text x="78" y="451.0" text-anchor="end" font-weight="400" font-size="13">-1</text>
+<path d="M90 394.0h395" stroke="#dae0e3" stroke-width="1.2"/>
+<text x="78" y="399.0" text-anchor="end" font-weight="400" font-size="13">-0.5</text>
+<path d="M90 342.0h395" stroke="#728390" stroke-width="1.2"/>
+<text x="78" y="347.0" text-anchor="end" font-weight="400" font-size="13">0</text>
+<path d="M90 290.0h395" stroke="#dae0e3" stroke-width="1.2"/>
+<text x="78" y="295.0" text-anchor="end" font-weight="400" font-size="13">0.5</text>
+<path d="M90 238.0h395" stroke="#dae0e3" stroke-width="1.2"/>
+<text x="78" y="243.0" text-anchor="end" font-weight="400" font-size="13">1</text>
+<path d="M90 186.0h395" stroke="#dae0e3" stroke-width="1.2"/>
+<text x="78" y="191.0" text-anchor="end" font-weight="400" font-size="13">1.5</text>
+<text x="90" y="471" text-anchor="middle" font-weight="400" font-size="14">0</text>
+<text x="155" y="471" text-anchor="middle" font-weight="400" font-size="14">1</text>
+<text x="220" y="471" text-anchor="middle" font-weight="400" font-size="14">2</text>
+<text x="285" y="471" text-anchor="middle" font-weight="400" font-size="14">4</text>
+<text x="350" y="471" text-anchor="middle" font-weight="400" font-size="14">8</text>
+<text x="415" y="471" text-anchor="middle" font-weight="400" font-size="14">16</text>
+<text x="480" y="471" text-anchor="middle" font-weight="400" font-size="14">32</text>
+<polyline points="90,342.00 155,339.14 220,336.15 285,329.81 350,316.76 415,291.30 480,232.14" fill="none" stroke="#b74a19" stroke-width="2"/>
+<circle cx="155" cy="339.14" r="3.4" fill="#b74a19"/>
+<circle cx="220" cy="336.15" r="3.4" fill="#b74a19"/>
+<circle cx="285" cy="329.81" r="3.4" fill="#b74a19"/>
+<circle cx="350" cy="316.76" r="3.4" fill="#b74a19"/>
+<circle cx="415" cy="291.30" r="3.4" fill="#b74a19"/>
+<circle cx="480" cy="232.14" r="3.4" fill="#b74a19"/>
+<polyline points="90,342.00 155,341.99 220,341.46 285,338.89 350,329.23 415,302.27 480,232.34" fill="none" stroke="#7651aa" stroke-width="2"/>
+<circle cx="155" cy="341.99" r="3.4" fill="#7651aa"/>
+<circle cx="220" cy="341.46" r="3.4" fill="#7651aa"/>
+<circle cx="285" cy="338.89" r="3.4" fill="#7651aa"/>
+<circle cx="350" cy="329.23" r="3.4" fill="#7651aa"/>
+<circle cx="415" cy="302.27" r="3.4" fill="#7651aa"/>
+<circle cx="480" cy="232.34" r="3.4" fill="#7651aa"/>
+<polyline points="90,342.00 155,346.66 220,350.11 285,353.00 350,345.17 415,306.12 480,200.99" fill="none" stroke="#1567b1" stroke-width="2"/>
+<circle cx="155" cy="346.66" r="3.4" fill="#1567b1"/>
+<circle cx="220" cy="350.11" r="3.4" fill="#1567b1"/>
+<circle cx="285" cy="353.00" r="3.4" fill="#1567b1"/>
+<circle cx="350" cy="345.17" r="3.4" fill="#1567b1"/>
+<circle cx="415" cy="306.12" r="3.4" fill="#1567b1"/>
+<circle cx="480" cy="200.99" r="3.4" fill="#1567b1"/>
+<polyline points="90,342.00 155,342.60 220,342.57 285,340.57 350,330.39 415,299.90 480,221.82" fill="none" stroke="#172f43" stroke-width="3.5"/>
+<circle cx="155" cy="342.60" r="3.4" fill="#172f43"/>
+<circle cx="220" cy="342.57" r="3.4" fill="#172f43"/>
+<circle cx="285" cy="340.57" r="3.4" fill="#172f43"/>
+<circle cx="350" cy="330.39" r="3.4" fill="#172f43"/>
+<circle cx="415" cy="299.90" r="3.4" fill="#172f43"/>
+<circle cx="480" cy="221.82" r="3.4" fill="#172f43"/>
+<polyline points="90,342.00 155,344.59 220,347.13 285,352.13 350,362.01 415,381.46 480,418.26" fill="none" stroke="#008270" stroke-width="2"/>
+<circle cx="155" cy="344.59" r="3.4" fill="#008270"/>
+<circle cx="220" cy="347.13" r="3.4" fill="#008270"/>
+<circle cx="285" cy="352.13" r="3.4" fill="#008270"/>
+<circle cx="350" cy="362.01" r="3.4" fill="#008270"/>
+<circle cx="415" cy="381.46" r="3.4" fill="#008270"/>
+<circle cx="480" cy="418.26" r="3.4" fill="#008270"/>
+<text x="285" y="496" text-anchor="middle" font-weight="400" font-size="14">Optimizer step</text>
+<text x="604" y="156" text-anchor="start" font-weight="700" font-size="17">100× smaller (10⁻⁷)   ·   millidegrees</text>
+<path d="M604 446.0h395" stroke="#dae0e3" stroke-width="1.2"/>
+<text x="592" y="451.0" text-anchor="end" font-weight="400" font-size="13">-16</text>
+<path d="M604 408.85714285714283h395" stroke="#dae0e3" stroke-width="1.2"/>
+<text x="592" y="413.85714285714283" text-anchor="end" font-weight="400" font-size="13">-12</text>
+<path d="M604 371.7142857142857h395" stroke="#dae0e3" stroke-width="1.2"/>
+<text x="592" y="376.7142857142857" text-anchor="end" font-weight="400" font-size="13">-8</text>
+<path d="M604 334.57142857142856h395" stroke="#dae0e3" stroke-width="1.2"/>
+<text x="592" y="339.57142857142856" text-anchor="end" font-weight="400" font-size="13">-4</text>
+<path d="M604 297.42857142857144h395" stroke="#728390" stroke-width="1.2"/>
+<text x="592" y="302.42857142857144" text-anchor="end" font-weight="400" font-size="13">0</text>
+<path d="M604 260.2857142857143h395" stroke="#dae0e3" stroke-width="1.2"/>
+<text x="592" y="265.2857142857143" text-anchor="end" font-weight="400" font-size="13">4</text>
+<path d="M604 223.14285714285714h395" stroke="#dae0e3" stroke-width="1.2"/>
+<text x="592" y="228.14285714285714" text-anchor="end" font-weight="400" font-size="13">8</text>
+<path d="M604 186.0h395" stroke="#dae0e3" stroke-width="1.2"/>
+<text x="592" y="191.0" text-anchor="end" font-weight="400" font-size="13">12</text>
+<text x="604" y="471" text-anchor="middle" font-weight="400" font-size="14">0</text>
+<text x="669" y="471" text-anchor="middle" font-weight="400" font-size="14">1</text>
+<text x="734" y="471" text-anchor="middle" font-weight="400" font-size="14">2</text>
+<text x="799" y="471" text-anchor="middle" font-weight="400" font-size="14">4</text>
+<text x="864" y="471" text-anchor="middle" font-weight="400" font-size="14">8</text>
+<text x="929" y="471" text-anchor="middle" font-weight="400" font-size="14">16</text>
+<text x="994" y="471" text-anchor="middle" font-weight="400" font-size="14">32</text>
+<polyline points="604,297.43 669,294.99 734,292.57 799,287.71 864,277.95 929,258.34 994,218.82" fill="none" stroke="#b74a19" stroke-width="2"/>
+<circle cx="669" cy="294.99" r="3.4" fill="#b74a19"/>
+<circle cx="734" cy="292.57" r="3.4" fill="#b74a19"/>
+<circle cx="799" cy="287.71" r="3.4" fill="#b74a19"/>
+<circle cx="864" cy="277.95" r="3.4" fill="#b74a19"/>
+<circle cx="929" cy="258.34" r="3.4" fill="#b74a19"/>
+<circle cx="994" cy="218.82" r="3.4" fill="#b74a19"/>
+<polyline points="604,297.43 669,297.67 734,297.92 799,298.36 864,299.17 929,300.47 994,302.00" fill="none" stroke="#7651aa" stroke-width="2"/>
+<circle cx="669" cy="297.67" r="3.4" fill="#7651aa"/>
+<circle cx="734" cy="297.92" r="3.4" fill="#7651aa"/>
+<circle cx="799" cy="298.36" r="3.4" fill="#7651aa"/>
+<circle cx="864" cy="299.17" r="3.4" fill="#7651aa"/>
+<circle cx="929" cy="300.47" r="3.4" fill="#7651aa"/>
+<circle cx="994" cy="302.00" r="3.4" fill="#7651aa"/>
+<polyline points="604,297.43 669,302.09 734,306.72 799,315.86 864,333.98 929,369.50 994,438.40" fill="none" stroke="#1567b1" stroke-width="2"/>
+<circle cx="669" cy="302.09" r="3.4" fill="#1567b1"/>
+<circle cx="734" cy="306.72" r="3.4" fill="#1567b1"/>
+<circle cx="799" cy="315.86" r="3.4" fill="#1567b1"/>
+<circle cx="864" cy="333.98" r="3.4" fill="#1567b1"/>
+<circle cx="929" cy="369.50" r="3.4" fill="#1567b1"/>
+<circle cx="994" cy="438.40" r="3.4" fill="#1567b1"/>
+<polyline points="604,297.43 669,298.25 734,299.07 799,300.64 864,303.70 929,309.44 994,319.74" fill="none" stroke="#172f43" stroke-width="3.5"/>
+<circle cx="669" cy="298.25" r="3.4" fill="#172f43"/>
+<circle cx="734" cy="299.07" r="3.4" fill="#172f43"/>
+<circle cx="799" cy="300.64" r="3.4" fill="#172f43"/>
+<circle cx="864" cy="303.70" r="3.4" fill="#172f43"/>
+<circle cx="929" cy="309.44" r="3.4" fill="#172f43"/>
+<circle cx="994" cy="319.74" r="3.4" fill="#172f43"/>
+<polyline points="604,297.43 669,299.75 734,302.05 799,306.63 864,315.77 929,334.02 994,370.48" fill="none" stroke="#008270" stroke-width="2"/>
+<circle cx="669" cy="299.75" r="3.4" fill="#008270"/>
+<circle cx="734" cy="302.05" r="3.4" fill="#008270"/>
+<circle cx="799" cy="306.63" r="3.4" fill="#008270"/>
+<circle cx="864" cy="315.77" r="3.4" fill="#008270"/>
+<circle cx="929" cy="334.02" r="3.4" fill="#008270"/>
+<circle cx="994" cy="370.48" r="3.4" fill="#008270"/>
+<text x="799" y="496" text-anchor="middle" font-weight="400" font-size="14">Optimizer step</text>
+<text x="34" y="538" text-anchor="start" font-weight="400" font-size="14">32 balanced random policies × 16 orders. Each panel uses a different vertical scale. One millidegree is 0.001°.</text>
+</g></svg>

@@ -8,6 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Stage 3A · Learning rate and direction
+
+[Actual updates and matched direction checks](research/dose-results.md) show that the three-scene average can improve while one real scene consistently worsens. First-step optimizer scaling changes the direction of transfer. Keep the frozen checkpoint as the reference.
+
 ## Real-data reference
 
 [ETH3D poses on three scenes](research/eth3d-results.md). The unadapted VGGT-Ω checkpoint averaged 1.323° rotation error. Synthetic head updates degraded all three scenes despite improvements on development queries. Keep the ten remaining scenes outside model evaluation. [Reproduce from measurements](research/eth3d-replay.md).
