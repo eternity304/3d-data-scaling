@@ -10,6 +10,9 @@ from pathlib import Path
 import numpy as np
 
 
+REFERENCE = ("courtyard", "office", "pipes")
+
+
 def target_digest(poses: np.ndarray) -> str:
     return hashlib.sha256(np.ascontiguousarray(poses, dtype="<f8").tobytes()).hexdigest()
 
@@ -28,7 +31,8 @@ def frame_map(upstream: Path) -> dict:
     path = upstream / "eval/frames/eth3d.json"
     if digest(path) != FRAME_HASH:
         raise ValueError("unexpected frame list")
-    return json.loads(path.read_text())
+    frames = json.loads(path.read_text())
+    return {name: frames[name] for name in REFERENCE}
 
 
 def fetch(path: Path, name: str) -> Path:
@@ -100,7 +104,7 @@ def prepare_panel(upstream: Path, root: Path) -> None:
                                 names=np.array([Path(n).name for n in names]))
             print(f"{scene}: {len(rows)} calibrated frames", flush=True)
     content = json.dumps(panel, indent=2, allow_nan=False) + "\n"
-    manifest = root / "panel.json"
+    manifest = root / "reference.json"
     if manifest.exists() and manifest.read_text() != content:
         raise ValueError("changed benchmark inputs")
     manifest.write_text(content)

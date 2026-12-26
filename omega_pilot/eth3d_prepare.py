@@ -50,11 +50,12 @@ def images(upstream: Path, root: Path, out: Path) -> None:
     from vggt_omega.utils.load_fn import (_balanced_target_shape, _max_size_target_shape,
                                           load_and_preprocess_images)
 
-    panel = json.loads((root/"panel.json").read_text())
-    if digest(root/"panel.json") != digest(Path("research/eth3d-panel.json")):
-        raise ValueError("unregistered inputs")
+    panel = json.loads((root/"reference.json").read_text())
+    registered = json.loads(Path("research/eth3d-panel.json").read_text())
     for scene, indices in frame_map(upstream).items():
         rows = panel["scenes"][scene]
+        if rows != registered["scenes"][scene] or panel["targets"][scene] != registered["targets"][scene]:
+            raise ValueError("unregistered inputs")
         if [r["index"] for r in rows] != indices:
             raise ValueError("frame index mismatch")
         paths = []

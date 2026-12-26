@@ -4,7 +4,7 @@ from pathlib import Path
 
 import numpy as np
 
-from omega_pilot.eth3d_benchmark import FRAME_HASH, ordered_names
+from omega_pilot.eth3d_benchmark import FRAME_HASH, REFERENCE, ordered_names
 from omega_pilot.selection import SEEDS, balanced, batches, policies
 from omega_pilot.specificity import METHODS
 
@@ -23,6 +23,8 @@ class PanelTests(unittest.TestCase):
         panel = json.loads((ROOT/"eth3d-panel.json").read_text())
         self.assertEqual(panel["frame_hash"], FRAME_HASH)
         self.assertEqual(len(panel["scenes"]), 13)
+        self.assertEqual(REFERENCE, ("courtyard", "office", "pipes"))
+        self.assertEqual(len(set(panel["scenes"])-set(REFERENCE)), 10)
         rows = []
         for name, group in panel["scenes"].items():
             self.assertEqual(len(group), 10)

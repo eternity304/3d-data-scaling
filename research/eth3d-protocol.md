@@ -2,11 +2,15 @@
 
 Locked 26 December 2026 before model inference on this panel. Does selecting training views using a separate development set improve camera pose estimation on a real VGGT-Ω benchmark? The estimand is transfer after short, fixed-budget rotation-head adaptation.
 
+## Scope amendment before any ETH3D prediction
+
+The user asked for a reference on a few real scenes and a reserve for later. Lock **courtyard, office and pipes** as development references, covering an outdoor courtyard and two distinct indoor environments. Keep the ten official views together for each, 30 images and 135 pairs. The larger inventory below records preparation history only. CPU job 28415 had already staged the 13 input scenes. No predictions, scores or selection decisions use the remaining ten. The current acquisition, preprocessing and prediction code defaults to the three named scenes. Do not compute full-benchmark aggregates. With three scenes, report all three separately and treat the averages and resampling intervals as descriptive. Suspend the selection threshold and any decision to promote a method from these data.
+
 ## Real benchmark
 
 Use the [VGGT-Ω evaluation release](https://github.com/facebookresearch/vggt-omega/tree/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6/eval) and [reference checkpoint](https://github.com/facebookresearch/vggt-omega/blob/main/reproduction.md). ETH3D high-resolution multi-view training split with public poses serves only as evaluation here. See [dataset](https://www.eth3d.net/datasets), [attribution and license](https://www.eth3d.net/) and [panel hashes](eth3d-panel.json). Schöps et al., CVPR 2017, CC BY-NC-SA 4.0. Keep all photographs, calibrated camera matrices and features private in scratch for noncommercial research. This is distinct from the ETH3D SLAM clip. Depth metrics are outside this rotation experiment.
 
-Upstream 48b23c8, mirror Livioni/eth3d_omnivggt pinned by the release at 64154bdca815ef7712f5f2621e231bac7dc99d59. Fetch both COLMAP camera lists and the selected undistorted images only. Use upstream camera parsing, sorted stem intersection and eval/frames/eth3d.json unchanged. All 13 scenes × 10 images, one joint prediction per scene, all 45 unordered pairs, 585 pairs total. Preserve frame order. Use the released max_size 512 preprocessing with 16-pixel patches. Check that the reproduction note's balanced 416 preprocessing yields the same dimensions and crop for every input. Both use the same bicubic resize and tensor conversion. Use the verified vggt_omega_1b_416_reproduce.pt checkpoint. Do not optimize policies or choose a method on these scenes.
+Upstream 48b23c8, mirror Livioni/eth3d_omnivggt pinned by the release at 64154bdca815ef7712f5f2621e231bac7dc99d59. Fetch both COLMAP camera lists and the selected undistorted images only. Use upstream camera parsing, sorted stem intersection and eval/frames/eth3d.json unchanged. Inventory of 13 scenes × 10 images. Only the three reference scenes receive a joint prediction per scene over all 45 unordered pairs. Preserve frame order. Use the released max_size 512 preprocessing with 16-pixel patches. Check that the reproduction note's balanced 416 preprocessing yields the same dimensions and crop for every input. Both use the same bicubic resize and tensor conversion. Use the verified vggt_omega_1b_416_reproduce.pt checkpoint. Do not optimize policies or choose a method on these scenes.
 
 ## Policies and hypotheses
 
@@ -18,4 +22,4 @@ Primary endpoint is mean pairwise rotation error in degrees, averaged equally ov
 
 ## Resource decision
 
-Use scratch first. CPU-preprocess and fit once. Use one def-jacobson B200 for the 13 batches to determine whether synthetic selection transfers to real camera poses. Expect 0.005–0.015 GPU-hours, cap at two minutes (0.0334 GPU-hours). No per-policy GPU runs. Decide whether to pursue transfer on development data after the comparison. No gallery test layouts, depth labels or new training dataset needed.
+Use scratch first. CPU-preprocess and fit once. Use one def-jacobson B200 for the three reference batches to determine whether synthetic selection transfers to real camera poses. Expect 0.005–0.015 GPU-hours, cap at two minutes (0.0334 GPU-hours). No per-policy GPU runs. Decide whether to pursue transfer on development data after the comparison. No gallery test layouts, depth labels or new training dataset needed.
