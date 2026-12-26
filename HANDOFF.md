@@ -8,7 +8,7 @@ Last checked 2026-12-25, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 **Motion study complete.** [Results and reproduction](research/motion-results.md) and [protocol](research/motion-protocol.md). GPU extraction 1613ce4, job 28374, CPU replay f471a1a. Matching the scoring direction saved a corrected 0.000565° across synthetic pools (8/8 positive). The corrected real control split 4/8 on one clip. The post hoc camera swap favored the evaluation path in all six redirected pools. Restrict interpretation to four AdamW steps on the final rotation layer.
 
-**Next action.** Lock a CPU-only test of mixed evaluation directions using the existing private caches. See the end of the results. No further GPU allocation needed for this test.
+**Next action.** Run the [locked mixed-motion protocol](research/mixture-protocol.md) from the two previous caches. Use unseen assignments, matched-budget controls and only one CPU thread. The user prefers autonomous continuation without routine confirmations.
 
 **Previous baseline study.** See the [results](research/regime-results.md) and [protocol](research/regime-protocol.md). Job 28370 ran from ea7de73. All eight fresh pools passed feature verification. The [replay guide](research/regime-replay.md) uses private scratch runs/regimes-28370. Never commit model features, projection weights or credentials.
 
