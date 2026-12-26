@@ -1,0 +1,21 @@
+# From synthetic attribution to ETH3D camera poses
+
+Locked 26 December 2026 before model inference on this panel. Does selecting training views using a separate development set improve camera pose estimation on a real VGGT-Ω benchmark? The estimand is transfer after short, fixed-budget rotation-head adaptation.
+
+## Real benchmark
+
+Use the [VGGT-Ω evaluation release](https://github.com/facebookresearch/vggt-omega/tree/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6/eval) and [reference checkpoint](https://github.com/facebookresearch/vggt-omega/blob/main/reproduction.md). ETH3D high-resolution multi-view training split with public poses serves only as evaluation here. See [dataset](https://www.eth3d.net/datasets), [attribution and license](https://www.eth3d.net/) and [panel hashes](eth3d-panel.json). Schöps et al., CVPR 2017, CC BY-NC-SA 4.0. Keep all photographs, calibrated camera matrices and features private in scratch for noncommercial research. This is distinct from the ETH3D SLAM clip. Depth metrics are outside this rotation experiment.
+
+Upstream 48b23c8, mirror Livioni/eth3d_omnivggt pinned by the release at 64154bdca815ef7712f5f2621e231bac7dc99d59. Fetch both COLMAP camera lists and the selected undistorted images only. Use upstream camera parsing, sorted stem intersection and eval/frames/eth3d.json unchanged. All 13 scenes × 10 images, one joint prediction per scene, all 45 unordered pairs, 585 pairs total. Preserve frame order. Use the released max_size 512 preprocessing with 16-pixel patches. Check that the reproduction note's balanced 416 preprocessing yields the same dimensions and crop for every input. Both use the same bicubic resize and tensor conversion. Use the verified vggt_omega_1b_416_reproduce.pt checkpoint. Do not optimize policies or choose a method on these scenes.
+
+## Policies and hypotheses
+
+Each of the eleven [previous methods](specificity-protocol.md) assigns each of 256 training tuples its mean score across all 64 synthetic development queries, using the frozen 16-order means of job 28405. No ETH3D frame contributes to any score, update, order or policy choice. Within each of eight training pools select one tuple per scene and exactly eight wide and eight narrow tuples, maximizing summed scores. Break ties by lower index. Compare with 32 balanced random policies (seed 19000), activation similarity and a geometry-only rule using the mean absolute anchor-relative rotation angle. Also report all narrow, all wide and unadapted. The last three are contextual references outside the matched assignment test.
+
+Keep the same starting projection, 128 scenes, 32 AdamW steps, batch 32, 1e−5 learning rate, no weight decay. This gives eight epochs. Use shared scene permutations within each of 16 new schedules (19100–19115). Freeze policies and fitted weights before any benchmark predictions. Run one full model pass per scene and reuse the final camera-layer inputs. Check frozen replay against model predictions. Only quaternion projection changes. Pose evaluation recomputes both rotation and relative translation errors.
+
+Primary endpoint is mean pairwise rotation error in degrees, averaged equally over scenes and orders. For each method report paired improvement over the balanced random mean, the geometry policy and activation cosine. Resample scenes and orders separately with common indices across methods, 10,000 percentile draws, seed 19200. Treat results as exploratory. Require at least 0.0001° mean advantage over every matched control with both 95% intervals positive for each contrast to justify fresh replication. This inherited screening threshold does not establish practical benefit. Report the released joint pose AUC@3 and AUC@30 for the checkpoint and updated heads. A positive selection effect can coexist with worse absolute performance than the frozen checkpoint. Report that comparison too. No model selection from these results.
+
+## Resource decision
+
+Use scratch first. CPU-preprocess and fit once. Use one def-jacobson B200 for the 13 batches to determine whether synthetic selection transfers to real camera poses. Expect 0.005–0.015 GPU-hours, cap at two minutes (0.0334 GPU-hours). No per-policy GPU runs. Decide whether to pursue transfer on development data after the comparison. No gallery test layouts, depth labels or new training dataset needed.
