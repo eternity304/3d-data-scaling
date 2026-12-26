@@ -2,6 +2,7 @@
 
 import json
 import math
+import os
 import sys
 from pathlib import Path
 from time import monotonic
@@ -96,7 +97,15 @@ def constant(train, score, n):
     return {k: float(v.mean()) for k, v in metrics(pred, target).items()}
 
 
+def require_trillium() -> None:
+    """From-scratch runs are restricted to the user's designated cluster."""
+    cluster = os.environ.get("SLURM_CLUSTER_NAME", "").lower()
+    if cluster.split("-")[0].split("_")[0] != "trillium":
+        raise RuntimeError("From-scratch pretraining requires a verified Trillium allocation")
+
+
 def run_arm(train: dict, score: dict, n: int, seed: int, dest: Path) -> dict:
+    require_trillium()
     model, optimizer = initialize(seed, "cuda")
     order = schedule(n, seed).cuda()
     arm = dict(seed=seed, size=n, parameters=sum(p.numel() for p in model.parameters()),
@@ -126,6 +135,7 @@ def run_arm(train: dict, score: dict, n: int, seed: int, dest: Path) -> dict:
 
 
 def main(root: Path, dest: Path):
+    require_trillium()
     start = monotonic()
     torch.set_num_threads(1)
     torch.set_float32_matmul_precision("highest")

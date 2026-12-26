@@ -30,4 +30,4 @@ Use 128 score scenes and the first 128 training scenes as diagnostics. At update
 
 ### Cost
 
-Use scripts/pretrain.sbatch with data job ID 28445, --account=def-jacobson and --test-only before submission. One B200 for all four runs, estimated 0.02–0.04 GPU-hours including startup, hard cap 0.067. The allocation answers whether the surrogate learns and whether more distinct training scenes help at fixed tokens. No GPU needed for data generation. Do not open the validation split here.
+Historical pilot submission at 9beac2e used data job ID 28445, --account=def-jacobson and --test-only before submission. The subsequent user instruction prohibits repeating any from-scratch run on Tidewater. Use the [archived outcome](pretrain-28447.json) for offline analysis. The current guarded submission template needs environment and resource verification on Trillium before use. One B200 for all four runs, estimated 0.02–0.04 GPU-hours including startup, hard cap 0.067. The allocation answers whether the surrogate learns and whether more distinct training scenes help at fixed tokens. No GPU needed for data generation. Do not open the validation split here.

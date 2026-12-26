@@ -1,15 +1,25 @@
 import copy
 import unittest
+from unittest.mock import patch
 
 import torch
 
-from omega_pilot.pretrain import BATCH, PEAK, STEPS, initialize, rate, schedule, update
+from omega_pilot.pretrain import BATCH, PEAK, STEPS, initialize, rate, require_trillium, schedule, update
+from omega_pilot.pretrain_audit import substitute
 from omega_pilot.pretrain_model import Geometry, metrics, quaternion_matrix
 
 
 class PretrainingTests(unittest.TestCase):
     def setUp(self):
         torch.set_num_threads(1)
+
+    def test_cluster_policy(self):
+        for cluster in ("tidewater", "killarney", "", "trilliumfake"):
+            with patch.dict("os.environ", {"SLURM_CLUSTER_NAME": cluster}):
+                with self.assertRaises(RuntimeError):
+                    require_trillium()
+        with patch.dict("os.environ", {"SLURM_CLUSTER_NAME": "trillium"}):
+            require_trillium()
 
     def test_unprojection(self):
         r = quaternion_matrix(torch.tensor([[[0., 0., 1.]]]))
@@ -39,6 +49,11 @@ class PretrainingTests(unittest.TestCase):
             for v in metrics(y, y).values():
                 self.assertLess(v.abs().max(), 1e-5)
             target = model(1-images)
+            variants = substitute(y, target)
+            self.assertIs(variants["depth_only"].depth, y.depth)
+            self.assertIs(variants["depth_only"].rotation, target.rotation)
+            self.assertIs(variants["motion_only"].depth, target.depth)
+            self.assertIs(variants["motion_only"].rotation, y.rotation)
         update(model, optimizer, images, target, 1)
         for p in model.parameters():
             self.assertTrue(p.grad is not None and torch.isfinite(p.grad).all())
