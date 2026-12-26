@@ -93,11 +93,17 @@ class SmallGeometry(nn.Module):
                         depth.clamp(-3, 3).exp(), camera[:, :, 6].mean(1).clamp(-1, 1).exp())
 
 
-def metrics(pred: Geometry, target: Geometry) -> dict[str, Tensor]:
-    """Per-clip values so deletion replay can retain the original denominator."""
+def camera_terms(pred: Geometry, target: Geometry) -> tuple[Tensor, Tensor, Tensor]:
+    """Relative rotation error and support-only rotation and translation MSE."""
     error = pred.rotation[:, 1:] @ target.rotation[:, 1:].transpose(-1, -2)
     r = (error-torch.eye(3, device=error.device)).square().mean((1, 2, 3))
     t = (pred.translation[:, 1:]-target.translation[:, 1:]).square().mean((1, 2))
+    return error, r, t
+
+
+def metrics(pred: Geometry, target: Geometry) -> dict[str, Tensor]:
+    """Per-clip values so deletion replay can retain the original denominator."""
+    error, r, t = camera_terms(pred, target)
     d = (pred.depth.log()-target.depth.log()).abs().mean((1, 2, 3))
     f = (pred.focal.log()-target.focal.log()).square()
     point = (pred.points()-target.points()).norm(dim=-1).mean((1, 2))

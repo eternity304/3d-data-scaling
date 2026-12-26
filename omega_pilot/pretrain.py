@@ -12,7 +12,7 @@ import torch
 
 from .drone_data import sha
 from .pretrain_data import SPLITS
-from .pretrain_model import Geometry, SmallGeometry, metrics
+from .pretrain_model import Geometry, SmallGeometry, camera_terms, metrics
 
 BATCH, STEPS = 20, 1000
 SIZES, SEEDS = (200, 2000), (74001, 74002)
@@ -54,18 +54,23 @@ def rate(step: int) -> float:
     return PEAK*(1+math.cos(math.pi*(step-warm)/(STEPS-warm)))/2
 
 
-def initialize(seed: int, device: str):
+def initialize(seed: int, device: str, *, width: int = 64):
     torch.manual_seed(seed)
-    model = SmallGeometry().to(device)
+    model = SmallGeometry(width=width).to(device)
     optimizer = torch.optim.AdamW(model.parameters(), lr=PEAK, weight_decay=.01,
                                   fused=device == "cuda")
     return model, optimizer
 
 
-def update(model, optimizer, images, target, step: int, weights=None):
+def update(model, optimizer, images, target, step: int, weights=None, *, camera_only: bool = False):
     optimizer.param_groups[0]["lr"] = rate(step)
     optimizer.zero_grad(set_to_none=True)
-    loss = metrics(model(images), target)["loss"]
+    pred = model(images)
+    if camera_only:
+        _, r, t = camera_terms(pred, target)
+        loss = 10*r + 10*t
+    else:
+        loss = metrics(pred, target)["loss"]
     objective = loss.mean() if weights is None else (loss*weights).mean()
     objective.backward()
     torch.nn.utils.clip_grad_norm_(model.parameters(), 1.)
