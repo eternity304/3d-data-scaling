@@ -1,0 +1,70 @@
+{
+  "seed": 41000,
+  "size": 96,
+  "results": [
+    {
+      "travel": 0.1,
+      "turn": 0.1,
+      "screen": false,
+      "mean_visible": 0.7795500578703702,
+      "mean_outside": 0.00824652777777779,
+      "mean_median_parallax_deg": 0.8334448540320434
+    },
+    {
+      "travel": 0.1,
+      "turn": 0.1,
+      "screen": true,
+      "mean_visible": 0.7931495949074074,
+      "mean_outside": 0.012405960648148176,
+      "mean_median_parallax_deg": 1.039695410810496
+    },
+    {
+      "travel": 0.1,
+      "turn": 0.65,
+      "screen": false,
+      "mean_visible": 0.6357421875,
+      "mean_outside": 0.13675491898148148,
+      "mean_median_parallax_deg": 0.838058231159609
+    },
+    {
+      "travel": 0.1,
+      "turn": 0.65,
+      "screen": true,
+      "mean_visible": 0.6443504050925927,
+      "mean_outside": 0.13057002314814814,
+      "mean_median_parallax_deg": 1.039351773992258
+    },
+    {
+      "travel": 0.65,
+      "turn": 0.1,
+      "screen": false,
+      "mean_visible": 0.7179542824074074,
+      "mean_outside": 0.0908203125,
+      "mean_median_parallax_deg": 5.429389034292847
+    },
+    {
+      "travel": 0.65,
+      "turn": 0.1,
+      "screen": true,
+      "mean_visible": 0.6885850694444445,
+      "mean_outside": 0.11787471064814814,
+      "mean_median_parallax_deg": 6.210180272623478
+    },
+    {
+      "travel": 0.65,
+      "turn": 0.65,
+      "screen": false,
+      "mean_visible": 0.6657624421296297,
+      "mean_outside": 0.047634548611111126,
+      "mean_median_parallax_deg": 5.367024511778573
+    },
+    {
+      "travel": 0.65,
+      "turn": 0.65,
+      "screen": true,
+      "mean_visible": 0.6576244212962963,
+      "mean_outside": 0.06412760416666667,
+      "mean_median_parallax_deg": 6.353028188289379
+    }
+  ]
+}

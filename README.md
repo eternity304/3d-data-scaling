@@ -8,6 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Paired validation and test scene
+
+[Exchanging recipients of a fixed deletion](research/specificity-results.md) separates scene and camera specificity. Gradient cosine, activation cosine, trajectory and TRAK passed both controls. The [gallery test scene](research/gallery.md) independently varies travel, yaw, foreground occlusion and color. Only the preview layout has been rendered for inspection.
+
 ## Stage 2.5 · Comparing attribution methods
 
 [Eleven methods and a damping check](research/benchmark-results.md) use the same independent scoring and evaluation schedules. Trajectory scored highest on random deletion ranking and the TRAK adaptation had the largest mean targeted effect. Neither clearly improved both outcomes over gradient cosine. [Reproduce the comparison](research/benchmark-replay.md) from archived measurements.

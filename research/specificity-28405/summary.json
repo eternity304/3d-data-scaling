@@ -1,0 +1,442 @@
+{
+  "activation": {
+    "distinct": 63,
+    "most_common": 2,
+    "paired_ties": 0,
+    "own": 9.866740144408048e-07,
+    "other_scene": 6.898732020595252e-07,
+    "other_baseline": 7.94017416512564e-08,
+    "scene_by_baseline": [
+      3.3047633352611264e-08,
+      5.605539914099485e-07
+    ],
+    "scene_gain": {
+      "estimate": 2.9680081238127964e-07,
+      "randomization_p": 9.999000099990002e-05,
+      "scene_interval": [
+        1.744487343516013e-07,
+        4.19152890410958e-07
+      ],
+      "order_interval": [
+        2.031351729184414e-07,
+        3.8103616189392657e-07
+      ],
+      "adjusted_p": 0.0021997800219978004,
+      "supported": true
+    },
+    "baseline_gain": {
+      "estimate": 9.072722727895484e-07,
+      "randomization_p": 9.999000099990002e-05,
+      "scene_interval": [
+        7.033661039065071e-07,
+        1.1111784416725898e-06
+      ],
+      "order_interval": [
+        7.293556056304617e-07,
+        1.0718711836441764e-06
+      ],
+      "adjusted_p": 0.0021997800219978004,
+      "supported": true
+    }
+  },
+  "dot": {
+    "distinct": 3,
+    "most_common": 55,
+    "paired_ties": 23,
+    "own": -1.2457351410873563e-06,
+    "other_scene": -1.2738015846443153e-06,
+    "other_baseline": -1.4384158925239014e-06,
+    "scene_by_baseline": [
+      5.613288711391846e-08,
+      -9.926167350636332e-24
+    ],
+    "scene_gain": {
+      "estimate": 2.806644355695925e-08,
+      "randomization_p": 9.999000099990002e-05,
+      "scene_interval": [
+        1.199528123001216e-08,
+        4.4137605883906334e-08
+      ],
+      "order_interval": [
+        2.2702268221135355e-08,
+        3.3776969104394976e-08
+      ],
+      "adjusted_p": 0.0021997800219978004,
+      "supported": true
+    },
+    "baseline_gain": {
+      "estimate": 1.9268075143654503e-07,
+      "randomization_p": 0.019198080191980802,
+      "scene_interval": [
+        2.0953424251322185e-08,
+        3.6440807862176785e-07
+      ],
+      "order_interval": [
+        -1.7798773891070692e-07,
+        5.514866336649046e-07
+      ],
+      "adjusted_p": 0.19198080191980801,
+      "supported": false
+    }
+  },
+  "cosine": {
+    "distinct": 63,
+    "most_common": 2,
+    "paired_ties": 0,
+    "own": 1.4636196290668601e-06,
+    "other_scene": 8.553376619195477e-07,
+    "other_baseline": 1.0479919557264958e-07,
+    "scene_by_baseline": [
+      8.799478483343211e-08,
+      1.1285691494611922e-06
+    ],
+    "scene_gain": {
+      "estimate": 6.082819671473124e-07,
+      "randomization_p": 9.999000099990002e-05,
+      "scene_interval": [
+        4.1841783435541014e-07,
+        7.981460999392146e-07
+      ],
+      "order_interval": [
+        4.411105920557462e-07,
+        7.74372692100119e-07
+      ],
+      "adjusted_p": 0.0021997800219978004,
+      "supported": true
+    },
+    "baseline_gain": {
+      "estimate": 1.3588204334942104e-06,
+      "randomization_p": 9.999000099990002e-05,
+      "scene_interval": [
+        1.0307464539414286e-06,
+        1.6868944130469922e-06
+      ],
+      "order_interval": [
+        1.0347598044535517e-06,
+        1.6907475539829298e-06
+      ],
+      "adjusted_p": 0.0021997800219978004,
+      "supported": true
+    }
+  },
+  "tracin": {
+    "distinct": 2,
+    "most_common": 54,
+    "paired_ties": 22,
+    "own": -1.2469506922501447e-06,
+    "other_scene": -1.2773091105157e-06,
+    "other_baseline": -1.5426636774355532e-06,
+    "scene_by_baseline": [
+      6.071683653111082e-08,
+      -9.926167350636332e-24
+    ],
+    "scene_gain": {
+      "estimate": 3.035841826555545e-08,
+      "randomization_p": 9.999000099990002e-05,
+      "scene_interval": [
+        1.6037441841604894e-08,
+        4.467939468950601e-08
+      ],
+      "order_interval": [
+        2.492702781483831e-08,
+        3.561344409163102e-08
+      ],
+      "adjusted_p": 0.0021997800219978004,
+      "supported": true
+    },
+    "baseline_gain": {
+      "estimate": 2.9571298518540854e-07,
+      "randomization_p": 0.0012998700129987,
+      "scene_interval": [
+        1.3016987754680668e-07,
+        4.612560928240104e-07
+      ],
+      "order_interval": [
+        -1.854371488592443e-07,
+        7.617658597748161e-07
+      ],
+      "adjusted_p": 0.0155984401559844,
+      "supported": false
+    }
+  },
+  "trak": {
+    "distinct": 64,
+    "most_common": 1,
+    "paired_ties": 0,
+    "own": 1.5572387407162943e-06,
+    "other_scene": 9.131600919924756e-07,
+    "other_baseline": 2.022396496337781e-07,
+    "scene_by_baseline": [
+      1.2837538724154014e-07,
+      1.159781910206097e-06
+    ],
+    "scene_gain": {
+      "estimate": 6.440786487238188e-07,
+      "randomization_p": 9.999000099990002e-05,
+      "scene_interval": [
+        4.482197657364019e-07,
+        8.399375317112358e-07
+      ],
+      "order_interval": [
+        5.265087309193092e-07,
+        7.586295638369946e-07
+      ],
+      "adjusted_p": 0.0021997800219978004,
+      "supported": true
+    },
+    "baseline_gain": {
+      "estimate": 1.3549990910825162e-06,
+      "randomization_p": 9.999000099990002e-05,
+      "scene_interval": [
+        9.784217701405736e-07,
+        1.7315764120244588e-06
+      ],
+      "order_interval": [
+        1.1369076066899409e-06,
+        1.5725290022200974e-06
+      ],
+      "adjusted_p": 0.0021997800219978004,
+      "supported": true
+    }
+  },
+  "trajectory": {
+    "distinct": 40,
+    "most_common": 7,
+    "paired_ties": 1,
+    "own": 1.2339674729921768e-06,
+    "other_scene": 7.423979273058605e-07,
+    "other_baseline": 5.376814540556942e-07,
+    "scene_by_baseline": [
+      2.1324890744679113e-07,
+      7.698901839258413e-07
+    ],
+    "scene_gain": {
+      "estimate": 4.915695456863163e-07,
+      "randomization_p": 9.999000099990002e-05,
+      "scene_interval": [
+        3.7584499978374713e-07,
+        6.072940915888855e-07
+      ],
+      "order_interval": [
+        4.2262756534185697e-07,
+        5.614803852340817e-07
+      ],
+      "adjusted_p": 0.0021997800219978004,
+      "supported": true
+    },
+    "baseline_gain": {
+      "estimate": 6.962860189364825e-07,
+      "randomization_p": 9.999000099990002e-05,
+      "scene_interval": [
+        3.865170390863512e-07,
+        1.0060549987866137e-06
+      ],
+      "order_interval": [
+        3.7816832405429154e-07,
+        1.0132404576283676e-06
+      ],
+      "adjusted_p": 0.0021997800219978004,
+      "supported": true
+    }
+  },
+  "source": {
+    "distinct": 18,
+    "most_common": 22,
+    "paired_ties": 3,
+    "own": -3.2366136491007147e-07,
+    "other_scene": -6.224592169093299e-07,
+    "other_baseline": -7.201609045275088e-07,
+    "scene_by_baseline": [
+      1.8885902404158277e-07,
+      4.0873667995693406e-07
+    ],
+    "scene_gain": {
+      "estimate": 2.9879785199925847e-07,
+      "randomization_p": 0.001999800019998,
+      "scene_interval": [
+        7.945347312566381e-08,
+        5.181422308728531e-07
+      ],
+      "order_interval": [
+        9.315358258995298e-08,
+        5.107660683786242e-07
+      ],
+      "adjusted_p": 0.021997800219978002,
+      "supported": true
+    },
+    "baseline_gain": {
+      "estimate": 3.9649953961743737e-07,
+      "randomization_p": 0.06679332066793321,
+      "scene_interval": [
+        -9.842595299454558e-08,
+        8.914250322294204e-07
+      ],
+      "order_interval": [
+        -2.107176041386399e-07,
+        1.0472402938754929e-06
+      ],
+      "adjusted_p": 0.6011398860113989,
+      "supported": false
+    }
+  },
+  "ekfac": {
+    "distinct": 3,
+    "most_common": 58,
+    "paired_ties": 26,
+    "own": -1.1983192387976307e-06,
+    "other_scene": -1.2194492891618137e-06,
+    "other_baseline": -1.3242521497244636e-06,
+    "scene_by_baseline": [
+      2.9306695702444222e-08,
+      1.2953405025921812e-08
+    ],
+    "scene_gain": {
+      "estimate": 2.1130050364183014e-08,
+      "randomization_p": 0.18318168183181682,
+      "scene_interval": [
+        -2.120524859586432e-09,
+        4.438062558795246e-08
+      ],
+      "order_interval": [
+        6.364327783969489e-09,
+        3.6393876587150343e-08
+      ],
+      "adjusted_p": 1.0,
+      "supported": false
+    },
+    "baseline_gain": {
+      "estimate": 1.2593291092683296e-07,
+      "randomization_p": 0.08139186081391861,
+      "scene_interval": [
+        -3.9624750227736195e-08,
+        2.914905720814021e-07
+      ],
+      "order_interval": [
+        5.23456735428493e-09,
+        2.421182293901959e-07
+      ],
+      "adjusted_p": 0.6511348865113489,
+      "supported": false
+    }
+  },
+  "astra": {
+    "distinct": 4,
+    "most_common": 57,
+    "paired_ties": 25,
+    "own": -1.1531904949768963e-06,
+    "other_scene": -1.1579546050085304e-06,
+    "other_baseline": -1.165817759432767e-06,
+    "scene_by_baseline": [
+      2.425842561260188e-08,
+      -1.4730205549333582e-08
+    ],
+    "scene_gain": {
+      "estimate": 4.764110031634117e-09,
+      "randomization_p": 0.39546045395460455,
+      "scene_interval": [
+        -3.620885059308186e-08,
+        4.573707065635009e-08
+      ],
+      "order_interval": [
+        -3.6092812920434206e-08,
+        4.683918983443411e-08
+      ],
+      "adjusted_p": 1.0,
+      "supported": false
+    },
+    "baseline_gain": {
+      "estimate": 1.2627264455870726e-08,
+      "randomization_p": 0.4624537546245375,
+      "scene_interval": [
+        -1.681451309603303e-07,
+        1.9339965987207175e-07
+      ],
+      "order_interval": [
+        -6.130406878170536e-08,
+        8.953119871622361e-08
+      ],
+      "adjusted_p": 1.0,
+      "supported": false
+    }
+  },
+  "ggn": {
+    "distinct": 4,
+    "most_common": 57,
+    "paired_ties": 25,
+    "own": -1.1531904949768963e-06,
+    "other_scene": -1.1579546050085304e-06,
+    "other_baseline": -1.165817759432767e-06,
+    "scene_by_baseline": [
+      2.425842561260188e-08,
+      -1.4730205549333582e-08
+    ],
+    "scene_gain": {
+      "estimate": 4.764110031634117e-09,
+      "randomization_p": 0.39546045395460455,
+      "scene_interval": [
+        -3.620885059308186e-08,
+        4.573707065635009e-08
+      ],
+      "order_interval": [
+        -3.6092812920434206e-08,
+        4.683918983443411e-08
+      ],
+      "adjusted_p": 1.0,
+      "supported": false
+    },
+    "baseline_gain": {
+      "estimate": 1.2627264455870726e-08,
+      "randomization_p": 0.4624537546245375,
+      "scene_interval": [
+        -1.681451309603303e-07,
+        1.9339965987207175e-07
+      ],
+      "order_interval": [
+        -6.130406878170536e-08,
+        8.953119871622361e-08
+      ],
+      "adjusted_p": 1.0,
+      "supported": false
+    }
+  },
+  "hvp": {
+    "distinct": 4,
+    "most_common": 52,
+    "paired_ties": 24,
+    "own": -1.0825620022466823e-06,
+    "other_scene": -1.093352329104381e-06,
+    "other_baseline": -9.643202976502925e-07,
+    "scene_by_baseline": [
+      2.9188177093577328e-08,
+      -7.607523378179496e-09
+    ],
+    "scene_gain": {
+      "estimate": 1.0790326857698896e-08,
+      "randomization_p": 0.36396360363963604,
+      "scene_interval": [
+        -3.201798856000311e-08,
+        5.3598642275400905e-08
+      ],
+      "order_interval": [
+        -3.992077952886924e-08,
+        6.307810240719262e-08
+      ],
+      "adjusted_p": 1.0,
+      "supported": false
+    },
+    "baseline_gain": {
+      "estimate": -1.1824170459638974e-07,
+      "randomization_p": 0.8304169583041696,
+      "scene_interval": [
+        -3.492512810098612e-07,
+        1.1276787181708169e-07
+      ],
+      "order_interval": [
+        -3.217627940732343e-07,
+        9.000353735549141e-08
+      ],
+      "adjusted_p": 1.0,
+      "supported": false
+    }
+  }
+}
