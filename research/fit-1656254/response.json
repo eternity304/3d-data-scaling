@@ -1,0 +1,354 @@
+{
+  "83001-64-joint": {
+    "train": {
+      "turn": {
+        "mean_gain": 0.9991881454068157,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      },
+      "travel": {
+        "mean_gain": 0.9997508597820234,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      }
+    },
+    "texture": {
+      "turn": {
+        "mean_gain": -0.045684980403657226,
+        "layouts_positive": 0,
+        "layouts": 2,
+        "ordering": 0.3333333333333333
+      },
+      "travel": {
+        "mean_gain": 0.34611714959065804,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 0.7916666666666666
+      }
+    },
+    "novel": {
+      "turn": {
+        "mean_gain": 0.021565472412189025,
+        "layouts_positive": 9,
+        "layouts": 16,
+        "ordering": 0.5416666666666666
+      },
+      "travel": {
+        "mean_gain": 0.0541341418613876,
+        "layouts_positive": 7,
+        "layouts": 16,
+        "ordering": 0.4895833333333333
+      }
+    }
+  },
+  "83001-64-camera": {
+    "train": {
+      "turn": {
+        "mean_gain": 0.999977489671957,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      },
+      "travel": {
+        "mean_gain": 0.9999725361473523,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      }
+    },
+    "texture": {
+      "turn": {
+        "mean_gain": 0.01670131024695577,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 0.5
+      },
+      "travel": {
+        "mean_gain": 0.38079595073920286,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 0.75
+      }
+    },
+    "novel": {
+      "turn": {
+        "mean_gain": -0.01080901230114586,
+        "layouts_positive": 9,
+        "layouts": 16,
+        "ordering": 0.4791666666666667
+      },
+      "travel": {
+        "mean_gain": 0.043264601241455154,
+        "layouts_positive": 9,
+        "layouts": 16,
+        "ordering": 0.53125
+      }
+    }
+  },
+  "83001-128-joint": {
+    "train": {
+      "turn": {
+        "mean_gain": 0.9999971235721677,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      },
+      "travel": {
+        "mean_gain": 0.9997755082960622,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      }
+    },
+    "texture": {
+      "turn": {
+        "mean_gain": 0.053014935383501736,
+        "layouts_positive": 1,
+        "layouts": 2,
+        "ordering": 0.5833333333333334
+      },
+      "travel": {
+        "mean_gain": 0.42336427978366026,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 0.7083333333333334
+      }
+    },
+    "novel": {
+      "turn": {
+        "mean_gain": -0.0005500495242351649,
+        "layouts_positive": 8,
+        "layouts": 16,
+        "ordering": 0.5260416666666666
+      },
+      "travel": {
+        "mean_gain": -0.0980393952109973,
+        "layouts_positive": 8,
+        "layouts": 16,
+        "ordering": 0.4791666666666667
+      }
+    }
+  },
+  "83001-128-camera": {
+    "train": {
+      "turn": {
+        "mean_gain": 0.9999977359859078,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      },
+      "travel": {
+        "mean_gain": 0.9999970069174561,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      }
+    },
+    "texture": {
+      "turn": {
+        "mean_gain": 0.08645122090440553,
+        "layouts_positive": 1,
+        "layouts": 2,
+        "ordering": 0.5416666666666666
+      },
+      "travel": {
+        "mean_gain": 0.11544815604630367,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 0.4166666666666667
+      }
+    },
+    "novel": {
+      "turn": {
+        "mean_gain": 0.004006217072812697,
+        "layouts_positive": 8,
+        "layouts": 16,
+        "ordering": 0.5104166666666666
+      },
+      "travel": {
+        "mean_gain": -0.11640724795054448,
+        "layouts_positive": 5,
+        "layouts": 16,
+        "ordering": 0.515625
+      }
+    }
+  },
+  "83002-128-camera": {
+    "train": {
+      "turn": {
+        "mean_gain": 0.9999974718590178,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      },
+      "travel": {
+        "mean_gain": 0.9999950774913181,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      }
+    },
+    "texture": {
+      "turn": {
+        "mean_gain": -0.022630717157049774,
+        "layouts_positive": 0,
+        "layouts": 2,
+        "ordering": 0.4166666666666667
+      },
+      "travel": {
+        "mean_gain": 0.03580487098825167,
+        "layouts_positive": 1,
+        "layouts": 2,
+        "ordering": 0.5833333333333334
+      }
+    },
+    "novel": {
+      "turn": {
+        "mean_gain": 0.05976564182986124,
+        "layouts_positive": 9,
+        "layouts": 16,
+        "ordering": 0.5677083333333334
+      },
+      "travel": {
+        "mean_gain": -0.07133083524944935,
+        "layouts_positive": 6,
+        "layouts": 16,
+        "ordering": 0.4427083333333333
+      }
+    }
+  },
+  "83002-128-joint": {
+    "train": {
+      "turn": {
+        "mean_gain": 1.000001905513486,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      },
+      "travel": {
+        "mean_gain": 0.9999483566574474,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      }
+    },
+    "texture": {
+      "turn": {
+        "mean_gain": -0.032863388784022396,
+        "layouts_positive": 1,
+        "layouts": 2,
+        "ordering": 0.5
+      },
+      "travel": {
+        "mean_gain": -0.002852123355089539,
+        "layouts_positive": 1,
+        "layouts": 2,
+        "ordering": 0.4583333333333333
+      }
+    },
+    "novel": {
+      "turn": {
+        "mean_gain": 0.03692398439806179,
+        "layouts_positive": 10,
+        "layouts": 16,
+        "ordering": 0.546875
+      },
+      "travel": {
+        "mean_gain": -0.08280958745142351,
+        "layouts_positive": 6,
+        "layouts": 16,
+        "ordering": 0.4270833333333333
+      }
+    }
+  },
+  "83002-64-camera": {
+    "train": {
+      "turn": {
+        "mean_gain": 0.9999765995193567,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      },
+      "travel": {
+        "mean_gain": 0.9999729433390229,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      }
+    },
+    "texture": {
+      "turn": {
+        "mean_gain": -0.19626816429185653,
+        "layouts_positive": 0,
+        "layouts": 2,
+        "ordering": 0.25
+      },
+      "travel": {
+        "mean_gain": 0.2191101880359064,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 0.4583333333333333
+      }
+    },
+    "novel": {
+      "turn": {
+        "mean_gain": 0.06874403958960525,
+        "layouts_positive": 11,
+        "layouts": 16,
+        "ordering": 0.5833333333333334
+      },
+      "travel": {
+        "mean_gain": 0.045564276258847625,
+        "layouts_positive": 8,
+        "layouts": 16,
+        "ordering": 0.5416666666666666
+      }
+    }
+  },
+  "83002-64-joint": {
+    "train": {
+      "turn": {
+        "mean_gain": 0.9993748400538848,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      },
+      "travel": {
+        "mean_gain": 1.0002115098443107,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 1.0
+      }
+    },
+    "texture": {
+      "turn": {
+        "mean_gain": -0.1458019075266828,
+        "layouts_positive": 0,
+        "layouts": 2,
+        "ordering": 0.375
+      },
+      "travel": {
+        "mean_gain": 0.41652070722173823,
+        "layouts_positive": 2,
+        "layouts": 2,
+        "ordering": 0.5416666666666666
+      }
+    },
+    "novel": {
+      "turn": {
+        "mean_gain": 0.04392753652258741,
+        "layouts_positive": 10,
+        "layouts": 16,
+        "ordering": 0.5520833333333334
+      },
+      "travel": {
+        "mean_gain": 0.023801874921958788,
+        "layouts_positive": 8,
+        "layouts": 16,
+        "ordering": 0.5833333333333334
+      }
+    }
+  }
+}

@@ -1,0 +1,139 @@
+{
+  "job": "1656254",
+  "gpu": "NVIDIA H100 80GB HBM3",
+  "torch": "2.10.0",
+  "numpy": "1.26.4",
+  "cuda": "12.9",
+  "checks": [
+    0,
+    100,
+    500,
+    900,
+    1000
+  ],
+  "steps": 1000,
+  "peak": 0.0002,
+  "batch": 16,
+  "files": {
+    "labels.npz": "eb07b2679eac7527585b17039110ede4f322bad40b70416fcbf5697ebeabe38d",
+    "novel.npz": "4e49dab133bbe368cce2c459b9066526d42de5d1e0d298cb0fdd6de4209c0fec",
+    "texture.npz": "3d5c37ccf047f8881b9d5b8fb10598d30cea02f45df7b5edab710ee45919f7f5",
+    "train.npz": "e1b563798125cab6d23e5a9d57a19ff36ecb8fab2c196c27675343240b8a9a95"
+  },
+  "arms": [
+    {
+      "seed": 83001,
+      "width": 64,
+      "objective": "joint",
+      "loss": [
+        0.6966820359230042,
+        0.06820924580097198,
+        0.016913315281271935,
+        0.012207526713609695
+      ],
+      "parameters": 417352,
+      "checkpoint": "f68cd3c047e8d2152c6a356b1f1d476b0cfc228b317fcee797306232743351fa",
+      "predictions": "72ad49e7665371617e436fc4cc97f4376599b56339bf8ce33b654201e98e57bc"
+    },
+    {
+      "seed": 83001,
+      "width": 64,
+      "objective": "camera",
+      "loss": [
+        0.03425038605928421,
+        0.000376635929569602,
+        5.493500321307465e-09,
+        4.3227967871928286e-09
+      ],
+      "parameters": 417352,
+      "checkpoint": "0883c2f39a8a120e20ea5adfbe1247cb259c9d22ce64d9bd081ee0c51a6626ba",
+      "predictions": "33df4c7234ec03c3025744687685297324daec9077e04bc5be9a67fe94e30131"
+    },
+    {
+      "seed": 83001,
+      "width": 128,
+      "objective": "joint",
+      "loss": [
+        0.5193585753440857,
+        0.028167499229311943,
+        0.006986570078879595,
+        0.0018300829688087106
+      ],
+      "parameters": 1621128,
+      "checkpoint": "ed13dc07457905086b801f6ea2f23cc36a27d9da2fcfb41b915c5671103100c2",
+      "predictions": "bcb1df8a74ed82c71afe41ca62d094a4cb50c8830f7e7fe0041427e1ce0885fd"
+    },
+    {
+      "seed": 83001,
+      "width": 128,
+      "objective": "camera",
+      "loss": [
+        0.022383088245987892,
+        4.448769686860032e-06,
+        1.8187090722321386e-10,
+        6.738695018659868e-11
+      ],
+      "parameters": 1621128,
+      "checkpoint": "57297e6646ffea355e0a4fc7f9baf903b7bef4121a98323b8e61455437f80416",
+      "predictions": "77e135003918496d070d31b32cae0b35c4167a2db5d7783c5c035f5c0fb7c472"
+    },
+    {
+      "seed": 83002,
+      "width": 128,
+      "objective": "camera",
+      "loss": [
+        0.022535311058163643,
+        7.356777132372372e-06,
+        7.499403320565534e-10,
+        3.47019246671465e-10
+      ],
+      "parameters": 1621128,
+      "checkpoint": "f05e9ae4b5730896d7f21436cb4d6a67c13e5253e78220b2b21a3db412f5c3e7",
+      "predictions": "7e1d70bb1f866125d2c014b085048b93952264d65a3c324577cbf1442e00f9fa"
+    },
+    {
+      "seed": 83002,
+      "width": 128,
+      "objective": "joint",
+      "loss": [
+        0.5226031541824341,
+        0.032056041061878204,
+        0.007163796108216047,
+        0.001541118253953755
+      ],
+      "parameters": 1621128,
+      "checkpoint": "41a000e4edf22e1e4b74bcbb82f8947bde0a73909ca416d25c4dbae2720a3a82",
+      "predictions": "d605627bf6ae1e2775ff8d63a1b780d7212467ae82c8a40e0b8097368f195b79"
+    },
+    {
+      "seed": 83002,
+      "width": 64,
+      "objective": "camera",
+      "loss": [
+        0.0341767892241478,
+        0.0003255576884839684,
+        7.705815541214633e-09,
+        6.461865265094957e-09
+      ],
+      "parameters": 417352,
+      "checkpoint": "58be7ebccb6364f2055983bb6cb284256869edb40cfe9fcf1d4799ddb6b58849",
+      "predictions": "41e4f6c6c45657bad9a796176e6c47f593bb6da5ea378ae9d6eddc861157c8d4"
+    },
+    {
+      "seed": 83002,
+      "width": 64,
+      "objective": "joint",
+      "loss": [
+        0.7014134526252747,
+        0.07348697632551193,
+        0.019026005640625954,
+        0.013612155802547932
+      ],
+      "parameters": 417352,
+      "checkpoint": "92c308ba1d77b4292fb82ca430144d3992f75b590d9c3e51e33f6dce8c820805",
+      "predictions": "d20e4eee95786178f4444a54b5af3d8724fbf4aa745628151f0cc9135c329b36"
+    }
+  ],
+  "elapsed": 116.12482489203103,
+  "peak_mib": 372.68603515625
+}
