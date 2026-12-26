@@ -11,14 +11,14 @@ from .regimes import EVALUATE, SCORE, STUDIES, TRAIN, query_indices
 from .rotation import intervene, optimizer, readout
 
 
-def _angle_gradient(data: dict, selected: list[int]) -> torch.Tensor:
+def angle_gradient(data: dict, selected: list[int]) -> torch.Tensor:
     w = data["weights"][None].requires_grad_()
     _, angle = readout(w, data["features"][None, selected], data["target"][None, selected])
     grad, = torch.autograd.grad(angle.mean(), w)
     return grad[0]
 
 
-def predict(data: dict, pool: int, arms: torch.Tensor) -> dict:
+def predicted_decrease(data: dict, arms: torch.Tensor) -> torch.Tensor:
     """Frozen-gradient AdamW forecast. No trajectory or evaluation outcomes required."""
     weight = data["weights"]
     train_w = weight.repeat(TRAIN, 1, 1).requires_grad_()
@@ -29,7 +29,12 @@ def predict(data: dict, pool: int, arms: torch.Tensor) -> dict:
     for batch in arms.unbind(1):
         w.grad = grad[batch].mean(1)
         opt.step()
-    return {rule: ((weight - w) * _angle_gradient(data, ids)).sum((1, 2)).tolist()
+    return weight - w
+
+
+def predict(data: dict, pool: int, arms: torch.Tensor) -> dict:
+    delta = predicted_decrease(data, arms)
+    return {rule: (delta * angle_gradient(data, ids)).sum((1, 2)).tolist()
             for rule, ids in query_indices(pool).items()}
 
 

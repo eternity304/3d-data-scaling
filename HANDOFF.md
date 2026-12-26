@@ -6,11 +6,13 @@ Last checked 2026-12-25, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 **Standing user preference, 2026-12-25.** Use shared compute sparingly. Start the next step with offline analysis and CPU tests of balanced assignments. Reuse cached inputs when available. Use the fair-share accounting notes below to plan and track any necessary GPU work. The historical 20,000-hour estimate is not a spending target.
 
-**Balanced experiment completed.** Read the [results](research/balanced-results.md) and [protocol](research/balanced-protocol.md) first. Job 28355 completed on one B200 in 111 s (0.03083 GPU-hours). It cached the inputs for the final rotation projection in private scratch runs/balanced-28355. Use CPU replay for follow-up scores. The cached tensors contain checkpoint weights and must stay private. Rotation only, synthetic scenes, no full pretraining. No ongoing experiment.
+**Latest study complete.** See the [results](research/regime-results.md) and [protocol](research/regime-protocol.md). Job 28370 ran from ea7de73. All eight fresh pools passed feature verification. The [replay guide](research/regime-replay.md) uses private scratch runs/regimes-28370. Never commit model features, projection weights or credentials.
 
-**CPU cross-over completed.** We could reuse the paired training scenes of the next pool as queries for a disjoint training pool. See [same-scene measurements](research/balanced-28355/crossover.json). Matching helped wide evaluation on average under both splits, while the sign for narrow evaluation changed. The original exploratory conclusion weakened. No further GPU allocations were used.
+Matching saved 0.000022° over always-wide, with wins in 3/8 pools (sign p = 0.727). No directional recommendation. The training-only rule had the lowest average excess error. Equal-budget results are exploratory. Training target gradients were nearly parallel (mean pairwise cosine 0.99906). Limit claims to the last rotation layer.
 
-**Next action.** Design a prospective comparison of always scoring with wide views versus choosing the scoring baseline to match evaluation. Use independent scene pools, paired camera regimes on each scene, fixed query counts, mixed scoring and a training-only control. Measure the interaction and utility in actual degrees. Keep claims limited to the last rotation layer until confirmed with real images and a broader trainable model. Start with cached CPU tests, check fair share before any new job and avoid broad sweeps.
+**Next action.** Implement and test CPU camera-path fixtures with mirrored and vertical translation, independent rotation and varied focus. Check reprojection, orientation and overlap. Plan a test of whether motion diversity separates scoring gradients. Identify a small calibrated real-image control and check terms. Use CPU first and conserve shared compute.
+
+**Earlier balanced experiment.** See [results](research/balanced-results.md). Scratch runs/balanced-28355 is retained for development. Its exploratory cross-over motivated the latest study.
 
 **Earlier pilot complete.** Start with the [results and limitations](research/pilot-results.md), [locked protocol](research/pilot-protocol.md) and [reproduction guide](research/reproduce.md). User-selected model is VGGT-Ω. The [review](research/literature-review.md) and [original proposal](research/experiment-plan.md) are background. The earlier 20,000 B200-hour estimate was provisional.
 
@@ -94,3 +96,7 @@ Job 28355 finished successfully. Immediately before submission RawUsage was 3799
 ## Prospective scoring study · 2026-12-25
 
 [Locked protocol](research/regime-protocol.md). Fresh pools 10–17 with paired scoring and evaluation observations. 384 archived scores matched exactly. Plan one GPU job to cache features for CPU-only decisions. User FairShare 0.225166 at 22:37 EST, no user jobs running.
+
+Submitted job 28370 from ea7de73. Check scratch logs/regimes-28370.log and runs/regimes-28370 before considering any further allocation.
+
+Job 28370 completed. Slurm measured 126 seconds at billing=21300 (2,683,800 weighted seconds before decay). FairShare read 0.225166 before and 0.221854 after, with RawUsage 6141446 and 8821156 respectively. Rank also changes with other users. Total project allocation is 416 B200-seconds (0.1156 GPU-hours), including the failed pilot. Independent NumPy cost checks and byte-identical CPU replay passed. Post hoc controls used no additional GPU allocation. No current jobs.

@@ -8,6 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Prospective comparison of scoring cameras
+
+[Eight fresh scene pools](research/regime-results.md) showed little average benefit from switching scoring views to match evaluation. Read the [protocol](research/regime-protocol.md), [measurements](research/regimes-28370) and [CPU replay instructions](research/regime-replay.md).
+
 ## Balanced rotation experiment
 
 The [follow-up study](research/balanced-results.md) holds the number of wide views fixed per batch. The AdamW update predictor improved selection, with a small absolute effect. The [measurements](research/balanced-28355) and analysis can be checked offline.
