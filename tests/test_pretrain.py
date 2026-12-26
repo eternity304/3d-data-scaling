@@ -14,12 +14,13 @@ class PretrainingTests(unittest.TestCase):
         torch.set_num_threads(1)
 
     def test_cluster_policy(self):
-        for cluster in ("tidewater", "killarney", "", "trilliumfake"):
+        for cluster in ("tidewater", "killarney", "", "trilliumfake", "grilliumfake", "grillium-other"):
             with patch.dict("os.environ", {"SLURM_CLUSTER_NAME": cluster}):
                 with self.assertRaises(RuntimeError):
                     require_trillium()
-        with patch.dict("os.environ", {"SLURM_CLUSTER_NAME": "trillium"}):
-            require_trillium()
+        for cluster in ("trillium", "grillium"):
+            with patch.dict("os.environ", {"SLURM_CLUSTER_NAME": cluster}):
+                require_trillium()
 
     def test_unprojection(self):
         r = quaternion_matrix(torch.tensor([[[0., 0., 1.]]]))

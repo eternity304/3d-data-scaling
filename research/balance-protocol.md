@@ -1,0 +1,23 @@
+# Fixed-token intervention on motion balance
+
+26 December 2026. Locked before training. The [reversal experiment](reversal-results.md) showed that motion combinations difficult for travel direction can be easier for rotation. This small randomized-initialization pilot asks whether enforcing equal representation of both regimes **inside each optimizer step** improves joint camera recovery. Neither arm gets extra clips or a different overall motion distribution.
+
+## Data and intervention
+
+Use the project's synthetic renderer and [small transformer recipe](pretrain-protocol.md), with no external images or weights. For each of 2,000 fresh training layouts 790000–791999, generate one opposing and one reinforcing four-view sequence. The alternatives share scene, focal length, anchor, axis, travel direction, baseline, turn magnitude and support permutation. They reverse only the world turn sign. Horizontal and vertical axes alternate by seed. Draw baseline uniformly from 0.12–0.8, turn magnitude from 0.02–0.16 radians, focal length from 0.82–1.22 times image width and travel sign with equal probability, using seed +120000. Keep the anchor first, shuffle supports together, render at 64 pixels, and divide depth and translations by six.
+
+Compare paired policies for seeds 81001–81004. In each of five epochs, shuffle layouts and generate independent uniform priorities for the first 100 batches of 20 layouts. Random selects reinforcing for priority below 0.5. Balanced selects the ten lowest priorities. Repeat the same batches in a new random order within the second half, switching to the other clip for each layout. This constrains both policies to exactly five uses of each clip, identical layout at every step and common initialization. It also makes the two halves dependent. Compare balancing against this paired random schedule only. The first policy is a random ordering control, not unrestricted sampling with replacement. The policies differ in 8.70–9.21% of slots across the four seeds.
+
+Use the same 417,352-parameter model, FP32 objective, AdamW and learning-rate schedule as the earlier pilot. Each run trains 1,000 steps on batches of 20, totaling 5,120,000 patch tokens plus 240,000 special tokens. Alternate policy execution order across seeds. Save optimizer state and predictions at updates 0, 100, 500, 900 and 1,000. No model selection or early stopping on evaluation performance.
+
+## Evaluation and decision
+
+Use 32 fresh layouts 800000–800031. For each, cross both travel signs, both turn signs, both angular magnitudes, both focal ratios and both moving baselines of the [reversal protocol](reversal-protocol.md). This yields 1,024 clips and 3,072 anchor–support pairs per model. Only the new internal evaluation bank is scored. The original VGGT-Ω references use a different panel, model scale and resolution. Keep them as context only.
+
+Primary metric is final joint success at ≤2° rotation error and ≤15° signed translation-direction error. Count undefined directions as failures. Report balanced minus random by seed, the four-seed mean, and direction and rotation separately in each motion regime. Report mean rotation error, point error, predicted motion magnitude, stationary camera and support permutation controls. For the latter, cyclically shuffle the three support images against unchanged labels. Compare initial and final states. Treat seeds as independent training replicates. Report a paired layout bootstrap over the seed-averaged differences, conditional on these seeds. Four training seeds are a screen and cannot establish a general policy effect.
+
+Advance a balanced policy only if joint success improves in every seed, neither component loses accuracy on average, and both policies consistently beat identity and shuffled supports on mean angular error. Require evidence of learning before interpreting camera TDA. A failed screen warrants investigating the small model and readout. No automatic extension. The test changes within-batch composition. It does not identify which regime deserves a greater share of training tokens.
+
+## Compute
+
+Trillium GPU, scheduler grillium, def-lindell, partition debug. One H100 for all eight arms with a ten-minute limit. Estimate 0.04–0.10 GPU-hours based on the previous B200 pilot, allowing for startup and different hardware. Run the schedule and label tests before starting the paired training loop. Data preparation, Python environment, Slurm output, caches and checkpoints live under /scratch/harryscz/3d-data-scaling. Code lives at /project/def-lindell/harryscz/3d-data-scaling. No training on Tidewater. Escalate to a longer allocation only if a future experiment requires it.

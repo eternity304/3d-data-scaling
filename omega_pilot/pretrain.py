@@ -100,7 +100,7 @@ def constant(train, score, n):
 def require_trillium() -> None:
     """From-scratch runs are restricted to the user's designated cluster."""
     cluster = os.environ.get("SLURM_CLUSTER_NAME", "").lower()
-    if cluster.split("-")[0].split("_")[0] != "trillium":
+    if cluster != "grillium" and cluster.split("-")[0].split("_")[0] != "trillium":
         raise RuntimeError("From-scratch pretraining requires a verified Trillium allocation")
 
 
