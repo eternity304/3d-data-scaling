@@ -58,3 +58,7 @@ The [pilot protocol](research/pilot-protocol.md) is locked before observing mode
 - Submitted job 28339 on def-jacobson from revision 7c11f8f. Check scratch logs/pilot-28339.log and runs/pilot-28339/complete.json before interpreting or resubmitting.
 
 Job 28339 stopped at the first exact arm replay assertion after 40 verified forward passes and pre-scoring. No arm outcomes used. First attempt did not log numerical differences. Retry with deterministic PyTorch and cuDNN, cuBLAS workspace configuration and explicit max-error logging, preserving the exact equality gate, data, optimizer and assignments.
+
+- Submitted job 28342 on def-jacobson from revision f62f73c. Check scratch logs/pilot-28342.log and runs/pilot-28342/complete.json before interpreting or resubmitting.
+
+Job 28342 completed from f62f73c. Duplicate losses and metrics matched exactly with deterministic settings. Across eight contrasts, raw gradients predicted scoring rotation 1/8, depth 5/8. Depth cosine agreement of 8/8 was exploratory. See the frozen follow-up in the protocol. The next job uses separate /adamw and /sgd output subdirectories for a fresh-scene check, sharing one cached backbone pass.

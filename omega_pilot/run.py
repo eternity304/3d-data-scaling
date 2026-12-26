@@ -14,7 +14,7 @@ from . import design
 from .model import Cached, Projections, cache, load, measurements
 from .scene import overlap, render
 
-LR = 1e-5
+RATES = {"adamw": 1e-5, "sgd": 3e-4}
 BATCH = 4
 SIZE = 416
 SEED = 530
@@ -60,8 +60,9 @@ def evaluate(heads: Projections, samples: list[Cached]) -> list[dict]:
     return [{k: v.item() for k, v in measurements(heads, x).items()} for x in samples]
 
 
-def adapt(heads: Projections, samples: list[Cached], order: list[int]) -> list[float]:
-    optimizer = torch.optim.AdamW(heads.parameters(), lr=LR, weight_decay=0.0, foreach=False)
+def adapt(heads: Projections, samples: list[Cached], order: list[int], method: str) -> list[float]:
+    optimizer_cls = {"adamw": torch.optim.AdamW, "sgd": torch.optim.SGD}[method]
+    optimizer = optimizer_cls(heads.parameters(), lr=RATES[method], weight_decay=0.0, foreach=False)
     losses = []
     for start in range(0, len(order), BATCH):
         batch = order[start:start + BATCH]
@@ -81,11 +82,13 @@ def run(output: Path) -> None:
     torch.use_deterministic_algorithms(True)
     torch.backends.cudnn.allow_tf32 = False
     torch.backends.cuda.matmul.allow_tf32 = False
-    design.validate_splits(design.TRAIN, design.SCORE, design.DEV)
+    name = os.environ.get("PILOT_PLAN", "initial")
+    plan = design.PLANS[name]
+    design.validate_splits(plan.train, plan.score, plan.dev)
     model, heads = load(Path(os.environ["GEOMETRY_ROOT"]) / "checkpoints" / CHECKPOINT)
     initial = {k: p.detach().clone() for k, p in heads.state_dict().items()}
     settings = dict(torch=torch.__version__, cuda=torch.version.cuda, device=torch.cuda.get_device_name(),
-                    lr=LR, size=SIZE, batch=BATCH, seed=SEED, checkpoint=CHECKPOINT,
+                    plan=name, size=SIZE, batch=BATCH, seed=SEED, checkpoint=CHECKPOINT,
                     trainable={k: p.numel() for k, p in model.named_parameters() if p.requires_grad},
                     parameters=sum(p.numel() for p in model.parameters()), job=os.environ["SLURM_JOB_ID"])
     save(output / "settings.json", settings)
@@ -93,8 +96,8 @@ def run(output: Path) -> None:
 
     manifest = []
     train, queries, dev = [], [], []
-    for split, seeds, dest in (("train", design.TRAIN, train), ("score", design.SCORE, queries),
-                               ("dev", design.DEV, dev)):
+    for split, seeds, dest in (("train", plan.train, train), ("score", plan.score, queries),
+                               ("dev", plan.dev, dev)):
         for index, seed in enumerate(seeds):
             baselines = design.BASELINES if split == "train" else (design.BASELINES[index % 2],)
             for baseline in baselines:
@@ -120,29 +123,42 @@ def run(output: Path) -> None:
                     print("Feature and gradient replay passed", flush=True)
         print("Rendered and verified", split, len(dest), flush=True)
     save(output / "manifest.json", manifest)
-    masks = design.assignments()
+    masks = design.assignments(plan)
     scores = score(heads, train, queries)
     original = evaluate(heads, train + queries + dev)
     save(output / "pre.json", dict(scores=scores, original=original, masks=masks))
     print("Scored before intervention", flush=True)
+    for method in (("adamw", "sgd") if name == "replication" else ("adamw",)):
+        dest = output if name == "initial" else output / method
+        if dest != output:
+            dest.mkdir()
+            for filename in ("pre.json", "manifest.json"):
+                (dest / filename).hardlink_to(output / filename)
+        save(dest / "settings.json", dict(settings, optimizer=method, lr=RATES[method]))
+        print("Running", method, flush=True)
+        intervene(dest, method, model, heads, initial, plan, masks, train, queries, dev, original, started)
+
+
+def intervene(output, method, model, heads, initial, plan, masks, train, queries, dev, original, started):
+    """Run all assigned treatments from one common initialization and restore it."""
     runs = []
-    for rep, seed in enumerate(design.ORDER_SEEDS):
-        order = list(range(len(design.TRAIN)))
+    for rep, seed in enumerate(plan.orders):
+        order = list(range(len(plan.train)))
         random.Random(seed).shuffle(order)
         for pair, mask in enumerate(masks[:8 if rep == 0 else 4]):
             for arm, bits in enumerate((mask, design.complement(mask))):
                 heads.load_state_dict(initial)
                 selected = [train[2*i + bit] for i, bit in enumerate(bits)]
-                losses = adapt(heads, selected, order)
+                losses = adapt(heads, selected, order, method)
                 post = evaluate(heads, queries + dev)
                 runs.append(dict(pair=pair, arm=arm, bits=bits, seed=seed, order=order,
                                  losses=losses, post=post))
                 if len(runs) == 1:
                     # Verify a post-update end-to-end forward against the cached path.
-                    check = cache(model, heads, render(design.SCORE[0], design.BASELINES[0], SIZE))
+                    check = cache(model, heads, render(plan.score[0], design.BASELINES[0], SIZE))
                     assert evaluate(heads, [check])[0] == post[0]
                     heads.load_state_dict(initial)
-                    repeated = adapt(heads, selected, order)
+                    repeated = adapt(heads, selected, order, method)
                     repeat_post = evaluate(heads, queries + dev)
                     deltas = {k: max(abs(x[k] - y[k]) for x, y in zip(post, repeat_post, strict=True))
                               for k in post[0]}

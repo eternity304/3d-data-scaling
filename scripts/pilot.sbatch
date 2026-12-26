@@ -7,6 +7,7 @@
 #SBATCH --time=00:20:00
 
 set -eo pipefail
+export PILOT_PLAN="${1:-initial}"
 umask 077
 cd "$SLURM_SUBMIT_DIR"
 source scripts/cluster-env.sh

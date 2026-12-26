@@ -48,3 +48,11 @@ class GeometryTests(unittest.TestCase):
             np.testing.assert_array_equal(x, getattr(replay, name))
             np.testing.assert_array_equal(x[0], y[0])
             self.assertFalse(np.array_equal(x[1:], y[1:]))
+
+
+class ReplicationTests(unittest.TestCase):
+    def test_fresh_data_and_masks(self):
+        from omega_pilot.design import PLANS
+        a, b = PLANS.values()
+        validate_splits(a.train, a.score, a.dev, b.train, b.score, b.dev)
+        self.assertTrue(set(assignments(a)).isdisjoint(assignments(b)))
