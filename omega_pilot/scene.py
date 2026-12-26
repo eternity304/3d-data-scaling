@@ -73,10 +73,16 @@ class CameraPath:
 
 
 def render(seed: int, baseline: float, size: int = 416, *,
-           path: CameraPath = CameraPath(), texture_seed: int | None = None) -> SceneViews:
+           path: CameraPath = CameraPath(), texture_seed: int | None = None,
+           focal_ratio: float | None = None) -> SceneViews:
     """Ray cast random textured rectangles in front of a textured background."""
     rng = np.random.default_rng(seed)
     focal = size * rng.uniform(0.82, 1.22)
+    # Always consume the original draw so changing the lens preserves the world.
+    if focal_ratio is not None:
+        if not np.isfinite(focal_ratio) or focal_ratio <= 0:
+            raise ValueError("expected positive focal length relative to image width")
+        focal = size * focal_ratio
     focus = rng.uniform(3.6, 6.0)
     cameras, centers = path.cameras(baseline, focus)
     y, x = (np.indices((size, size), dtype=np.float32) + 0.5 - size / 2) / focal
