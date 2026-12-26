@@ -4,6 +4,8 @@ Last checked 2026-12-25, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 ## State and next action
 
+**Standing user preference, 2026-12-25.** Use shared compute sparingly. Start the next step with offline analysis and CPU tests of balanced assignments. Reuse cached inputs when available. Use the fair-share accounting notes below to plan and track any necessary GPU work. The historical 20,000-hour estimate is not a spending target.
+
 **Pilot complete.** Start with the [results and limitations](research/pilot-results.md), [locked protocol](research/pilot-protocol.md) and [reproduction guide](research/reproduce.md). User-selected model is VGGT-Ω. The [review](research/literature-review.md) and [original proposal](research/experiment-plan.md) are background. The earlier 20,000 B200-hour estimate was provisional.
 
 Job 28347 completed from 4bffa4f. Fresh AdamW rotation dot agreement was 7/8 versus 1/8 initially. Depth cosine fell from 8/8 to 2/8. Fresh SGD dot agreement was 8/8 on both metrics. Gradient norm matched all eight SGD rotation directions. All completed runs replayed exactly. The [records](research/runs) support analysis without a GPU. Scratch retains inputs, logs and run directories. No pilot jobs remain active.

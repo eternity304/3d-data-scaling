@@ -4,6 +4,7 @@ Read [HANDOFF.md](HANDOFF.md) and the [review](research/literature-review.md) be
 
 ## Cluster and data
 
+- Conserve the group’s fair share. Reuse existing measurements and run lightweight CPU checks first. Before allocating a GPU, identify the decision it will inform, estimate GPU-hours, check current fair share and choose the smallest useful run. Record actual usage including retries. Avoid idle allocations, broad sweeps and automatic scale-up.
 - Keep source, small configs, provenance and research notes in Git. Use `source scripts/cluster-env.sh` in Bash before downloads or runs. Use the user's scratch space first. The fallback project allocation is documented in the handoff.
 - Submit from this clone on /project or from scratch. Specify `--account=def-jacobson` on every Slurm job. Keep training and heavy preprocessing off the login node. Test resource requests with `--test-only` first.
 - Use the private Hugging Face credential through its standard file interface. Never read it into logs, paste it into a script, save it in Git or pass it on a command line. Never copy it into shared storage.
