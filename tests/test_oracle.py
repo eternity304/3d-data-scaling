@@ -6,6 +6,7 @@ import torch
 
 from omega_pilot.oracle_geometry import (degrees, direction_error, essential, pnp, quantize,
                                          reconstruction, visible_pairs, wahba)
+from omega_pilot.oracle_grid import aligned, centered
 from omega_pilot.oracle_run import compare, matches, views
 from omega_pilot.patch_geometry import XY, labels
 from omega_pilot.pretrain_model import SmallGeometry
@@ -20,6 +21,15 @@ class OracleTests(unittest.TestCase):
             xy = XY[row[pairs.ids, 0].astype(int)]*8+4.5-32
             np.testing.assert_array_equal(quantize(pairs.support, 8, 64), xy)
             np.testing.assert_array_equal(quantize(pairs.anchor, 8, 64), pairs.anchor)
+
+    def test_grid_phase(self):
+        p = visible_pairs(views(829001, 0., 0.), 1, 8)
+        for cell in (1, 2, 4, 8):
+            np.testing.assert_allclose(aligned(p, cell), p.anchor)
+        query, xy = centered(p)
+        np.testing.assert_allclose(query.anchor, xy)
+        np.testing.assert_allclose(query.xyz[:, :2]*query.focal/query.xyz[:, 2:], xy)
+        self.assertGreater(np.linalg.norm(quantize(p.support, 4, 64)-p.anchor), 0)
 
     def test_zero_translation(self):
         v = views(829000, 0., .145)
