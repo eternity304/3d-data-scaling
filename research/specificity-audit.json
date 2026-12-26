@@ -1,0 +1,82 @@
+{
+  "coverage": {
+    "activation": {
+      "total": 50,
+      "same_count": 50,
+      "same_count_and_scenes": 0
+    },
+    "dot": {
+      "total": 50,
+      "same_count": 50,
+      "same_count_and_scenes": 0
+    },
+    "cosine": {
+      "total": 50,
+      "same_count": 50,
+      "same_count_and_scenes": 0
+    },
+    "tracin": {
+      "total": 50,
+      "same_count": 50,
+      "same_count_and_scenes": 0
+    },
+    "trak": {
+      "total": 50,
+      "same_count": 50,
+      "same_count_and_scenes": 0
+    },
+    "trajectory": {
+      "total": 50,
+      "same_count": 49,
+      "same_count_and_scenes": 0
+    },
+    "source": {
+      "total": 50,
+      "same_count": 50,
+      "same_count_and_scenes": 0
+    },
+    "ekfac": {
+      "total": 50,
+      "same_count": 50,
+      "same_count_and_scenes": 0
+    },
+    "astra": {
+      "total": 50,
+      "same_count": 50,
+      "same_count_and_scenes": 0
+    },
+    "ggn": {
+      "total": 50,
+      "same_count": 50,
+      "same_count_and_scenes": 0
+    },
+    "hvp": {
+      "total": 50,
+      "same_count": 50,
+      "same_count_and_scenes": 0
+    },
+    "bank": {
+      "total": 100,
+      "same_count": 100,
+      "same_count_and_scenes": 0
+    }
+  },
+  "random_assignment": {
+    "0.1": {
+      "n": 25,
+      "sd": 1.6907969522291075e-08,
+      "interval": [
+        -3.315183107663484e-08,
+        3.338279991772283e-08
+      ]
+    },
+    "0.65": {
+      "n": 25,
+      "sd": 1.094825280459509e-07,
+      "interval": [
+        -2.1991695311945786e-07,
+        2.144300091619377e-07
+      ]
+    }
+  }
+}
