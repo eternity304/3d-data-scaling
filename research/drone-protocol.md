@@ -2,6 +2,8 @@
 
 Locked 26 December 2026 before feature extraction. Estimate incremental training utility for a new relative rotation readout on fixed camera features. The released projection remains a separate frozen reference. This experiment cannot recover the influence of the original pretraining images.
 
+**Amendment before inference.** The user prioritized [end-to-end pretraining](pretrain-protocol.md). CPU preparation is complete. No features extracted. Keep the sites closed for now. Any future reassignment needs to be recorded before outcomes are computed.
+
 ## Time and splits
 
 The [training description, §3.5.1](https://arxiv.org/html/2605.15195v1) includes common public collections such as CO3Dv2 and DL3DV. Public upload date alone would leave open the possibility of older captures. The [exact 416 reproduction file](https://huggingface.co/facebook/VGGT-Omega/blob/1041e80fc0e911235d3426b0a3d9a81075111a53/vggt_omega_1b_416_reproduce.pt) has a [file commit](https://huggingface.co/api/models/facebook/VGGT-Omega/tree/main?expand=true) dated 2026-09-08 22:03:04 UTC, SHA-256 e900833330eb0e570e10543e6108d0dd704fa7c8dbc32738a645987875298896. See the [reproduction report](https://github.com/facebookresearch/vggt-omega/blob/main/reproduction.md).
