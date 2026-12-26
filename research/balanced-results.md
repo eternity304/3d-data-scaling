@@ -56,7 +56,22 @@ After viewing the primary results we split the scoring scenes into two narrow an
 
 Matching the baseline beat the opposite baseline in all four pools for both evaluation regimes. This is the most useful **new hypothesis**, with a clear possible confound. Each scoring and development scene was observed at just one baseline, so camera regime and scene identity changed together. Two examples per stratum are insufficient for a robust estimate. The mixed scoring set uses four examples. The two stratified outcomes reuse the same interventions.
 
-**Next test.** On fresh scenes render both camera regimes for every scoring and development scene, keeping anchors, appearance, scene IDs and query counts fixed across comparisons. Lock a paired interaction test before observing outcomes. Require lower excess error in both matching directions over independent pools and report the gain in degrees. Compare against a fixed order-aware training-only predictor. A disappearance of the effect when scene identity is controlled would weaken the hypothesis. Validate on calibrated natural scenes before scale-up.
+### Same-scene check using another pool's cached inputs
+
+The cache also has both camera regimes for every training scene. We used those paired inputs from the next pool in cyclic order as queries for the current pool. For example, the projection trained on pool 0 was scored with the first eight scenes of pool 1 and evaluated on the remaining eight. Each comparison used the **same eight scoring scenes and same eight evaluation scenes** under both baselines. We then swapped the two halves. Only the current pool's training scenes entered its optimizer. This reuses data across comparisons and after the primary analysis. It is a sensitivity check, not independent replication.
+
+[Results](balanced-28355/crossover.json) give excess rotation error in millidegrees. Lower is better.
+
+| Evaluation cameras | Scoring and evaluation split | Matching | Opposite | Pools favoring matching |
+| --- | --- | ---: | ---: | ---: |
+| Narrow | First half scores | 0.388 | 0.213 | 1/4 |
+| Narrow | Second half scores | 0.099 | 0.215 | 3/4 |
+| Wide | First half scores | 0.093 | 0.677 | 4/4 |
+| Wide | Second half scores | 0.063 | 0.446 | 3/4 |
+
+The symmetric matching hypothesis weakened. For narrow evaluation, the average direction reversed with the split. Wide scoring yielded lower average excess error on wide evaluation in both splits. That pattern is also consistent with wide views providing stronger scoring gradients for both tasks. It merits a prospective comparison of a fixed wide-only rule with a rule that switches according to the evaluation regime.
+
+**Next test.** Lock fresh paired scoring and development scenes with identical scene counts per regime. Compare the two scoring rules above with mixed scoring and an order-aware predictor that uses training data alone. Estimate the interaction between scoring and evaluation baseline at the pool level. Report the absolute benefit in degrees and compare with natural multiview imagery before scale-up. Keep existing caches for method development and CPU diagnostics.
 
 ## Audit and cost
 
@@ -76,6 +91,7 @@ out=$(mktemp -d "$GEOMETRY_ROOT/runs/cpu-replay.XXXXXXXX")
 python -B -m omega_pilot.balanced_run --from-cache "$cache" "$out"
 python -B -m omega_pilot.sensitivity "$cache"
 python -B -m omega_pilot.query_views "$cache"
+python -B -m omega_pilot.crossover "$cache"
 ```
 
 The four cache files contain model-derived features and projection weights. They remain private on scratch. If lost, scripts/balanced.sbatch rebuilds them using the pinned source and checkpoint. Check fair share before considering another allocation.
