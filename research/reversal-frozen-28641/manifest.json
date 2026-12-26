@@ -1,0 +1,31 @@
+{
+  "source": "reversal-prepare-28638",
+  "cache": "6a9bfd166bff7a95fe40725599ec971cced0625cc85d80ea2148dad57913bb39",
+  "files": [
+    {
+      "name": "reproduction",
+      "size": 416,
+      "checkpoint": "e900833330eb0e570e10543e6108d0dd704fa7c8dbc32738a645987875298896",
+      "sha256": "af632f5f39d50e271cfcb68d5e753a7f5f67f0bbac0cab0b89efa0a378afaa68"
+    },
+    {
+      "name": "original",
+      "size": 512,
+      "checkpoint": "c02da418b18bb01d0392598d3f6147366bcde1bb70fd08a5e3bf7925b0667934",
+      "sha256": "b0f5ad9f5c7ee4b089962f9b5695c08bc47c45e37c681db95943ee28a3748800"
+    },
+    {
+      "name": "original_same_pixels",
+      "size": 416,
+      "checkpoint": "c02da418b18bb01d0392598d3f6147366bcde1bb70fd08a5e3bf7925b0667934",
+      "sha256": "e79f96b2438a476f10335663ed437a7f7560276b611cdbc3e32c19b68ed8f114"
+    }
+  ],
+  "batch": 4,
+  "seed": 530,
+  "torch": "2.10.0",
+  "cuda": "12.9",
+  "gpu": "NVIDIA B200",
+  "peak_mib": 6775.47998046875,
+  "elapsed": 146.04156108596362
+}

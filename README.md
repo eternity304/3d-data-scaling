@@ -8,6 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Travel reversal and original VGGT-Ω baseline
+
+[Matched comparisons](research/reversal-results.md) and [figure](research/reversal-frozen-28641/reversal.svg). Both frozen releases made more translation-direction errors when travel and rotation reinforced image motion. On identical 416-pixel inputs, the original weights achieved 53.71% joint pose success versus 35.09% for the reproduction weights. The original release scored 54.56% at native 512 resolution.
+
 ## Controlled camera diagnostic
 
 [Results and reproduction](research/factor-results.md) and [paired contrasts](research/factor-frozen-28603/contrasts.svg). Larger turns increased rotation error by 1.51° and longer focal length reduced it by 1.31°. Reversing the turn relative to travel changed translation-direction accuracy by 45 percentage points.

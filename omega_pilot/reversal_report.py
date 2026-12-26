@@ -87,7 +87,11 @@ def summarize_model(metrics, geometry):
     by_sign = {str(t): compare(0, mask & (TRAVEL[None, :, None] == t)) for t in (-1, 1)}
     positive = all(row["direction"]["mean"] > 0 for row in by_sign.values())
     matched = {str(k): compare(2, comparable(geometry, k)) for k in (5, 10, 20)}
+    # Secondary sensitivity check. All three supports must satisfy the same caliper.
+    eligible = comparable(geometry)
+    full = np.broadcast_to(eligible.all(axis=-1, keepdims=True), eligible.shape)
     return dict(groups=groups, gap=gap, by_travel=by_sign, matched=matched,
+                whole_clip=compare(2, full),
                 reversal=positive and gap["direction"]["low"] > 0)
 
 
@@ -122,7 +126,25 @@ def report(folder: Path):
                     joint=summarize(joint, draws),
                     gap=summarize(direction[:, :, 0]-direction[:, :, 1], draws))
 
-    return dict(models=summaries,
+    # Exploratory transitions on identical pixels. Partition by 416px parallax
+    # before comparing outcomes, with the depth control excluded.
+    def categories(key):
+        x = outcomes[key]
+        return ((x["rotation"] <= 2).astype(int)*2 + passed(x).astype(int))[:, :, :2]
+
+    repro, original = categories("reproduction"), categories("original_same_pixels")
+    angle = geometry[:, :, :2, 0, :, 2]
+    cut = float(np.median(angle))
+    transitions = dict(order=["neither", "direction_only", "rotation_only", "joint"],
+                       median_parallax=cut)
+    for name, keep in (("all", angle >= 0), ("low", angle <= cut), ("high", angle > cut)):
+        cells = np.bincount(4*repro[keep]+original[keep], minlength=16)
+        transitions[name] = cells.reshape(4, 4).tolist()
+    mask = comparable(geometry)
+    means = geometry.mean(axis=3)
+    balance = {arm: means[:, :, i][mask].mean(0).tolist() if mask.any() else None
+               for i, arm in enumerate(ARMS)}
+    return dict(models=summaries, matched_geometry=balance, transitions=transitions,
                 original_minus_reproduction_416=contrast("original_same_pixels", "reproduction"),
                 original_512_minus_416=contrast("original", "original_same_pixels"))
 
