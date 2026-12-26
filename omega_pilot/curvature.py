@@ -29,14 +29,19 @@ class Curvature:
         return torch.stack([(self.x * (b[:, :, k, :, k] @ self.x)).sum((0, 1))
                             for k in range(4)], dim=1) / n
 
-    def eigenbasis(self, inputs: Tensor) -> tuple[Tensor, Tensor]:
-        """Output factor and corrected diagonal in the Kronecker basis."""
+    def rotate(self, inputs: Tensor) -> tuple[Tensor, "Curvature"]:
+        """Output eigenvectors and the operator in the Kronecker basis."""
         n, frames, _ = self.x.shape
         b = self.blocks.reshape(n, frames, 4, frames, 4)
         factor = b.diagonal(dim1=1, dim2=3).sum((0, 3))
         outputs = torch.linalg.eigh(factor).eigenvectors
         rotated = torch.einsum("nfogp,oj,pk->nfjgk", b, outputs, outputs)
-        return outputs, Curvature(self.x @ inputs, rotated.reshape_as(self.blocks)).diagonal()
+        return outputs, Curvature(self.x @ inputs, rotated.reshape_as(self.blocks))
+
+    def eigenbasis(self, inputs: Tensor) -> tuple[Tensor, Tensor]:
+        """Output factor and corrected diagonal in the Kronecker basis."""
+        outputs, op = self.rotate(inputs)
+        return outputs, op.diagonal()
 
 
 def curvature(w: Tensor, x: Tensor, y: Tensor, *, exact: bool = True

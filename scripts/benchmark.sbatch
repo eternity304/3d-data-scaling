@@ -21,4 +21,8 @@ test ! -s "$dest/status.txt"
 module -t list > "$dest/modules.txt" 2>&1
 pip freeze --local > "$dest/packages.txt"
 cache="$GEOMETRY_ROOT/runs/regimes-28370"
-python -u -B -m omega_pilot.benchmark_run "$cache" research/tda "$dest/replay"
+extra=()
+if [[ -n ${1:-} ]]; then
+    extra=(--astra-from "$GEOMETRY_ROOT/runs/benchmark-$1/replay")
+fi
+python -u -B -m omega_pilot.benchmark_run "$cache" research/tda "$dest/replay" "${extra[@]}"

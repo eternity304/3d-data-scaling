@@ -55,6 +55,20 @@ class CurvatureTests(unittest.TestCase):
         basis = torch.kron(inputs.contiguous(), outputs.contiguous())
         torch.testing.assert_close(diag.flatten(), (basis.T @ dense @ basis).diagonal())
 
+    def test_astra_matches_ekfac_then_dense_inverse(self):
+        import torch
+        from omega_pilot.astra import astra
+        from omega_pilot.benchmark import ekfac
+
+        a = self.x.flatten(0, 1)
+        inputs = torch.linalg.eigh(a.T @ a).eigenvectors
+        g, q = self.eye[:7], self.eye[7:11]
+        result, first, info = astra(self.g, inputs, g, q, 2., refinements=80)
+        torch.testing.assert_close(first, ekfac(self.g, inputs, g, q, 2.))
+        target = g @ torch.linalg.solve(self.g(self.eye) + 2*self.eye, q.T) / len(g)
+        torch.testing.assert_close(result, target, atol=1e-10, rtol=1e-8)
+        self.assertLess(info["residuals"][-1], info["residuals"][0])
+
     def test_indefinite_or_unconverged_fails(self):
         from omega_pilot.curvature import SolveError, solve
         with self.assertRaises(SolveError):

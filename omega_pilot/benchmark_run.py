@@ -10,6 +10,7 @@ from time import perf_counter
 import numpy as np
 import torch
 
+from .astra import score_astra
 from .balanced_run import write
 from .benchmark import activation, score, timed
 from .ensemble import EVALUATION, SCORING, design
@@ -17,7 +18,7 @@ from .tda_design import K, proponents
 from .tda_run import load, replay
 
 
-def run(cache: Path, previous: Path, output: Path) -> None:
+def run(cache: Path, previous: Path, output: Path, astra_from: Path | None = None) -> None:
     start = perf_counter()
     torch.set_num_threads(1)
     torch.use_deterministic_algorithms(True)
@@ -31,8 +32,17 @@ def run(cache: Path, previous: Path, output: Path) -> None:
     if any(plan[k] != config[k] for k in ("train", "query")):
         raise ValueError("cache split mismatch")
     once = {}
-    with timed(once, "activation"):
-        fixed = activation(data).numpy()
+    if astra_from is None:
+        with timed(once, "activation"):
+            fixed = activation(data).numpy()
+    else:
+        hashes = json.loads((astra_from / "frozen.json").read_text())
+        for name in ("checks.json", "scores.npz"):
+            if hashlib.sha256((astra_from/name).read_bytes()).hexdigest() != hashes[name]:
+                raise ValueError(f"changed reference {name}")
+        prior = json.loads((astra_from / "checks.json").read_text())["scoring"]
+        with np.load(astra_from / "scores.npz") as baseline:
+            ekfac = torch.from_numpy(baseline["ekfac"])
     with timed(once, "input_basis"):
         a = data.x.flatten(0, 1)
         basis = torch.linalg.eigh(a.T @ a).eigenvectors
@@ -40,12 +50,18 @@ def run(cache: Path, previous: Path, output: Path) -> None:
         cosine = baseline["cosine"]
     checks, rows = {}, []
     for i, seed in enumerate(SCORING):
-        row, checks[seed] = score(data, torch.tensor(plan["orders"][seed]), basis, seed)
-        np.testing.assert_allclose(row.pop("cosine"), cosine[i], rtol=1e-10, atol=1e-12)
+        batches = torch.tensor(plan["orders"][seed])
+        if astra_from is None:
+            row, checks[seed] = score(data, batches, basis, seed)
+            np.testing.assert_allclose(row.pop("cosine"), cosine[i], rtol=1e-10, atol=1e-12)
+        else:
+            damping = prior[str(seed)]["damping"]
+            row, checks[seed] = score_astra(data, batches, basis, damping, ekfac[i])
         rows.append(row)
-        print(f"Scored {seed} at {perf_counter()-start:.1f}s", checks[seed]["cg"], flush=True)
+        print(f"Scored {seed} at {perf_counter()-start:.1f}s", flush=True)
     members = {k: np.stack([row[k] for row in rows]) for k in rows[0]}
-    members["activation"] = np.broadcast_to(fixed, cosine.shape)
+    if astra_from is None:
+        members["activation"] = np.broadcast_to(fixed, cosine.shape)
     halves = {k: np.stack([half.mean(0) for half in np.split(v, 2)])
               for k, v in members.items()}
     means = {k: v.mean(0) for k, v in members.items()}
@@ -53,7 +69,8 @@ def run(cache: Path, previous: Path, output: Path) -> None:
     np.savez_compressed(output / "scores.npz", **members)
     np.savez_compressed(output / "means.npz", **means)
     np.savez_compressed(output / "halves.npz", **halves)
-    np.savez_compressed(output / "sums.npz", hvp=members["hvp"][:, plan["removed"]].sum(2))
+    np.savez_compressed(output / "sums.npz",
+                        **{k: v[:, plan["removed"]].sum(2) for k, v in members.items()})
     write(output / "top.json", {k: v.tolist() for k, v in top.items()})
     write(output / "checks.json", dict(once=once, scoring=checks))
     artifacts = ("scores.npz", "means.npz", "halves.npz", "sums.npz", "top.json", "checks.json")
@@ -83,5 +100,6 @@ if __name__ == "__main__":
     parser = argparse.ArgumentParser()
     for name in ("cache", "previous", "output"):
         parser.add_argument(name, type=Path)
+    parser.add_argument("--astra-from", type=Path)
     args = parser.parse_args()
-    run(args.cache, args.previous, args.output)
+    run(args.cache, args.previous, args.output, args.astra_from)

@@ -2,7 +2,13 @@
 
 2026-12-26. Exploratory reuse of the [order study](ensemble-protocol.md). The outcomes of that study are known. No claim of independent replication, model selection or generalization from this panel.
 
-## Question and decision
+## Amendment after job 28401 and before analysis
+
+The user clarified that the Wang et al. estimator belongs alongside the other methods. Give each method the same two outcomes, uncertainty, stability and controls. Cosine is a shared reference for paired differences. The earlier hypothesis below records the original plan only. No confirmatory ranking or privileged comparison. Treat 10λ as a sensitivity check within exact Hessian influence.
+
+Add [Wang et al., ASTRA-IF, equation 5](https://arxiv.org/pdf/2507.14740). Use the same full training GGN as the CG and EK-FAC comparisons. Use full batches given the small training set. Start from zero with a unit step, verify equality to job 28401 EK-FAC, then apply 16 preconditioned Neumann updates with matching system and preconditioner damping from that job. Fix the refinement rate to min(1, 0.9 / estimated largest eigenvalue of the symmetrically preconditioned system) using the same training-only Krylov procedure. Record relative residuals and compare with GGN-CG. This finite iteration budget tests the update rule on this head. No hyperparameter search or claim to reproduce the paper's optimizer schedule. One further CPU job capped at two minutes for ASTRA alone, no repeats of other interventions.
+
+## Original question and decision
 
 Does accounting for local curvature improve prediction of actual deletion effects over gradient cosine? The alternative is that static curvature misses finite AdamW dynamics, especially changes to moment estimates. The primary contrast is damped exact-Hessian influence minus cosine. Compare mean per-query Spearman for random triple deletion (LDS) and mean loss change after deleting each query's top three (QLD). Larger is better. Use the previous paired 95% intervals conditional on schedules (10,000 draws) and over schedules (2,000 draws, independent scoring and evaluation resamples, common draws across methods). QLD schedule uncertainty conditions on frozen top sets. A positive lower bound for both metrics under both resamplings would warrant independent validation. Report mixed or inconclusive results otherwise. No method goes into data selection from this panel.
 

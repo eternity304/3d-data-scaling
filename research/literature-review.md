@@ -88,3 +88,5 @@ Use the [Bergson fine-tuning leaderboard](https://bergson.readthedocs.io/en/late
 ## Curvature and training dynamics
 
 [Grosse et al.](https://arxiv.org/abs/2308.03296) use EK-FAC to scale curvature-aware influence estimation to language models. The small projection here permits comparing corrected Kronecker diagonals with iterative products for the full GGN and exact Hessian. [Bae et al.](https://arxiv.org/abs/2405.12186) approximate unrolled differentiation in training segments (SOURCE). A diagonal version offers a trajectory comparison where Adam scales vary over time. Our [screen](benchmark-protocol.md) documents the simplified responses and the shared removal task.
+
+[Wang et al.](https://arxiv.org/abs/2507.14740) introduce ASTRA, which preconditions Neumann iterations with EK-FAC. With zero initialization, equal damping and a unit first step, the first iterate gives EK-FAC influence. Further steps target the damped GGN system in the influence-function variant. Compare the three estimates on identical inputs to separate numerical accuracy from attribution quality.
