@@ -8,6 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Stage 2.5 · Comparing attribution methods
+
+[Eleven methods and a damping check](research/benchmark-results.md) use the same independent scoring and evaluation schedules. Trajectory scored highest on random deletion ranking and the TRAK adaptation had the largest mean targeted effect. Neither clearly improved both outcomes over gradient cosine. [Reproduce the comparison](research/benchmark-replay.md) from archived measurements.
+
 ## Stage 2 · Order-averaged attribution
 
 [Independent comparison with gradient cosine](research/ensemble-results.md). Averaging predictions across 16 schedules improved the trajectory method's ranking on 16 separate evaluation schedules. The comparison did not establish an advantage over cosine, whose top choices were more stable. See the [locked protocol](research/ensemble-protocol.md) and [archived replay](research/ensemble-replay.md).

@@ -47,15 +47,15 @@ def schedule_bootstrap(sums: dict, banks: np.ndarray, targeted: dict,
                        draws: int = DRAWS) -> tuple[dict, dict]:
     """Resample scoring and evaluation schedules independently but pair all methods."""
     rng = np.random.default_rng(SCHEDULE_SEED)
-    score_w = weights(len(sums[METHODS[0]]), draws, rng)
+    score_w = weights(len(next(iter(sums.values()))), draws, rng)
     eval_w = weights(len(banks), draws, rng)
     qld_samples = {k: eval_w @ v.mean(1) for k, v in targeted.items()}
-    singles = {m: standardized_ranks(sums[m]) for m in METHODS}
-    samples = {m+s: np.empty(draws) for m in METHODS for s in ("", "_wrong", "_single")}
+    singles = {m: standardized_ranks(sums[m]) for m in sums}
+    samples = {m+s: np.empty(draws) for m in sums for s in ("", "_wrong", "_single")}
     for start in range(0, draws, 32):
         block = slice(start, start+32)
         target = standardized_ranks(average_panels(eval_w[block], banks))
-        for m in METHODS:
+        for m in sums:
             pred = standardized_ranks(average_panels(score_w[block], sums[m]))
             samples[m][block] = correlations(pred, target)
             samples[m+"_wrong"][block] = correlations(np.roll(pred, -1, 2), target)
