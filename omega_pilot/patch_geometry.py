@@ -11,29 +11,34 @@ COUNT = WIDTH**2
 XY = np.array([(i % WIDTH, i // WIDTH) for i in range(COUNT)])
 
 
-def labels(views: SceneViews, order: np.ndarray) -> np.ndarray:
+def labels(views: SceneViews, order: np.ndarray, patch: int = PATCH) -> np.ndarray:
     """Label the central sample and count pixels mapping to that same support cell."""
-    y, x = np.indices((SIDE, SIDE))
+    side = views.depth.shape[-1]
+    if views.depth.shape[-2] != side or patch <= 0 or side % patch:
+        raise ValueError("expected square tiled views")
+    width = side//patch
+    count = width**2
+    y, x = np.indices((side, side))
     z = views.depth[0]
     pixels = np.stack((x+.5, y+.5), -1)
-    xyz = np.dstack(((pixels-SIDE/2)*z[..., None]/views.focal, z))
+    xyz = np.dstack(((pixels-side/2)*z[..., None]/views.focal, z))
     xyz[z <= 0] = (0, 0, 8)  # Invalid anchor pixels never enter visibility.
-    center = (slice(PATCH//2, None, PATCH),)*2
+    center = (slice(patch//2, None, patch),)*2
     rows = []
     for i in order[1:]:
         projected = project(xyz, views.poses[i], views.focal)
-        screen = projected[..., :2]+SIDE/2
+        screen = projected[..., :2]+side/2
         u, v = np.floor(screen).astype(int).transpose(2, 0, 1)
-        valid = (z > 0) & (projected[..., 2] > 0) & (u >= 0) & (u < SIDE) & (v >= 0) & (v < SIDE)
+        valid = (z > 0) & (projected[..., 2] > 0) & (u >= 0) & (u < side) & (v >= 0) & (v < side)
         visible = np.zeros_like(valid)
         visible[valid] = np.isclose(views.depth[i, v[valid], u[valid]],
                                     projected[..., 2][valid], rtol=.005)
-        cell = np.where(visible, v//PATCH*WIDTH + u//PATCH, -1)
+        cell = np.where(visible, v//patch*width + u//patch, -1)
         target = cell[center]
-        matches = cell.reshape(WIDTH, PATCH, WIDTH, PATCH) == target[:, None, :, None]
+        matches = cell.reshape(width, patch, width, patch) == target[:, None, :, None]
         support = np.where(target >= 0, matches.sum((1, 3)), 0)
         distance = np.linalg.norm(screen[center]-pixels[center], axis=-1)
-        rows.append(np.stack([target, support, distance], -1).reshape(COUNT, 3))
+        rows.append(np.stack([target, support, distance], -1).reshape(count, 3))
     return np.stack(rows)
 
 
