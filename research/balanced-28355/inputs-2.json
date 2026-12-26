@@ -1,0 +1,367 @@
+{
+  "views": [
+    {
+      "role": "train",
+      "seed": 1200,
+      "baseline": 0.1,
+      "focal": 437.1433657994029,
+      "visibility": 0.9707719379665081,
+      "rgb_sha256": "bfe4336de49249a1d462148c376a53a6e1ec501e5f0b65649b88406b3aa50b95"
+    },
+    {
+      "role": "train",
+      "seed": 1200,
+      "baseline": 0.65,
+      "focal": 437.1433657994029,
+      "visibility": 0.8716904513284603,
+      "rgb_sha256": "fe277f10d1903a627b003f247af882dbaf24602e8e5a932fff9ba277251ebf79"
+    },
+    {
+      "role": "train",
+      "seed": 1201,
+      "baseline": 0.1,
+      "focal": 415.14760297001595,
+      "visibility": 0.9685114282399351,
+      "rgb_sha256": "afdfbfe68da47be687d1878d0ecc43b7392da008b96d8b05090f1ee2d5a8c598"
+    },
+    {
+      "role": "train",
+      "seed": 1201,
+      "baseline": 0.65,
+      "focal": 415.14760297001595,
+      "visibility": 0.8606798932590788,
+      "rgb_sha256": "94d46bbb7f9681b12f2085e44384e0ecad96bf95811710686e1db10a948cd5dd"
+    },
+    {
+      "role": "train",
+      "seed": 1202,
+      "baseline": 0.1,
+      "focal": 348.79648360101356,
+      "visibility": 0.972069458947287,
+      "rgb_sha256": "be95e831de4db246213651c44fd9be9865c701261e29de47e4beb825add169a6"
+    },
+    {
+      "role": "train",
+      "seed": 1202,
+      "baseline": 0.65,
+      "focal": 348.79648360101356,
+      "visibility": 0.8512627141586417,
+      "rgb_sha256": "c93e32bd449774a30f47530f0cc76d95e7a78adacdd9389ac8a2a66d57c23e0c"
+    },
+    {
+      "role": "train",
+      "seed": 1203,
+      "baseline": 0.1,
+      "focal": 351.1900615815606,
+      "visibility": 0.9754785938043856,
+      "rgb_sha256": "f48d37288400e8fc5c23b38d7bd8ad9f2bf66b47c412e094e425975aec3f5c58"
+    },
+    {
+      "role": "train",
+      "seed": 1203,
+      "baseline": 0.65,
+      "focal": 351.1900615815606,
+      "visibility": 0.875053177089376,
+      "rgb_sha256": "2249e049f6e0ab933e8ebbdf7fb645fe459d3b346c98b9eb6fefb9fcffe511a3"
+    },
+    {
+      "role": "train",
+      "seed": 1204,
+      "baseline": 0.1,
+      "focal": 455.089335067038,
+      "visibility": 0.9659241211277411,
+      "rgb_sha256": "3a886ea17007cd5207406a1d0f390a5991bca9492bb44962ff9233610ca0b3a9"
+    },
+    {
+      "role": "train",
+      "seed": 1204,
+      "baseline": 0.65,
+      "focal": 455.089335067038,
+      "visibility": 0.8377479986077271,
+      "rgb_sha256": "9d4a19550d6b0bed41385b42705f5539bef4ec66ec0e3e866deb31767a22a7bc"
+    },
+    {
+      "role": "train",
+      "seed": 1205,
+      "baseline": 0.1,
+      "focal": 474.75735890728265,
+      "visibility": 0.9674266156166609,
+      "rgb_sha256": "455a2dfa00548899f334a5961797036bf8cd6e8175e310e1f56469aa64a57969"
+    },
+    {
+      "role": "train",
+      "seed": 1205,
+      "baseline": 0.65,
+      "focal": 474.75735890728265,
+      "visibility": 0.8650384808755849,
+      "rgb_sha256": "b0824fef73622564ee4a998d30722ecf3381d4139c1c834f29cc14b64bd87253"
+    },
+    {
+      "role": "train",
+      "seed": 1206,
+      "baseline": 0.1,
+      "focal": 370.3359798413684,
+      "visibility": 0.9703851954983177,
+      "rgb_sha256": "957cd4e2d9d5747c950a77cede42dc7cfa2a46354ca8ce17bb5612bc989f8ee0"
+    },
+    {
+      "role": "train",
+      "seed": 1206,
+      "baseline": 0.65,
+      "focal": 370.3359798413684,
+      "visibility": 0.8527671423599025,
+      "rgb_sha256": "90c8e52f9d0d2e454d6b17dfe1e103d90c583d3652646978f96ef30f3076e5e2"
+    },
+    {
+      "role": "train",
+      "seed": 1207,
+      "baseline": 0.1,
+      "focal": 370.6936370829675,
+      "visibility": 0.9638473140735585,
+      "rgb_sha256": "0880068acd2e5cc30025f6de9cecd7b718b45d46e034b33fd97a0a35ef2fc004"
+    },
+    {
+      "role": "train",
+      "seed": 1207,
+      "baseline": 0.65,
+      "focal": 370.6936370829675,
+      "visibility": 0.847170978845187,
+      "rgb_sha256": "b9ff96023e1943e2107520875aca2dc9a2e92612df03085d111eabd46b839d53"
+    },
+    {
+      "role": "train",
+      "seed": 1208,
+      "baseline": 0.1,
+      "focal": 421.06583193663585,
+      "visibility": 0.9674788258498666,
+      "rgb_sha256": "c194ff92dee85f3eafdeb2042a3d6d41eec8060c0a7876cc21390db24b3d097f"
+    },
+    {
+      "role": "train",
+      "seed": 1208,
+      "baseline": 0.65,
+      "focal": 421.06583193663585,
+      "visibility": 0.8199095022624435,
+      "rgb_sha256": "f1280b28caaeabda00b82a13fbcb150f90bea84ec1940e383a5b5419efd517bd"
+    },
+    {
+      "role": "train",
+      "seed": 1209,
+      "baseline": 0.1,
+      "focal": 393.0438222509169,
+      "visibility": 0.9703542561008623,
+      "rgb_sha256": "b377af52a6538b552bfc42f1673aad9b3a8aae287a646b6b2fdf48dfc6b1048e"
+    },
+    {
+      "role": "train",
+      "seed": 1209,
+      "baseline": 0.65,
+      "focal": 393.0438222509169,
+      "visibility": 0.8481823103995051,
+      "rgb_sha256": "0e6155fcff56d8630e67945980ced11ca2684a8be2236c1ce73436bdb0e91256"
+    },
+    {
+      "role": "train",
+      "seed": 1210,
+      "baseline": 0.1,
+      "focal": 395.1948810765389,
+      "visibility": 0.9732064818037669,
+      "rgb_sha256": "05e22919e5ffd35155ff9720e9635f4cb4859a89d8d0a56606a6ebfc1e156138"
+    },
+    {
+      "role": "train",
+      "seed": 1210,
+      "baseline": 0.65,
+      "focal": 395.1948810765389,
+      "visibility": 0.8702904435936111,
+      "rgb_sha256": "ed31ec648ab38cc96d747f5f2bbc89cae5ffccd66a339693af1af73610540ad5"
+    },
+    {
+      "role": "train",
+      "seed": 1211,
+      "baseline": 0.1,
+      "focal": 418.1863281806102,
+      "visibility": 0.9690431991336969,
+      "rgb_sha256": "3a185e8daafcdf1f097bf448eed489efce3e88e5b6b180bc09d6c496fbf78c0b"
+    },
+    {
+      "role": "train",
+      "seed": 1211,
+      "baseline": 0.65,
+      "focal": 418.1863281806102,
+      "visibility": 0.8591116525505665,
+      "rgb_sha256": "a98a46a60838876a22b9b10581786ac560b4a5722500c3972af48cc16de47ad4"
+    },
+    {
+      "role": "train",
+      "seed": 1212,
+      "baseline": 0.1,
+      "focal": 388.6179739338162,
+      "visibility": 0.9721313377421975,
+      "rgb_sha256": "aaad8f4891e10980c3cbe75d3e80c598e72a375b8e027237b44c9693b3194189"
+    },
+    {
+      "role": "train",
+      "seed": 1212,
+      "baseline": 0.65,
+      "focal": 388.6179739338162,
+      "visibility": 0.8612967474958425,
+      "rgb_sha256": "51da7f767ec98a403821c03543a3114a1c1274b40a7b787a8fe1d93080764cca"
+    },
+    {
+      "role": "train",
+      "seed": 1213,
+      "baseline": 0.1,
+      "focal": 435.55645760044723,
+      "visibility": 0.9796786170089337,
+      "rgb_sha256": "59e70af3dcaf7c1574868c91f86e0280d0b0b829fbed243c64f52ad2871ee231"
+    },
+    {
+      "role": "train",
+      "seed": 1213,
+      "baseline": 0.65,
+      "focal": 435.55645760044723,
+      "visibility": 0.8976041304095603,
+      "rgb_sha256": "9e0a7209893720b0b9d3b967b07e89890d2655cec45ffd29b9dc2d43f543646a"
+    },
+    {
+      "role": "train",
+      "seed": 1214,
+      "baseline": 0.1,
+      "focal": 501.15345952586534,
+      "visibility": 0.9619909502262444,
+      "rgb_sha256": "94ff9bfd660f601c072c213ff9a039c7029ed06f236d0653f7f2a177f90d1725"
+    },
+    {
+      "role": "train",
+      "seed": 1214,
+      "baseline": 0.65,
+      "focal": 501.15345952586534,
+      "visibility": 0.7951734539969834,
+      "rgb_sha256": "bd5b14b792f09eeb05d252c845f9602962e2f8d4f8730894c8a91bcc538600f5"
+    },
+    {
+      "role": "train",
+      "seed": 1215,
+      "baseline": 0.1,
+      "focal": 347.2813742423001,
+      "visibility": 0.9705514947596395,
+      "rgb_sha256": "f0d7d268e6f70951195ef4c00be684d626c2a5e04e7d7f8f50e1dcf9d1e0ab19"
+    },
+    {
+      "role": "train",
+      "seed": 1215,
+      "baseline": 0.65,
+      "focal": 347.2813742423001,
+      "visibility": 0.8546273736318986,
+      "rgb_sha256": "d494ff7efe51d3cc6bda09cfec1b73090d6b6536e75fd98d56939be9abdbcb95"
+    },
+    {
+      "role": "score",
+      "seed": 1220,
+      "baseline": 0.1,
+      "focal": 445.43359461538046,
+      "visibility": 0.9692945817380206,
+      "rgb_sha256": "b36b12a8384f4aff456005f8995868fc95bc20cf7cd6cde24dda04186c58390a"
+    },
+    {
+      "role": "score",
+      "seed": 1221,
+      "baseline": 0.65,
+      "focal": 475.5348760615161,
+      "visibility": 0.8780233592450787,
+      "rgb_sha256": "98703a5ffc8dc671b516c46ac7e07e156cb4d74576fa926f78d65c1233098d23"
+    },
+    {
+      "role": "score",
+      "seed": 1222,
+      "baseline": 0.1,
+      "focal": 348.15300690302706,
+      "visibility": 0.962766368874966,
+      "rgb_sha256": "0190b8b0ef1373b1ec6d9b42acf23e8f6ae50c0c2ab7ccf6538a41d63c77d2f1"
+    },
+    {
+      "role": "score",
+      "seed": 1223,
+      "baseline": 0.65,
+      "focal": 363.5969142135095,
+      "visibility": 0.8664326874734115,
+      "rgb_sha256": "a930297e86be957bd481f094cc26fe7e514cff8fa6a02ecc768486dce2d52ca1"
+    },
+    {
+      "role": "dev",
+      "seed": 1230,
+      "baseline": 0.1,
+      "focal": 357.0997011688561,
+      "visibility": 0.9707467997060757,
+      "rgb_sha256": "242f1e8752dede64941fdad66e46362260a926457971af5ca749ae30825fde89"
+    },
+    {
+      "role": "dev",
+      "seed": 1231,
+      "baseline": 0.65,
+      "focal": 507.23725377277634,
+      "visibility": 0.8205147542251615,
+      "rgb_sha256": "99fc8e785953bcb48873ebcffd52393e2611ffcda2b1cfe613cb51ea68f2afa9"
+    },
+    {
+      "role": "dev",
+      "seed": 1232,
+      "baseline": 0.1,
+      "focal": 502.98405620989024,
+      "visibility": 0.974171404261902,
+      "rgb_sha256": "1ecce0b23a7af8f069ba8b4ba7946993cec4842b6fca8b1649fe954a14999e14"
+    },
+    {
+      "role": "dev",
+      "seed": 1233,
+      "baseline": 0.65,
+      "focal": 437.5114084611211,
+      "visibility": 0.8629210658622423,
+      "rgb_sha256": "cfd59d4f80af8af9dc83ffd0cbfda584b49aa80474a3dfc1930b5b4e87c70613"
+    }
+  ],
+  "angles": [
+    1.8044097423553467,
+    4.435085773468018,
+    1.320657730102539,
+    4.742934703826904,
+    1.2300941944122314,
+    4.1287360191345215,
+    1.6054229736328125,
+    4.626132965087891,
+    1.2554452419281006,
+    2.900052785873413,
+    1.559434413909912,
+    2.574897289276123,
+    1.3433059453964233,
+    4.913768768310547,
+    1.1842812299728394,
+    4.87473201751709,
+    0.9292464256286621,
+    4.858641147613525,
+    1.5921120643615723,
+    2.7714719772338867,
+    1.402474284172058,
+    2.761615753173828,
+    1.1984388828277588,
+    3.1031997203826904,
+    0.9571528434753418,
+    5.707435607910156,
+    1.000295877456665,
+    8.548233985900879,
+    0.7111783027648926,
+    2.482029676437378,
+    2.1065173149108887,
+    4.847543239593506,
+    1.2019177675247192,
+    2.6415767669677734,
+    1.5913445949554443,
+    4.452698230743408,
+    0.7081164121627808,
+    2.647773504257202,
+    1.367943525314331,
+    3.599168539047241
+  ],
+  "max_replay_deg": 3.814697265625e-06
+}

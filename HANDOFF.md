@@ -6,11 +6,15 @@ Last checked 2026-12-25, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 **Standing user preference, 2026-12-25.** Use shared compute sparingly. Start the next step with offline analysis and CPU tests of balanced assignments. Reuse cached inputs when available. Use the fair-share accounting notes below to plan and track any necessary GPU work. The historical 20,000-hour estimate is not a spending target.
 
-**Pilot complete.** Start with the [results and limitations](research/pilot-results.md), [locked protocol](research/pilot-protocol.md) and [reproduction guide](research/reproduce.md). User-selected model is VGGT-Ω. The [review](research/literature-review.md) and [original proposal](research/experiment-plan.md) are background. The earlier 20,000 B200-hour estimate was provisional.
+**Balanced experiment completed.** Read the [results](research/balanced-results.md) and [protocol](research/balanced-protocol.md) first. Job 28355 completed on one B200 in 111 s (0.03083 GPU-hours). It cached the inputs for the final rotation projection in private scratch runs/balanced-28355. Use CPU replay for follow-up scores. The cached tensors contain checkpoint weights and must stay private. Rotation only, synthetic scenes, no full pretraining. No ongoing experiment.
+
+**Next action.** Lock a same-scene baseline cross-over test. In a post hoc split, baseline-matched scoring beat opposite-baseline scoring on both narrow and wide development cases in four pools. The narrow and wide queries used different scenes. Compare the same scoring and development scenes under both view conditions before drawing a causal conclusion. The current cache lacks the alternate views of those query scenes. Design and test on CPU first. Keep the existing observations separate from new validation. Avoid scaling until practically meaningful gains hold on calibrated real images.
+
+**Earlier pilot complete.** Start with the [results and limitations](research/pilot-results.md), [locked protocol](research/pilot-protocol.md) and [reproduction guide](research/reproduce.md). User-selected model is VGGT-Ω. The [review](research/literature-review.md) and [original proposal](research/experiment-plan.md) are background. The earlier 20,000 B200-hour estimate was provisional.
 
 Job 28347 completed from 4bffa4f. Fresh AdamW rotation dot agreement was 7/8 versus 1/8 initially. Depth cosine fell from 8/8 to 2/8. Fresh SGD dot agreement was 8/8 on both metrics. Gradient norm matched all eight SGD rotation directions. All completed runs replayed exactly. The [records](research/runs) support analysis without a GPU. Scratch retains inputs, logs and run directories. No pilot jobs remain active.
 
-**Next action.** Before scaling, design paired assignments with exactly two wide scenes per four-scene batch in both arms and the same scene order. Unit-test balance and complement symmetry. On fresh SGD masks a simple wide-count rule already predicted all seven non-tied rotation signs. Quantify incremental benefit over gradient magnitude and geometry, then check calibrated real imagery. Keep the observed pilot separate from any confirmatory data. DINOv3 access is only relevant to independent initialization.
+**Previous milestone, now completed.** The original plan was to design paired assignments with exactly two wide scenes per four-scene batch in both arms and the same scene order. Unit-test balance and complement symmetry. On fresh SGD masks a simple wide-count rule already predicted all seven non-tied rotation signs. Quantify incremental benefit over gradient magnitude and geometry, then check calibrated real imagery. Keep the observed pilot separate from any confirmatory data. DINOv3 access is only relevant to independent initialization.
 
 ## Cluster observations
 
@@ -80,3 +84,7 @@ Recheck with `sshare -l -A def-jacobson -u "$USER"`, `scontrol show config | gre
 ## Balanced experiment · 2026-12-25
 
 The offline audit found exactly two complementary arms balanced in every batch across the three archived conditions. No saved features supported new assignments. CPU design and gradient tests passed. [Protocol](research/balanced-protocol.md) freezes evaluation before new observations. One five-minute maximum B200 job is planned to extract 160 camera feature sets and compare projection updates. At 22:03 Toronto time the user FairShare was 0.231788, RawUsage 3802166.
+
+Submitted 28355 from 120bf76. See scratch logs/balanced-28355.log and runs/balanced-28355 before considering any rerun.
+
+Job 28355 finished successfully. Immediately before submission RawUsage was 3799879. After completion it was 6163653. User FairShare read 0.231788 at both snapshots. The scheduler charged 21300 × 111 = 2364300 weighted seconds before decay. Cumulative project wall allocation including the failed pilot is 290 B200-seconds. No repeat GPU job needed. The CPU-only replays, cross-query controls and float64 checks are linked from the results.

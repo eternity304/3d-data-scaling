@@ -2,7 +2,7 @@
 
 ## Decision
 
-Does matching the scoring rule to the optimizer improve view selection over gradient magnitude and simple camera descriptors? This is a follow-up to the [earlier pilot](pilot-results.md). Only one of its 16 AdamW pair assignments in the original order or repeat history had an order with two wide observations in each batch. Feature tensors were discarded. The new run will save them on scratch so alternative scores can use a CPU.
+Does matching the scoring rule to the optimizer improve view selection over gradient magnitude and simple camera descriptors? This is a follow-up to the [earlier pilot](pilot-results.md). Across the archived arms, only one pair in one order had two wide observations in every batch. Feature tensors were discarded. The new run will save them on scratch so alternative scores can use a CPU.
 
 ## Fixed design
 

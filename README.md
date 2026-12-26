@@ -8,6 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Balanced rotation experiment
+
+The [follow-up study](research/balanced-results.md) holds the number of wide views fixed per batch. The AdamW update predictor improved selection, with a small absolute effect. The [measurements](research/balanced-28355) and analysis can be checked offline.
+
 ## First controlled experiment
 
 The [VGGT-Ω pilot and replication](research/pilot-results.md) measured final-layer adaptation on synthetic scenes. The primary gradient ranking was inconsistent across scene pools. Read the [protocol](research/pilot-protocol.md) and [reproduction instructions](research/reproduce.md) before extending it. All per-scene metrics are available for [offline analysis](research/runs).
