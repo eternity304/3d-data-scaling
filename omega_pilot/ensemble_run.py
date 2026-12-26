@@ -25,13 +25,13 @@ def run(cache: Path, previous: Path, output: Path) -> None:
             raise ValueError("unexpected inputs")
     plan.update(lr=config["lr"], torch=config["torch"])
     write(output / "design.json", plan)
-    checks, matrices = {}, {k: [] for k in METHODS}
-    for seed in SCORING:
+    checks, matrices = {}, {}
+    # Recheck the previously problematic schedule first. Store in the planned order.
+    for seed in sorted(SCORING, key=lambda s: s != 6107):
         values, checks[seed] = scores(data, torch.tensor(plan["orders"][seed]))
-        for key in METHODS:
-            matrices[key].append(values[key])
-        print(f"Scored {seed} at {time.monotonic()-start:.1f}s", flush=True)
-    members = {k: np.stack(v) for k, v in matrices.items()}
+        matrices[seed] = {k: values[k] for k in METHODS}
+        print(f"Scored {seed} at {time.monotonic()-start:.1f}s", checks[seed], flush=True)
+    members = {k: np.stack([matrices[s][k] for s in SCORING]) for k in METHODS}
     top = selections(members)
     np.savez_compressed(output / "scores.npz", **members)
     write(output / "checks.json", checks)

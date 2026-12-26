@@ -12,6 +12,8 @@ Last checked 2026-12-26, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 **Current work, 2026-12-26.** The user requested a prospective [order-averaged comparison](research/ensemble-protocol.md) with gradient cosine. This is a separate test with 16 scoring and 16 evaluation schedules, 100 unseen deletion sets and cached inputs only. Check both schedule uncertainty and the reference intervals. No GPU or change to the earlier test.
 
+Job 28396 (1409d38) stopped before evaluation. Order 6107 had one of 150 finite-difference comparisons outside tolerance at step 1e−4. Charge 34 CPU-seconds, billing 1521. Keep the schedule and thresholds fixed. Check convergence at 1e−5 and 2.5e−6, gate on the finest step and retain all errors. No score or outcome changes proposed.
+
 **Motion study complete.** [Results and reproduction](research/motion-results.md) and [protocol](research/motion-protocol.md). GPU extraction 1613ce4, job 28374, CPU replay f471a1a. Matching the scoring direction saved a corrected 0.000565° across synthetic pools (8/8 positive). The corrected real control split 4/8 on one clip. The post hoc camera swap favored the evaluation path in all six redirected pools. Restrict interpretation to four AdamW steps on the final rotation layer.
 
 **Mixed camera results, 2026-12-25.** [Protocol](research/mixture-protocol.md) 5689282, CPU code bcae6c8, scratch runs/mixture.72wVb32q. Exact weights beat equal weighting in all six pools. Gain 0.00006252° missed the 0.0001° threshold. Four partner scenes passed the exploratory budget screen. No GPU jobs submitted. The user prefers autonomous continuation without routine confirmations.

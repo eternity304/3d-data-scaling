@@ -100,14 +100,17 @@ def scores(data: Data, batches: Tensor) -> tuple[dict, dict]:
     trajectory = -torch.stack(derivatives, dim=1)
     # Central differences in three independent directions, checked across all queries.
     directions = torch.eye(len(data.x), dtype=ones.dtype)[[0, len(data.x)//2, len(data.x)-1]]
-    eps = 1e-4
-    weights = reference(data, batches, torch.cat([ones-eps*directions, ones+eps*directions]))
-    minus, plus = query_loss(data, weights).chunk(2)
-    numerical = (minus-plus)/(2*eps)
     analytic = directions @ trajectory
+    # Retain the coarse result for diagnostics. Reduce truncation error on curved paths.
+    errors = {}
+    for eps in (1e-4, 1e-5, 2.5e-6):
+        weights = reference(data, batches, torch.cat([ones-eps*directions, ones+eps*directions]))
+        minus, plus = query_loss(data, weights).chunk(2)
+        numerical = (minus-plus)/(2*eps)
+        errors[str(eps)] = float((analytic-numerical).abs().max())
     torch.testing.assert_close(analytic, numerical, rtol=1e-4, atol=1e-10)
     verify = dict(max_weight_error=float((final.detach()-oracle).abs().max()),
-                  max_derivative_error=float((analytic-numerical).abs().max()))
+                  max_derivative_error=errors[str(eps)], step_errors=errors)
     g = gradient_matrix(oracle, data.x, data.y)
     q = gradient_matrix(oracle, data.qx, data.qy)
     methods = dict(trajectory=trajectory, dot=g @ q.T, cosine=normalize(g) @ normalize(q).T,
