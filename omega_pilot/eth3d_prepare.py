@@ -2,6 +2,7 @@
 
 import json
 import sys
+from collections.abc import Iterator
 from pathlib import Path
 
 import numpy as np
@@ -15,15 +16,28 @@ from .selection import RANDOM_SEED, SEEDS, batches, policies
 from .tda_run import Data, load, reference
 
 
-def fit(data: Data, choices: np.ndarray, order: np.ndarray) -> Tensor:
+def fit_steps(data: Data, choices: np.ndarray, order: np.ndarray, *,
+              rate_scale: float = 1.) -> Iterator[Tensor]:
+    """Stream independent copies so diagnostics cannot affect subsequent steps."""
+    if not np.isfinite(rate_scale) or rate_scale < 0:
+        raise ValueError("invalid learning rate multiplier")
     w = data.weights.repeat(len(choices), 1, 1).requires_grad_()
     opt = optimizer(w, "adamw")
+    opt.param_groups[0]["lr"] *= rate_scale
     for ids in order:
         idx = torch.from_numpy(choices[:, ids])
         opt.zero_grad(set_to_none=True)
         readout(w, data.x[idx], data.y[idx])[0].mean(1).sum().backward()
         opt.step()
-    return w.detach()
+        yield w.detach().clone()
+
+
+def fit(data: Data, choices: np.ndarray, order: np.ndarray) -> Tensor:
+    if not len(order):
+        raise ValueError("empty schedule")
+    for weights in fit_steps(data, choices, order):
+        pass
+    return weights
 
 
 def freeze(cache: Path, archive: Path, out: Path) -> None:
