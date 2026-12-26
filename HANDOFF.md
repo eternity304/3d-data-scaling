@@ -8,7 +8,9 @@ Last checked 2026-12-25, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 **Motion study complete.** [Results and reproduction](research/motion-results.md) and [protocol](research/motion-protocol.md). GPU extraction 1613ce4, job 28374, CPU replay f471a1a. Matching the scoring direction saved a corrected 0.000565° across synthetic pools (8/8 positive). The corrected real control split 4/8 on one clip. The post hoc camera swap favored the evaluation path in all six redirected pools. Restrict interpretation to four AdamW steps on the final rotation layer.
 
-**Next action.** Run the [locked mixed-motion protocol](research/mixture-protocol.md) from the two previous caches. Use unseen assignments, matched-budget controls and only one CPU thread. The user prefers autonomous continuation without routine confirmations.
+**Mixed camera results, 2026-12-25.** [Protocol](research/mixture-protocol.md) 5689282, CPU code bcae6c8, scratch runs/mixture.72wVb32q. Exact weights beat equal weighting in all six pools. Gain 0.00006252° missed the 0.0001° threshold. Four partner scenes passed the exploratory budget screen. No GPU jobs submitted. The user prefers autonomous continuation without routine confirmations.
+
+**Next action.** Run the [reverse-training diagnostic](research/reciprocal-protocol.md) from the same caches to investigate the strong +x asymmetry.
 
 **Previous baseline study.** See the [results](research/regime-results.md) and [protocol](research/regime-protocol.md). Job 28370 ran from ea7de73. All eight fresh pools passed feature verification. The [replay guide](research/regime-replay.md) uses private scratch runs/regimes-28370. Never commit model features, projection weights or credentials.
 
