@@ -77,6 +77,8 @@ def adapt(heads: Projections, samples: list[Cached], order: list[int]) -> list[f
 def run(output: Path) -> None:
     started = time.monotonic()
     torch.manual_seed(SEED)
+    torch.backends.cudnn.deterministic = True
+    torch.use_deterministic_algorithms(True)
     torch.backends.cudnn.allow_tf32 = False
     torch.backends.cuda.matmul.allow_tf32 = False
     design.validate_splits(design.TRAIN, design.SCORE, design.DEV)
@@ -141,7 +143,14 @@ def run(output: Path) -> None:
                     assert evaluate(heads, [check])[0] == post[0]
                     heads.load_state_dict(initial)
                     repeated = adapt(heads, selected, order)
-                    assert losses == repeated and post == evaluate(heads, queries + dev)
+                    repeat_post = evaluate(heads, queries + dev)
+                    deltas = {k: max(abs(x[k] - y[k]) for x, y in zip(post, repeat_post, strict=True))
+                              for k in post[0]}
+                    deltas["train"] = max(abs(x-y) for x, y in zip(losses, repeated, strict=True))
+                    print("Repeat maximum differences", deltas, flush=True)
+                    save(output / "repeat.json", deltas)
+                    if losses != repeated or post != repeat_post:
+                        raise RuntimeError("first arm did not replay exactly")
                     print("Full forward and exact duplicate arm passed", flush=True)
             save(output / "arms.json", runs)
     heads.load_state_dict(initial)
