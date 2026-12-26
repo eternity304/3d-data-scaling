@@ -20,6 +20,18 @@ class DoseTests(unittest.TestCase):
         self.data = Data(self.w, x, target, x[:2], target[:2])
         self.panel = Panel.anchored(x, target)
 
+    def test_closed_form_first_step(self):
+        import torch
+        from omega_pilot.direction_run import direction
+        from omega_pilot.rotation import optimizer
+        w = self.w.clone().requires_grad_()
+        g = self.delta[0].clone()
+        g[0, 0] = 0.
+        w.grad = g
+        optimizer(w, "adamw").step()
+        torch.testing.assert_close(w.detach()-self.w, direction(g, True), atol=1e-14, rtol=0)
+        torch.testing.assert_close(-g, direction(g, False))
+
     def test_gradient_and_scaling(self):
         import torch
         from omega_pilot.dose import check_directions, gradients, lengths, match
