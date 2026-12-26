@@ -66,3 +66,11 @@ Job 28339 stopped at the first exact arm replay assertion after 40 verified forw
 Job 28342 completed from f62f73c. Duplicate losses and metrics matched exactly with deterministic settings. Across eight contrasts, raw gradients predicted scoring rotation 1/8, depth 5/8. Depth cosine agreement of 8/8 was exploratory. See the frozen follow-up in the protocol. The next job uses separate /adamw and /sgd output subdirectories for a fresh-scene check, sharing one cached backbone pass.
 
 - Submitted job 28347 on def-jacobson from revision 4bffa4f. Check scratch logs/pilot-28347.log and runs/pilot-28347/{adamw,sgd}/complete.json before interpreting or resubmitting.
+
+## Fair-share accounting · 2026-12-25 21:46 EST
+
+Live Tidewater config showed PriorityDecayHalfLife=4-00:00:00, PriorityCalcPeriod=00:05:00, PriorityUsageResetPeriod=NONE, PriorityFlags=CALCULATE_RUNNING,MAX_TRES. All four B200 partitions and interac listed TRESBillingWeights=cpu=1521.43,mem=82.72G,gres/gpu=21300. For these jobs the GPU dominated the weighted allocation. Check AllocTRES.billing in sacct for actual jobs. Job usage before decay is billing × elapsed seconds. Queued time does not count.
+
+Jobs 28339, 28342 and 28347 together incurred 21,300 × 179 = 3,812,700 weighted seconds before decay, or 0.04972 B200-hours. At the snapshot, sshare reported RawUsage=3809034 for both the account and user, user FairShare=0.231788 and account LevelFS=0.484894. No before-run factor was recorded. FairShare is a relative rank, not a remaining allowance. An ended job's usage contribution decays by 50% every four days. The rank also depends on other users and accounts. No fixed queue recovery time follows from the half-life.
+
+Recheck with `sshare -l -A def-jacobson -u "$USER"`, `scontrol show config | grep Priority`, `scontrol show partition b200_b1` and `sacct -X -j JOBID -o JobID,ElapsedRaw,AllocTRES%130`. Capture a timestamped pre-run snapshot before scaling up. See Slurm's [Fair Tree](https://slurm.schedmd.com/fair_tree.html), [sshare](https://slurm.schedmd.com/sshare.html) and [TRES billing](https://slurm.schedmd.com/tres.html) documentation.
