@@ -1,0 +1,4250 @@
+{
+  "size": 416,
+  "patch": 16,
+  "files": [
+    {
+      "name": "clip-000.npy",
+      "sha256": "cd2e57d12936095164dfe2073114f29fca13b7c5af3825642d05dec8559c812b",
+      "condition": [
+        770000,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-001.npy",
+      "sha256": "9cb71710ab5f5c2abfe0a9cd0277ed892d00a3cef7225b6318b86084f2c71e72",
+      "condition": [
+        770000,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-002.npy",
+      "sha256": "307217a790aaf49391536fa6a9454e15486cdc37d4a0595b269e9666cdd5770d",
+      "condition": [
+        770000,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-003.npy",
+      "sha256": "e7df545d3f4f4a70a65d6aa3fa49d56c97534d1f97e9e49329d05e4f72c87697",
+      "condition": [
+        770000,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-004.npy",
+      "sha256": "7f7d9e90b4dc4b6614a3130d19741e60a6de46ab6ce12c798cb2345929e80a71",
+      "condition": [
+        770000,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-005.npy",
+      "sha256": "6564598f8858aa58e71dab342bceca651512eb9f251711c87a6120b1aac07328",
+      "condition": [
+        770000,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-006.npy",
+      "sha256": "02412da598c843a9b0b300b1804b91db7a397e623cf4806f4fe23482c79ddee5",
+      "condition": [
+        770000,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-007.npy",
+      "sha256": "394bbc1981fa08869abf1721c93d03420a0d0a41ac4bacd346a0fe9aef2b5e35",
+      "condition": [
+        770000,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-008.npy",
+      "sha256": "e06406e7f5a545aa1e37eb694224936447fd80161aa11d083c66ccef5528a3fe",
+      "condition": [
+        770000,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-009.npy",
+      "sha256": "4b49453de6fd93677bc1fa721c34ca5f118ca81035e85c678673142f5ffa97e0",
+      "condition": [
+        770000,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-010.npy",
+      "sha256": "ffb72c1611bae0cf54756bf14f5cba0742bc07ab933b1dbb2b4fe2975fb7fccc",
+      "condition": [
+        770000,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-011.npy",
+      "sha256": "16c182077b4bb251e8d46d6b70935143aa7d4ff9a08bfb5dc39142a8d1dd8608",
+      "condition": [
+        770000,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-012.npy",
+      "sha256": "b7ad98a21cdffcc88a509f7fc97adaedc90e781d3d1ca8261b6b08867b2f27dd",
+      "condition": [
+        770000,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-013.npy",
+      "sha256": "d8ade59ff6270f9a51e15dea8e969c7d88618d47d8ad44e6fdc8b2931aa9a9af",
+      "condition": [
+        770000,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-014.npy",
+      "sha256": "cd8cc66e0df4fcb204563cacff261f8d42c0ea6617666915b970fcf47937e131",
+      "condition": [
+        770000,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-015.npy",
+      "sha256": "0c9f5c9f736f0fb6158448aa0493b5ee94b1aeacd7e993d1b87beb0a133894f5",
+      "condition": [
+        770000,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-016.npy",
+      "sha256": "685aa8cb8cc9d256d07b9ea8cab0a092e567584423c4bfbfd73a1537c4f955c2",
+      "condition": [
+        770000,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-017.npy",
+      "sha256": "196a7803181922bfc9951d6eb51e12c024ca62689067e6970b9c705d2e7165da",
+      "condition": [
+        770000,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-018.npy",
+      "sha256": "6003688d548b8d14bbd5a884f551f7c69c8bdbfd5b4c58cfefb915d8c2c735e3",
+      "condition": [
+        770000,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-019.npy",
+      "sha256": "fafc9112ca93b09c483a73619819a32059a50c97e1083cd684a2479ddf1145ca",
+      "condition": [
+        770000,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-020.npy",
+      "sha256": "e1ae589047376aa3ccea22e4cd2d9f517686354af174cc86712333dbc8c6b4ed",
+      "condition": [
+        770000,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-021.npy",
+      "sha256": "2d104d7c25e3ea2649969ec067d6f430882482890607198c9610fc4c4d7b2999",
+      "condition": [
+        770000,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-022.npy",
+      "sha256": "c5ee21855ad6a98031e6519fa8eb82df81d98e1e2a7645f7760e6beac2a869a2",
+      "condition": [
+        770000,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-023.npy",
+      "sha256": "c98085ca44c5dded4e055823fdfe7d9983d9d33951efa01831b8f0ade3adb00a",
+      "condition": [
+        770000,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-024.npy",
+      "sha256": "eaa7dc60fbfe5b0556321f61fe93b1e0d642fdf538f721abbc83b8a73726762f",
+      "condition": [
+        770001,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-025.npy",
+      "sha256": "9b98de91611b64207b5965578b380d8506f7ec7fba7157142750619bd3be09d7",
+      "condition": [
+        770001,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-026.npy",
+      "sha256": "701ac79b6f9b6c9747a459d1a40c9df5c463c639c1fa698be59d399603412a85",
+      "condition": [
+        770001,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-027.npy",
+      "sha256": "5b13557e6073b9ef68b40200aa492872fbbc64cc7c1fe18e577216b78a84513e",
+      "condition": [
+        770001,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-028.npy",
+      "sha256": "d56f0f6f5d7cde5498f5fee2ada93d4946accab9873440775db1e9d59160b21b",
+      "condition": [
+        770001,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-029.npy",
+      "sha256": "62408bef5121bf17a71b7520c43516936f2f4d6db21bd7dfd4568daa1cb78fed",
+      "condition": [
+        770001,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-030.npy",
+      "sha256": "1f960e3d96f752c73d2e99459517fc418375149c80c420e756abb71ff5212159",
+      "condition": [
+        770001,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-031.npy",
+      "sha256": "7c77359df2abdabf63a6a1e5fe628162cb6f96f0af5fb182a657bea42b2f13fa",
+      "condition": [
+        770001,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-032.npy",
+      "sha256": "ea7a406526e6e1fe8f60d950e67eed5a3af1358a5f5b335de5a6728dc8d193a4",
+      "condition": [
+        770001,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-033.npy",
+      "sha256": "36a7af4dd4e02321d5abdbb4a5c66dd0ba8359113fa6f2fa7f93798ebac41cce",
+      "condition": [
+        770001,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-034.npy",
+      "sha256": "b5728b0fc091c74cfcabc1db529b732718a7c779ed31f11a03cd18affe91c3b4",
+      "condition": [
+        770001,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-035.npy",
+      "sha256": "6ee56f9e27138d4c640168f4c89227384883cf3ef7b425677c618e291f2bdb58",
+      "condition": [
+        770001,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-036.npy",
+      "sha256": "5864b0bf35e21630972fbb81bf643e6dc18f306aead08165d0c495340405dfa2",
+      "condition": [
+        770001,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-037.npy",
+      "sha256": "9bf8b346a67c00798e914a48b25b5e14ae82b58ec71092b03f0415bba0cdbf54",
+      "condition": [
+        770001,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-038.npy",
+      "sha256": "9730ef8caa860dd3afddc50f0e28c08295de4f7f9de8ec9d28140f79aa3fd1e6",
+      "condition": [
+        770001,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-039.npy",
+      "sha256": "f9723e63a2444643a7afa612b1e351213a392b4122ba19e7f6dbdd9c9f46b7b1",
+      "condition": [
+        770001,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-040.npy",
+      "sha256": "7ebad2de4bf8136cafe2b3558918dda9400180ce1667ba1260c6a510255c97c7",
+      "condition": [
+        770001,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-041.npy",
+      "sha256": "a18231894c5c4b289f8ac2caf3c063b87bb668b37a95efa266ed79abbc0a360d",
+      "condition": [
+        770001,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-042.npy",
+      "sha256": "e70c064c0e5742da58501d24a0d564a11d45e1ac94f78b591a4a46855af0ae7e",
+      "condition": [
+        770001,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-043.npy",
+      "sha256": "dac8ae3bfd3866f193d24f5eb35926531a70c751835563089a809963e21196b7",
+      "condition": [
+        770001,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-044.npy",
+      "sha256": "cc089d82a8ec69965e6afe17bf8cfb66a660dc8de0c5a59814f92b3fa0cd6e7b",
+      "condition": [
+        770001,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-045.npy",
+      "sha256": "ff2b1804233029d9f9076132b9636fc202d7beeb857525dffd5371bdc8e40a83",
+      "condition": [
+        770001,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-046.npy",
+      "sha256": "8cb5d603483cb9bdec3471d91a7524e792c925a28f623c81d8ecab09bd303c13",
+      "condition": [
+        770001,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-047.npy",
+      "sha256": "e0a5c80643cc5d8380a4790ed267dd3442211bdee2b4705fecda2b52244584fa",
+      "condition": [
+        770001,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-048.npy",
+      "sha256": "61db5ef6f48ba897cf40a96aba759da70b12ce209eca09935d23a8f0d2482823",
+      "condition": [
+        770002,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-049.npy",
+      "sha256": "57afc90bec9587090c4f53df9f3280cb8cefc411c3559f4dee8b737d6d75b953",
+      "condition": [
+        770002,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-050.npy",
+      "sha256": "7ad297ae85cefb39cd82c2044fed6cf46a90776cbe345a4bde1543c734d00f7d",
+      "condition": [
+        770002,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-051.npy",
+      "sha256": "94353a988673a91bcd9226a7fd82299a8deb41ff1dd8e159ab766f99faae0712",
+      "condition": [
+        770002,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-052.npy",
+      "sha256": "34a04e534700e254d7d8c04dc1cfbddab7d3e70fdb62f54a512e602cdf9f250c",
+      "condition": [
+        770002,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-053.npy",
+      "sha256": "a5ef6742ba2d0d619aba6a32a2d3eb7633f6c8e2ec1c108a1c7d955ea02aaab4",
+      "condition": [
+        770002,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-054.npy",
+      "sha256": "d30a818828a904522e3aa790150a903bcd15c665e905236d8d8f726579984589",
+      "condition": [
+        770002,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-055.npy",
+      "sha256": "7a9a7d4ce471fe26fae3df1e317944aea10ac6d72437f5cd9a7b539f7cc0684d",
+      "condition": [
+        770002,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-056.npy",
+      "sha256": "b23c8231f1798474fa449309f3822913027eba8dbfd69361d5c5405058882992",
+      "condition": [
+        770002,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-057.npy",
+      "sha256": "0b286c61d1773911a45c219fe441d91d7fd653a810879d715851a9f310f760af",
+      "condition": [
+        770002,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-058.npy",
+      "sha256": "70cf38c8d509479c47786fd57178691ca10a0cc9102436b2185f37ab1d9c8503",
+      "condition": [
+        770002,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-059.npy",
+      "sha256": "9a49d4a352ecac31bb41add54a2345c74b45dae3b4c5bd627acbeb5972b6ce29",
+      "condition": [
+        770002,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-060.npy",
+      "sha256": "7b4f291f78617cc6f84adc86e5a4163594a5469859dda3a013249484ba3544c9",
+      "condition": [
+        770002,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-061.npy",
+      "sha256": "001e25dc33bc34b4acb451fcae84e7f1f154148604da20acb90848474e0ab819",
+      "condition": [
+        770002,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-062.npy",
+      "sha256": "b2dd0b1bca5976bfd4820c408ac24178c5aa70a9570d0857202dc38a2242c8d9",
+      "condition": [
+        770002,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-063.npy",
+      "sha256": "62436ed3476e6c6def539ebf71c46bdecba218906e1400b9129c3095051faeb4",
+      "condition": [
+        770002,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-064.npy",
+      "sha256": "87ee9f39433455ee13ba152fe40ae885c42f2c00dc8a81bd17a901651628d893",
+      "condition": [
+        770002,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-065.npy",
+      "sha256": "d8e8a78a00ae069e433c711757bd5929c1097ab74e44fecbfadd910e22bc45b1",
+      "condition": [
+        770002,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-066.npy",
+      "sha256": "fdac4dade55e9a5d2fafce8a3a68a7204a263533cfeccf74b61f0c5a7e7916bf",
+      "condition": [
+        770002,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-067.npy",
+      "sha256": "810a6ebabed36babc3d27c3ae42de2459c11fefa686b087e7c4de63b0e4cf817",
+      "condition": [
+        770002,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-068.npy",
+      "sha256": "eee8eb34fb741152e7e92893183469640b7c6743c94e720b4c68f00113c20cec",
+      "condition": [
+        770002,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-069.npy",
+      "sha256": "9aaf46bda18f9899a34654fa20c51d34e2ee2a68cbc09d724514c068134e6d65",
+      "condition": [
+        770002,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-070.npy",
+      "sha256": "e4cadc46b4c99515f9d889473be721f9ae3d87f36c8398bb97569ce8f81e8a3a",
+      "condition": [
+        770002,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-071.npy",
+      "sha256": "ed6f73d842a059d5abe99465a89e0fd7765b0eb42820e8c2b1e195fa848c8540",
+      "condition": [
+        770002,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-072.npy",
+      "sha256": "23e29f03cd0b4acae8dced6cfc891f1d8899cd72f924af53119f44fc526a42f4",
+      "condition": [
+        770003,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-073.npy",
+      "sha256": "6e8824aea22b125a147c530a5b1000c02df34341dd97ee9ef1deb9762123366b",
+      "condition": [
+        770003,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-074.npy",
+      "sha256": "f7fd5b31ae90b3540ff2ad908f98197c312506a292f8377fdd7fed71c80d964d",
+      "condition": [
+        770003,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-075.npy",
+      "sha256": "8d69b646fc3f3c338862d7bba051d5c6f650d4179b777a7ab3b917121b212d87",
+      "condition": [
+        770003,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-076.npy",
+      "sha256": "afa274ca040699b7ba5ee119d717a2660aeedd1b9ed4c88b4b5f1a4010060902",
+      "condition": [
+        770003,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-077.npy",
+      "sha256": "9e7c3a3ae5da2ad1eb0fb2ba2323433dd4fdfec03e20e6f5d988bf1579a49c57",
+      "condition": [
+        770003,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-078.npy",
+      "sha256": "bde24d401f442776b5c0e75fd8bef1264f78a03404f68dd2cad5537ebd7e8ff1",
+      "condition": [
+        770003,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-079.npy",
+      "sha256": "49ba7794a85777eea58b06d15bd80656f448b48c02c8cc82f9fe38ec0b4be4db",
+      "condition": [
+        770003,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-080.npy",
+      "sha256": "e17281523c94ec2c87b6e95695a4453953e4863a5c56a1f9e643ab7190965b09",
+      "condition": [
+        770003,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-081.npy",
+      "sha256": "e94cd27ffbf144182191885662ab98e5cfc1933cb806c0b71bc5c29dcf57e9a0",
+      "condition": [
+        770003,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-082.npy",
+      "sha256": "b2bfe745050c36d4c5ea494c8b9131607cae69940615d178f47cf4981cb09e7d",
+      "condition": [
+        770003,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-083.npy",
+      "sha256": "c1a2da379dbbf769e8206d6d86c3fcee86b701e955be0f5faba6a0b0f613903c",
+      "condition": [
+        770003,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-084.npy",
+      "sha256": "314cda607f13f275096f7510af728c37127c974918a005e0202d82020f96fe1e",
+      "condition": [
+        770003,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-085.npy",
+      "sha256": "d3e45b4eff4059b504495228f0086225ccf521266856ed4b94ef750d605ccc20",
+      "condition": [
+        770003,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-086.npy",
+      "sha256": "e9cf895edd4b5e5bbe4aa317a2d8d99da0f680711b0426477f29e4a8c3dcdb3a",
+      "condition": [
+        770003,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-087.npy",
+      "sha256": "0309104f963f1cbaf215011ceff19b19c503720731fec0e74a9aad00390dbb8f",
+      "condition": [
+        770003,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-088.npy",
+      "sha256": "70d5853d56d503bf4381612ca12979ab0e24f58bb0f3519a2fb28ff8fe3c5b9c",
+      "condition": [
+        770003,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-089.npy",
+      "sha256": "02db75d3163c00494542d52dcd49fd35d7f181fbba0b087147d4327eedb4c189",
+      "condition": [
+        770003,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-090.npy",
+      "sha256": "2f3c89ad825ed18b3e827c4a72318847a715d78867183a10bd54e191c1e7ee90",
+      "condition": [
+        770003,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-091.npy",
+      "sha256": "9f8ed2f0241f6b8fb53929d2428b93888ddabe673437ac49875e49551338c04b",
+      "condition": [
+        770003,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-092.npy",
+      "sha256": "06ff3db70ad2276776d1ce71cc4d028f6e359e24dba8ebc83005988a6e5f760b",
+      "condition": [
+        770003,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-093.npy",
+      "sha256": "0c74496d38aa570161f567e45736641fb72f9a54193ec0c0c1ca4e633c2eac85",
+      "condition": [
+        770003,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-094.npy",
+      "sha256": "23580df80b9b1dd847fb6ca7a1938d577d582936a9a4f663268122a91759615d",
+      "condition": [
+        770003,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-095.npy",
+      "sha256": "b40626ab264482540002218a069998d08fc876f93d49d99a047b1729278b4a7d",
+      "condition": [
+        770003,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-096.npy",
+      "sha256": "2d4584b136c3a2ae9530a9cb517b77cfa9e7115c7832471a9a3ff524cce3d853",
+      "condition": [
+        770004,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-097.npy",
+      "sha256": "c40e84a6bbe3c55bc9f883e16c17f24b9ae6ef97b36490aa727a568bc02b8078",
+      "condition": [
+        770004,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-098.npy",
+      "sha256": "6502d07ab8475902dcc36b0df84a6b2a51e1f1b700c68206b191095f1777bb6a",
+      "condition": [
+        770004,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-099.npy",
+      "sha256": "e1eafe8923c29de662a34721780a26a70db939dd0a8f169041b82ddaacdcd9bb",
+      "condition": [
+        770004,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-100.npy",
+      "sha256": "eb385a63d07fa176f978ea3e55abe526892d86f20043eeadbe856d69eba69527",
+      "condition": [
+        770004,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-101.npy",
+      "sha256": "20c3b3ca351ee6a525ab609e4df23f50f7ceeda8048d5c304fe8ab6ad1a541a6",
+      "condition": [
+        770004,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-102.npy",
+      "sha256": "287f1e34242c155b5ac645ba61b0843d708969b43b21b6d4b14952ece6011311",
+      "condition": [
+        770004,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-103.npy",
+      "sha256": "3448cf4340edbec199d0dbd627e8abc2be5524a635a429481c92ce15c3bc115b",
+      "condition": [
+        770004,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-104.npy",
+      "sha256": "fb88f2cb9e91607c795cef0fd12fe9a15323b36254666c7a2d062f57fd6bc969",
+      "condition": [
+        770004,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-105.npy",
+      "sha256": "aa2f6d945e8d4472b0d04201b877cb7824c3a04149b2b1295bebba71c6987a16",
+      "condition": [
+        770004,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-106.npy",
+      "sha256": "61c2fa853f8ef4216e9e451293856b186ee29901c9060a29ce7c0dd21e2747a7",
+      "condition": [
+        770004,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-107.npy",
+      "sha256": "a290fe08d763f607bc0d822f90f3d9147eca1c781dad4d82a798aa3402be4f07",
+      "condition": [
+        770004,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-108.npy",
+      "sha256": "42e793aafbd0967736612d620a783fb2d6b8ef7a66b3b707882470f0e48032f7",
+      "condition": [
+        770004,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-109.npy",
+      "sha256": "179e6292893237cf98acf42b73d759c51c337f07c25d2514e69626b39cf680e2",
+      "condition": [
+        770004,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-110.npy",
+      "sha256": "b5337a9676acd23ddba2a1df4d45be4420c0ef72afb02ed091291509324bf717",
+      "condition": [
+        770004,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-111.npy",
+      "sha256": "932b361de08ceaee56b9b14bd4dcc71e5795c3416607848316fb7760fbe88ef1",
+      "condition": [
+        770004,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-112.npy",
+      "sha256": "6d1874142629be7044a8246f6ddc6babe8065d73ee22a1c591ffc1448c78984f",
+      "condition": [
+        770004,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-113.npy",
+      "sha256": "3bbd8de970a8518e6e16447efec0f2a64f5cf1e1a2d75a9d01f9719824fd5e86",
+      "condition": [
+        770004,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-114.npy",
+      "sha256": "6be7958e8fdfec940ef6b02a9dee82bc19d8398d5116a86349a2104b4e1240f5",
+      "condition": [
+        770004,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-115.npy",
+      "sha256": "4ff6616f2196846df647f5b01551dff2402aefe296e48a780c52653c443878bf",
+      "condition": [
+        770004,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-116.npy",
+      "sha256": "a557124e9b3604e9532b27ea70f494e669417ee998cbbf629543ede3971ed337",
+      "condition": [
+        770004,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-117.npy",
+      "sha256": "3dac3a4304376d85d7585a4907fb0887a9c990a76fcca7b7635625033bb4299b",
+      "condition": [
+        770004,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-118.npy",
+      "sha256": "53e4e26527bae3fcc473691dbfb085d9633d8e6002aaa80ed2359658e1a795cd",
+      "condition": [
+        770004,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-119.npy",
+      "sha256": "1d96f0b66d9a76483bd20c35bc5aa2b5e8490409f06917c61d324cc1a23a9959",
+      "condition": [
+        770004,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-120.npy",
+      "sha256": "d1e5851900bdebb88629a1a3f6fe87abe8c736da5a3ba1ba208f5bc2f2a358bf",
+      "condition": [
+        770005,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-121.npy",
+      "sha256": "3e27d19b34b584ce0d5d85f859613e9ba70bea5defb4f00b1e21191212f2b4d7",
+      "condition": [
+        770005,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-122.npy",
+      "sha256": "0510a9b9a3fbc71a1f51a42ee646e7e29c9e3d1ec202cf95a6a3e1c597c3d551",
+      "condition": [
+        770005,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-123.npy",
+      "sha256": "589c90b648953857b8441a5596687cdf3bfb6ec7d46de6ed1a516eeaca92a807",
+      "condition": [
+        770005,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-124.npy",
+      "sha256": "34bd8e87c083c7b6ef45ba2c55117cbe6a4a62a26ba28cdc7681ef84177181ec",
+      "condition": [
+        770005,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-125.npy",
+      "sha256": "225eb8bf88239e06820bcedfa50a8e20ab33fec150d1a0645cc674ca5267d797",
+      "condition": [
+        770005,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-126.npy",
+      "sha256": "be522ede0e9c2991355c190e609ae6e4c81f956d8babebab339f5b48eadff4a7",
+      "condition": [
+        770005,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-127.npy",
+      "sha256": "0f1bad8801b7027fadfb2eaa222fcd832f56add91bfc90a2feb55dadb0887932",
+      "condition": [
+        770005,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-128.npy",
+      "sha256": "17a1bd6878e08090fb1c644bc7ea02130429cb742569b0801a5eddb9f841488d",
+      "condition": [
+        770005,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-129.npy",
+      "sha256": "8dd7406fb79e709bba0e876976d4e08ebe56be5f6d3a562baf8c824fe78c6f25",
+      "condition": [
+        770005,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-130.npy",
+      "sha256": "a53d30c32ca48f4d54bee311d43a408c5f23b5e8f431ac724fd033f2f1f51d60",
+      "condition": [
+        770005,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-131.npy",
+      "sha256": "0f4e06e2b432b143b42c33bcbeca7115fefa516ad789dea72f314a3b2f034b07",
+      "condition": [
+        770005,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-132.npy",
+      "sha256": "d5bac10f8eb52bed1b572605d52060e4eee25f8ed475c96be19c062e54904f64",
+      "condition": [
+        770005,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-133.npy",
+      "sha256": "e1bee42e43def04adb441d7627f59376fd176c0247d36bcee971d06604d43b18",
+      "condition": [
+        770005,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-134.npy",
+      "sha256": "2621c244396d9cf406d3deb6083653ecc1a94d69bb601b483e420e3b78a07dd9",
+      "condition": [
+        770005,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-135.npy",
+      "sha256": "211a6cec51e634b0d26764e5813ad8a7ab16349df8ef6ef3b798131a6d4a5ec6",
+      "condition": [
+        770005,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-136.npy",
+      "sha256": "46495d4290e2ed4850921d2e4f7c33150e2a428ffcf408e7a001a318f93f7434",
+      "condition": [
+        770005,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-137.npy",
+      "sha256": "7c224c3ece32b98ccffe4dc5f84e052a413c088ffcc5eb9558a21d96c787a0dc",
+      "condition": [
+        770005,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-138.npy",
+      "sha256": "0d0b349a568f322db8031eaf2f866b6f255f8304334cb2136da20031ad7ae13a",
+      "condition": [
+        770005,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-139.npy",
+      "sha256": "61253f0578760af037de92fef44d927f388ce40ca9837a7ea2703ab3041bfaff",
+      "condition": [
+        770005,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-140.npy",
+      "sha256": "1f1e43240723f142974549956fd00f4df73981a950d99606be1637547cf0edbb",
+      "condition": [
+        770005,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-141.npy",
+      "sha256": "fc7124d279eae23d2679b596e8c298436886d39b5b212a0b59070fda93e19061",
+      "condition": [
+        770005,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-142.npy",
+      "sha256": "656140269fd929134440570bbac64e7c7aa210061f32ea9adf4be8e585e8ddc3",
+      "condition": [
+        770005,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-143.npy",
+      "sha256": "ddc13bafa8b00be88fd934b1975c1d02b58a86fd0df4be5d37f4f87c6a2b28df",
+      "condition": [
+        770005,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-144.npy",
+      "sha256": "2f0d6e2249d1ea0468bfdb9ff8961969f774a6d8647ba4967dc331062ef968f1",
+      "condition": [
+        770006,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-145.npy",
+      "sha256": "9dfbb0dd25880e4b1fc640c8afd5720572a847033b52237f08632d7b108b9da1",
+      "condition": [
+        770006,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-146.npy",
+      "sha256": "916b3f6158c0c4bd502a24addf974d5e978956d71bcdb8253d04ae23386aa0ae",
+      "condition": [
+        770006,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-147.npy",
+      "sha256": "0f47661d0551b51ff0afc0c55d23b895a63172aa347789f797adb3b0d55254d0",
+      "condition": [
+        770006,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-148.npy",
+      "sha256": "752455da42256db8ba76db3c781b846c7b84682d88c4d83dd41217a71c8411c6",
+      "condition": [
+        770006,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-149.npy",
+      "sha256": "874ef273fa3ac89a707a7a7104c6178f221eed64fa0c609454d4daf2cc2d9392",
+      "condition": [
+        770006,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-150.npy",
+      "sha256": "185e81beccf7fd961489f9147f0b0bf5a52083cfcc4ee60113059f706407447a",
+      "condition": [
+        770006,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-151.npy",
+      "sha256": "ae7b7da040811dd6408a4f3e9dd8afe1e6a68af9b491ec010ba6845bb23b9db9",
+      "condition": [
+        770006,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-152.npy",
+      "sha256": "37a838d92531bd120a9ae9d61b220e8a68c611e86a39a804165bbcca89471bd3",
+      "condition": [
+        770006,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-153.npy",
+      "sha256": "72ac67688a5a49f34a5cc500fff5d80e0d766c321298425652d655e45aaba5db",
+      "condition": [
+        770006,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-154.npy",
+      "sha256": "12254288a6971ba16f2b3983915ac1c87bd2368c4d269aa31564cc01bfe53dc9",
+      "condition": [
+        770006,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-155.npy",
+      "sha256": "059fc38edc0c81f3118275acedeff30cbed9766d68731df3a6b918b5ca12ac75",
+      "condition": [
+        770006,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-156.npy",
+      "sha256": "720057f9720947deca454a0a93a613fc03268884f4c4d5a4b121e924ddcd35b9",
+      "condition": [
+        770006,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-157.npy",
+      "sha256": "5e565b0fe1e578dae86c8826578857bea29666580d3e9c38ed7cdc9f11f45b9c",
+      "condition": [
+        770006,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-158.npy",
+      "sha256": "2e80e9c7e20d87f799b3b6d5ceb42ef89508e9f4ce3a41b10a9c00d96c9748c5",
+      "condition": [
+        770006,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-159.npy",
+      "sha256": "d73b4cb745f5120577712ba025f13984b96e83a84444ed498c728ce1916c1a42",
+      "condition": [
+        770006,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-160.npy",
+      "sha256": "8cedd51f16ec5eb7656f17c6876e4c93e09608cfd81f1b20ea8089239b3dda85",
+      "condition": [
+        770006,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-161.npy",
+      "sha256": "b3d172ef8ecb5e552dab4b3100e102eb632b46932c698adb2807e2e731095719",
+      "condition": [
+        770006,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-162.npy",
+      "sha256": "ec6696c9ee5060ee119ff85fd67697d11fc14ca1d1451f8e5fa757009346d5bb",
+      "condition": [
+        770006,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-163.npy",
+      "sha256": "9e4d865d141426b1ee3b588515bae13b21d96209cb513bef284cd0c0b07da152",
+      "condition": [
+        770006,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-164.npy",
+      "sha256": "6f7394282cb0d85705cb8661ca693b2f0d39bc5e510d110082d9f06f8bbe4965",
+      "condition": [
+        770006,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-165.npy",
+      "sha256": "d5e40cb70d88bbcbf19f9042884810873a18583d5aca951b1e52108238fcb9f9",
+      "condition": [
+        770006,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-166.npy",
+      "sha256": "2b85f98fcff996e09206d1bcfbad62955f0611c49d29177beab8f0de1fb33661",
+      "condition": [
+        770006,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-167.npy",
+      "sha256": "db7032a7630b2e7e58c7d88299513bec96de6c93c9d8a804c1c51a4591c6f93c",
+      "condition": [
+        770006,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-168.npy",
+      "sha256": "26a0f32b56628d6c002a0fbe719fca6aa2c9f092c4a022ca1157406549ec6d08",
+      "condition": [
+        770007,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-169.npy",
+      "sha256": "53e50b1a1b31772df7d443530bcf0d64277854b8eb04b6d62ba8de38a016ed48",
+      "condition": [
+        770007,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-170.npy",
+      "sha256": "b3e17f74409cee2b61d4347242db3cef5386a6c1aac14b02fb8543e350c3bcff",
+      "condition": [
+        770007,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-171.npy",
+      "sha256": "6223443290c8ea1e41bda6af8e2ec2ef3e1544ca007882b19c628448f8c14173",
+      "condition": [
+        770007,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-172.npy",
+      "sha256": "d9b9b9a19c84e30d410b78e741cf5ced8c84709e914c36e4cf491098b67b5a18",
+      "condition": [
+        770007,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-173.npy",
+      "sha256": "24349c683a708b6485b2d8ae4dfb1d444d70c3e342f96cdf1cc4bfb9ea434135",
+      "condition": [
+        770007,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-174.npy",
+      "sha256": "3b2b8ae73b6b51abf66d6add0f38c7584914bbe3166de97ad19b93b1067ed445",
+      "condition": [
+        770007,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-175.npy",
+      "sha256": "74128e5d4e5ec48b2f266304edd6de7478894f25a52f77a68b7ea71613461310",
+      "condition": [
+        770007,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-176.npy",
+      "sha256": "0da681656078e2a7fc6362fed6d0975d34620b07f1b61d14c819c4212ea2fb37",
+      "condition": [
+        770007,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-177.npy",
+      "sha256": "639e6fd7a5e4b59190fcefcaec947fc9d813092be713c2df72966ddc762a4b63",
+      "condition": [
+        770007,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-178.npy",
+      "sha256": "5f7a16daece052e31322b5a8816b5f0b24b546ecb9bfe869905d0268e77428cf",
+      "condition": [
+        770007,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-179.npy",
+      "sha256": "11f14ff132fc3d6be3424e65725215ea520572df8c45b76792f12b25dc8e97fc",
+      "condition": [
+        770007,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-180.npy",
+      "sha256": "4f2cabe2d05b4e29e0e3e994522d132ac53cd21623f1cab9635c15ee7e500923",
+      "condition": [
+        770007,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-181.npy",
+      "sha256": "a0acdc5d583d4a571ccb70f3dec982644542d9fe8410e74c1104817950eff3ca",
+      "condition": [
+        770007,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-182.npy",
+      "sha256": "ad6ef42c9dc3a063f8143b173841f0bdb71b15e3d6d0a347f200d9f42774d2e8",
+      "condition": [
+        770007,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-183.npy",
+      "sha256": "0cd3df720519ab0a63417087105034570218c79a981a662e4ab92e477a6af65b",
+      "condition": [
+        770007,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-184.npy",
+      "sha256": "4fa0ae0274cdcc2a364a45aeb2ddd9dce1327336307782419abe375c7d718d4c",
+      "condition": [
+        770007,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-185.npy",
+      "sha256": "c4f8e44397956980b658057cbe1ea6ebaf24ba0dcd3303198f083ce5aad91603",
+      "condition": [
+        770007,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-186.npy",
+      "sha256": "298d4006052270632652fca6686a23dcf064ec40cbc92d044a15c7216a60b86c",
+      "condition": [
+        770007,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-187.npy",
+      "sha256": "a29a7a9751c83ce8650448fb736fcfbe32d0889bb55a7a781f0f5f0c1c146633",
+      "condition": [
+        770007,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-188.npy",
+      "sha256": "129f5d36d7815f7ec5b38e4ed0ab266720635e18ff0ff99e253cb7d34a2fb0f2",
+      "condition": [
+        770007,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-189.npy",
+      "sha256": "bb0ce08f761046fbc0077a2397ab147d099c058c6e75e6c367aa015ae0330b1f",
+      "condition": [
+        770007,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-190.npy",
+      "sha256": "b78516ffc1f612f78f149f96639096c49fd9d430d1dec2984c351509e032acb6",
+      "condition": [
+        770007,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-191.npy",
+      "sha256": "740792599a832d0b8b43a444aaa65c8ee808a278dc2235a6594c6b8782c08279",
+      "condition": [
+        770007,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-192.npy",
+      "sha256": "abce49da2e6816d51120ceb1986ab0f26f2ec8695b6c93fd034c9ba63c7a4ba5",
+      "condition": [
+        770008,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-193.npy",
+      "sha256": "bcdf260df662a6c15e66b517575ac2e472cc15e9da3e40ebf67ea0feb20e5a3a",
+      "condition": [
+        770008,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-194.npy",
+      "sha256": "5ddcf3f68f8a370e0fee4b111caa209158fefda264001beb12a1ba5b54f6f710",
+      "condition": [
+        770008,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-195.npy",
+      "sha256": "c80f5846cf7fa758508b863d187aa1df75742cb9be4ab1ecf40c80ab65b82e49",
+      "condition": [
+        770008,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-196.npy",
+      "sha256": "1407c8dfd2aaa167e43179d9f9f0365bec39fe556e6efec470ce64aaf832e5eb",
+      "condition": [
+        770008,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-197.npy",
+      "sha256": "70c1f4a6ede977d152ac6376146828b2500d534428846e84d51e9f7a3224fb19",
+      "condition": [
+        770008,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-198.npy",
+      "sha256": "513e2d30097e521fbfe5146b347c43e6bcfb106ac22c1c62be1fcaf8e3b871ba",
+      "condition": [
+        770008,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-199.npy",
+      "sha256": "d9a5ffb974e247625320fd75a2130ab641ed2d125604da82d5ed8e90864eee5b",
+      "condition": [
+        770008,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-200.npy",
+      "sha256": "2c43ceea387775817491a18464c30f6546cad9467049fc7a66164a3210f574a5",
+      "condition": [
+        770008,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-201.npy",
+      "sha256": "da06037cef737527b8f4804255a77c3b3558f336c06f857b9cd5fa3caf79ee57",
+      "condition": [
+        770008,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-202.npy",
+      "sha256": "e35f043e827e4c5e38d4689158076f42c5128ff4f1ca314d6ee8e29c976fb816",
+      "condition": [
+        770008,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-203.npy",
+      "sha256": "c311bdb67ea43893d87c2a6d2820aac68d75d802c115cda367c948577d178cca",
+      "condition": [
+        770008,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-204.npy",
+      "sha256": "c5bef3ee451d4be04fb93212c1ee695589b088fdc3e8122afd67ecbea46797e2",
+      "condition": [
+        770008,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-205.npy",
+      "sha256": "0e0424a22ec05ce28cbe3295c32ff2234837a9fbd893f19b89c4093e7d581d4b",
+      "condition": [
+        770008,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-206.npy",
+      "sha256": "46b27278a19726d3efbf44b3f247e07af7d9823a355fef0c9914b055028275bb",
+      "condition": [
+        770008,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-207.npy",
+      "sha256": "8752efe7aa9c413314559b15de79f663fc44ef5b3f3b6f14de7646b0c0afae1b",
+      "condition": [
+        770008,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-208.npy",
+      "sha256": "4e5e019123319dbe2c9075d818ec5480065a2be2b26be44f7cf829c9cbd3afc2",
+      "condition": [
+        770008,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-209.npy",
+      "sha256": "3ba72433b703676e67da7c486939459b41d01812d6b3882e4b3cb32334369533",
+      "condition": [
+        770008,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-210.npy",
+      "sha256": "ee3f69a3084110a7a71cf387f66655f5c9b2df392332af6d0ae4e656faa83682",
+      "condition": [
+        770008,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-211.npy",
+      "sha256": "09d6d904550417eadbdf10ff8513b0fb686db05e89d5754b84b48628596e0ad2",
+      "condition": [
+        770008,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-212.npy",
+      "sha256": "7467dfbdf48b51180366f5fb0fc633c7f7143b356154672e238fa8c48058ad5a",
+      "condition": [
+        770008,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-213.npy",
+      "sha256": "5602f53e8ab4b690668d782f751081163ef3ccaaf71d9bdf5c10c491d21bc450",
+      "condition": [
+        770008,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-214.npy",
+      "sha256": "e23ecdae7905d3e9bfae5f5872d403cf18f9b65e79385b23246c42b23f952b74",
+      "condition": [
+        770008,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-215.npy",
+      "sha256": "f23a07504968b385b7df80752800b11b4addae0a567b86812c066d3960443db7",
+      "condition": [
+        770008,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-216.npy",
+      "sha256": "1cf929870f0c357fc7d23919d9c753c918a260a0133c4c3068a1009d203047f1",
+      "condition": [
+        770009,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-217.npy",
+      "sha256": "4cadfcc256f0bf7c00320a5a6908ec0cac790b70f96c1546c6693d4e040b5fe5",
+      "condition": [
+        770009,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-218.npy",
+      "sha256": "e82c69a1a252980db389709a149db0a7c6a47c497081724966ee5c65cd2c1584",
+      "condition": [
+        770009,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-219.npy",
+      "sha256": "3b521c476bebf9ecf8f2291512165dc2e9a69f1d946decabfa8bc5e2cb02c5fd",
+      "condition": [
+        770009,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-220.npy",
+      "sha256": "f53f474507c114e901e6ddb8388136638007fcda0212c30c3715d962e723e7a0",
+      "condition": [
+        770009,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-221.npy",
+      "sha256": "925462b7ee0151b6628f4475b13f75602ae06c7b7cf023e7d1c088de01e30a31",
+      "condition": [
+        770009,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-222.npy",
+      "sha256": "1e5ef85c067a618a9b1070b79ad0e52a3123cbe896d67f1d9d63a59ab2ff7baa",
+      "condition": [
+        770009,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-223.npy",
+      "sha256": "b83583082d2abf71920ca6e4e67f4d39d75d99fc36fe8cfa0f748bc1317c8eb5",
+      "condition": [
+        770009,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-224.npy",
+      "sha256": "e4c7f58aafa05507b4984bb5c50cafaa154f872b3056cae843efda7b350171b7",
+      "condition": [
+        770009,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-225.npy",
+      "sha256": "e923c2c3537313a8af8d929d44eed0e0c800ecbcda8fe855e3853457bc0b3283",
+      "condition": [
+        770009,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-226.npy",
+      "sha256": "7563d9eea9c3b0a2f1047eccb86a00cce508770dadb8337adb2963bda27b82d3",
+      "condition": [
+        770009,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-227.npy",
+      "sha256": "98a19abf21b3db6a680f9f452181540e08f1106ec01cd5f9b1099e1c8b17fb4c",
+      "condition": [
+        770009,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-228.npy",
+      "sha256": "8581153d3c5dc3f76a6f5ca862bffa06608ad2d82b1a4a986bb9f2a223e91b08",
+      "condition": [
+        770009,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-229.npy",
+      "sha256": "1fb4d668ac5c212756519e007745ef2ab14da92cfb39221fb4770f527d3c88f9",
+      "condition": [
+        770009,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-230.npy",
+      "sha256": "b66de5f7e26c071d5f8ec9961a891ff4b5ac313b724757c96c12859efa71f665",
+      "condition": [
+        770009,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-231.npy",
+      "sha256": "7c72f455115803c0d6fda476a556082f5930f03ff93dbf1ad8e66ba902c0b709",
+      "condition": [
+        770009,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-232.npy",
+      "sha256": "f186f533949f8fc009ffb1c828631e62f799db6b86937c191688f5976f0f0f8b",
+      "condition": [
+        770009,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-233.npy",
+      "sha256": "bb5525276a1677631763fbcf76eaa6084b4fd0cda435f6673f539f9aa9641a49",
+      "condition": [
+        770009,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-234.npy",
+      "sha256": "50f3e4ae43404b9944f09a196c8f07b62bb14e033f01f2a82ef1e01f23d9ba11",
+      "condition": [
+        770009,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-235.npy",
+      "sha256": "40319497d5041e38776486de95723fe2e25da09378fe24778c498494f5d2928b",
+      "condition": [
+        770009,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-236.npy",
+      "sha256": "52c63805a0715245cc8d9992037bb2b46e49d188ed630010e198a4f5b0d40fd8",
+      "condition": [
+        770009,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-237.npy",
+      "sha256": "1ba95950f66175625c9ecf33e51ad2c46be4a285c022ff46d045bee9547ac8c9",
+      "condition": [
+        770009,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-238.npy",
+      "sha256": "87b11da88206b4bca1380e95d50b673ae85cbdb1fb3e351c7e02cecd844ab105",
+      "condition": [
+        770009,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-239.npy",
+      "sha256": "7f1cba399ef4b44a8c2dbde0f74e0a13ac4a580a2b812d5939c2ee5b8308b492",
+      "condition": [
+        770009,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-240.npy",
+      "sha256": "2c373649116d81d3f174e7d0da7c8dbd0f8aa7475ebd0f798d1802e41bd7d06e",
+      "condition": [
+        770010,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-241.npy",
+      "sha256": "b1d374f6077e87d106fdd0c35951f40e16befd466d8b2cad4ca12b21e4f19fe5",
+      "condition": [
+        770010,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-242.npy",
+      "sha256": "194dc004b4c8385f773bf6fb58f44228f845e937a6f61c03d61411e2dfea0895",
+      "condition": [
+        770010,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-243.npy",
+      "sha256": "5933badbaf5cabaec04bcdb899205ddc6a76d79983dc91524b9564ebc880a012",
+      "condition": [
+        770010,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-244.npy",
+      "sha256": "dd4ab8dfdffdb6c4787ea1d009aa548f20f26db134287b3bb38ff35237a72776",
+      "condition": [
+        770010,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-245.npy",
+      "sha256": "9a0d4d459ffedae84458baff8db6c8de52ee3b6561248c61a054923c0c53a968",
+      "condition": [
+        770010,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-246.npy",
+      "sha256": "de4703b267c4e20677b512412d0ddf80262a3197f8266fe42998d57fc817d581",
+      "condition": [
+        770010,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-247.npy",
+      "sha256": "01cb419e39379e072ac13fc67c8cd2bde67a82d34a1ae6f6776b0bee4e092405",
+      "condition": [
+        770010,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-248.npy",
+      "sha256": "28e677144531423ce3be77b1da7867e536829ab8d1365c6e60adbec2d36c1cc3",
+      "condition": [
+        770010,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-249.npy",
+      "sha256": "26667f93b04307e782f3976067acb838a58ee4f2d0eaf293210cb0f87ea4ab9b",
+      "condition": [
+        770010,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-250.npy",
+      "sha256": "23ed620fbf26862160264d359471a66e75539a3e06f656b5191721c833489a07",
+      "condition": [
+        770010,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-251.npy",
+      "sha256": "a295456088582b3b5fee850991381a426ea70ccc3ed40aa29e4e95632968b012",
+      "condition": [
+        770010,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-252.npy",
+      "sha256": "19a289a6abd34bd99795ee24748882e131f55ea8af6db8286ee9dc6e56b16719",
+      "condition": [
+        770010,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-253.npy",
+      "sha256": "e4ddbe40c28754790f4815c4bc35036b4587ba83ef3f8bb1d2a64478837c1fe9",
+      "condition": [
+        770010,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-254.npy",
+      "sha256": "e589c56edbad6aeaf1b4307c45267a7d03eddc23a285c010b094910b6cd538d0",
+      "condition": [
+        770010,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-255.npy",
+      "sha256": "d5d87420f43267559ba66fe65e60c6b5c48ae06e3d4305387193d95399c11168",
+      "condition": [
+        770010,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-256.npy",
+      "sha256": "5a736e72f205065942b70d639770f4d56c598f09ec765c6b8f70d9fae10f88a6",
+      "condition": [
+        770010,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-257.npy",
+      "sha256": "b27887e4cbff198f96d052289704399fc9e6ce8c60be50780fc9cff8ab19ae4f",
+      "condition": [
+        770010,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-258.npy",
+      "sha256": "d15c0572a2f1d2e22f3ff242548e6c217e5e86cf70924c0cd0cbb940893e91e2",
+      "condition": [
+        770010,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-259.npy",
+      "sha256": "8898330a72dfbfeabd08c0bfd170310fe49070994ea28199e4fc5e5e41235716",
+      "condition": [
+        770010,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-260.npy",
+      "sha256": "1057d80bf4f83905f61be6707d1700ed5e8d6bbaf0f98b74ed59b7430e6c63d5",
+      "condition": [
+        770010,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-261.npy",
+      "sha256": "365698e591ea6856679eb0d0b7e57f28ed2043a98ed55e7d6d6f56470abcfca0",
+      "condition": [
+        770010,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-262.npy",
+      "sha256": "4ed3aa8a9e57be66a32eeccadd2f2e35e5adb8493041e8cc7721d32c3a88e97a",
+      "condition": [
+        770010,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-263.npy",
+      "sha256": "1885cd974c6fb39b13a11b32b2d2ea5a5027f4b55e3f412ce2b24eca193d1a50",
+      "condition": [
+        770010,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-264.npy",
+      "sha256": "71d74a185ec5f1a042ab3470143416f2b00317debf10083c9f07b08c6f21a986",
+      "condition": [
+        770011,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-265.npy",
+      "sha256": "aa2f737894be2a61c75002ca8f889ed8a00ae84499400b7004f32b6a33f37904",
+      "condition": [
+        770011,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-266.npy",
+      "sha256": "0a2f7a10ede8fe04611bbc94e75e5c6f6b38054ad4e2dba62ed6b0a365a9863d",
+      "condition": [
+        770011,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-267.npy",
+      "sha256": "2e1633d0548c2d9ec90ad85e62bb649011fad70c3be6dd4e1030c7d02f5a7457",
+      "condition": [
+        770011,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-268.npy",
+      "sha256": "9d6218a895fe863680462ba133675b7becb245c0f0f4ac521a4f0b32a8774396",
+      "condition": [
+        770011,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-269.npy",
+      "sha256": "80b51b51e0b7a7d8495c64d5fa4f1fc91a28e82e38d8ea3a64047902d01f31ee",
+      "condition": [
+        770011,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-270.npy",
+      "sha256": "28333aa1a1a7040c7ec904f45d9309cebcb1452c3d37667dcba4cace4172b04b",
+      "condition": [
+        770011,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-271.npy",
+      "sha256": "a7fddc27d12e5f676deb7950eab664ad8dba433b5195fa5ce8209f2dc893dda2",
+      "condition": [
+        770011,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-272.npy",
+      "sha256": "c68054baf1eaa33af578fb05439fe84664bd91afbe2504b461c1744160bb8a6b",
+      "condition": [
+        770011,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-273.npy",
+      "sha256": "9624f77d579eda174edd3016587545c5f8b921a480000bcaa7f6947d8e2f3a4f",
+      "condition": [
+        770011,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-274.npy",
+      "sha256": "e7e6f25f34b4e8bf83b3b06b9bd87b83b81fcb6500b6e11f0ca4f169aa722e0b",
+      "condition": [
+        770011,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-275.npy",
+      "sha256": "fcf78f16ca63f93dd020488d9acf55b8f6a1499c6700a4a188bb673cbc6b3c72",
+      "condition": [
+        770011,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-276.npy",
+      "sha256": "1c88b2c6d438801fcd45ee1e7d5e77cfb8879842dc370891acae8fe7ac7abd77",
+      "condition": [
+        770011,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-277.npy",
+      "sha256": "3e5ab9955ffb6a972479392b0735239341fb9115fc48c395ce65076a167f5fa7",
+      "condition": [
+        770011,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-278.npy",
+      "sha256": "ea2ee21f8905ecdb4c8a17021628575ffc94b34ae0970010c1d95ca09edd8d35",
+      "condition": [
+        770011,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-279.npy",
+      "sha256": "dfd0a5e94df512be5fab02086828e82699f31d198fdcb0a2980ae18638058965",
+      "condition": [
+        770011,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-280.npy",
+      "sha256": "ed69dbf177965addfae28a246b1b75ebc36d4a68768cc115c76978894878150e",
+      "condition": [
+        770011,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-281.npy",
+      "sha256": "27639f0d53a24d33f2b1c75451d8d55bf3becd26b429ea29ad39d2de9e2d2a31",
+      "condition": [
+        770011,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-282.npy",
+      "sha256": "65895cee48b1d15cd27c7e2ddd4dbef21d833f2983248031436c4cb8ac757fe2",
+      "condition": [
+        770011,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-283.npy",
+      "sha256": "c36db349e27891c8b229c15183c4f647adf85213fb06d068bfe3fe614c0af54b",
+      "condition": [
+        770011,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-284.npy",
+      "sha256": "7a0b772fc361168293e51425f9acf1c8ec1130f329e71b8ce7030d22f82fcb5c",
+      "condition": [
+        770011,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-285.npy",
+      "sha256": "17cee32acab7732d7b905a48f09fbdfa2287332bde9e56286c14371c56f499c7",
+      "condition": [
+        770011,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-286.npy",
+      "sha256": "43411ea430025cdbdf5bdd4094aca35d4c28759b2dcbbcf1444b267b4dec99f0",
+      "condition": [
+        770011,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-287.npy",
+      "sha256": "bbe817a024710c38754a062d205b6fe1c6871c39f255c281a765969eba16d49d",
+      "condition": [
+        770011,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-288.npy",
+      "sha256": "0dfb0bffc7ee6495a382dedc5d1373831275cd597eb61ba70e8c43aee892e995",
+      "condition": [
+        770012,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-289.npy",
+      "sha256": "afab8af2b2f695b7096b38df2ad3c0de3820f10c3dd5a3a4047538367fa06582",
+      "condition": [
+        770012,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-290.npy",
+      "sha256": "ab4943bc01d7760c194fd1203975685b508781b2bd03b276907b70f8974b0417",
+      "condition": [
+        770012,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-291.npy",
+      "sha256": "0aa175ef20d44a0b3a518d765c0ab917b53743508a674701e5e1c68282499d8f",
+      "condition": [
+        770012,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-292.npy",
+      "sha256": "6fbbef4e610d5c2b4134865dded94613c769aa44e03534acef33986b4cd62a06",
+      "condition": [
+        770012,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-293.npy",
+      "sha256": "9284f3c5c252abcf991dc569bb77d5d7910f185615b35657b9784bebee3dac9b",
+      "condition": [
+        770012,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-294.npy",
+      "sha256": "155bfd66efde17c2910c391abd0c62e6913d4348ba75a51b3755495c7e021f22",
+      "condition": [
+        770012,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-295.npy",
+      "sha256": "23b68de4f2aa2a6b7c233f6095229f97456cc504f2e3b61ba0fedc589a595b2a",
+      "condition": [
+        770012,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-296.npy",
+      "sha256": "af1763ef7074d990a7c759607f77c1a7ec28bb2b98af9b5cc54001995196ef27",
+      "condition": [
+        770012,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-297.npy",
+      "sha256": "2fde875e267228afb5e89bb7e5c65b37feaa6169b8cdc9593c0895dea8353d11",
+      "condition": [
+        770012,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-298.npy",
+      "sha256": "c5870bdcdc31d7e1209dd5b3be5589a619b9f3ea9fc0bd8b1a491595b5a9e030",
+      "condition": [
+        770012,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-299.npy",
+      "sha256": "b3472235eafc8a0470f659ddbe3f63d50346ee3344e04f9a96da44c0c4a8457c",
+      "condition": [
+        770012,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-300.npy",
+      "sha256": "67d14418a25cbf460707041c8afa8e1d263319ccb55a0d636f8c8ed46c60bac3",
+      "condition": [
+        770012,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-301.npy",
+      "sha256": "6a938d402aba10ff81ee132edde7863e4b0c798187de1de90374be7ee20f959d",
+      "condition": [
+        770012,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-302.npy",
+      "sha256": "58a5a770afdd8e05dadb351746e99228df352144063bedff23c22b19c08ce3b1",
+      "condition": [
+        770012,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-303.npy",
+      "sha256": "1399814605d15d1681dd7bac1b0d9840f0d295f8ab0cac3b8a24ef53824871f4",
+      "condition": [
+        770012,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-304.npy",
+      "sha256": "81686930fe097aa02948c170e86e89b4ac826939ff3bcd8dff736b419065b3cc",
+      "condition": [
+        770012,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-305.npy",
+      "sha256": "b0753a449f2343fa16be74a07b7ba6ed4b5594d4f3a3d5f7029565ac4706d9bb",
+      "condition": [
+        770012,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-306.npy",
+      "sha256": "8c20d057439823c837b59b0a73b08c50f9c42afe3a1905443e6b1683ee079e7a",
+      "condition": [
+        770012,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-307.npy",
+      "sha256": "0a575b5745232f803d3eb21717f03d1ba7a6492c453486d67a6805d05cf67241",
+      "condition": [
+        770012,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-308.npy",
+      "sha256": "ea6f3eb0cacb58e4fad69409a9032ed6d4ccc44220d56efff8a8e42e9099de57",
+      "condition": [
+        770012,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-309.npy",
+      "sha256": "7f62d79c000c9239c186117caacf7d912dbc51f86cc86e663f605a9abd4885a8",
+      "condition": [
+        770012,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-310.npy",
+      "sha256": "e291c7c18064d2140a995a39f385876823f6c4d234b7fd389228a524bad740e8",
+      "condition": [
+        770012,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-311.npy",
+      "sha256": "901b3417d4c39c6d81096edf73d4db387f518bf00cf8317b90e723475217a3a2",
+      "condition": [
+        770012,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-312.npy",
+      "sha256": "35889c08ef508f460fe0c8ade13951c53bdebe40b1a30a05931675143c73340b",
+      "condition": [
+        770013,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-313.npy",
+      "sha256": "10d7ab724265e82b0fb5d0ae3925d0cdfe2acdd028acb4ccf10ad316e6606d66",
+      "condition": [
+        770013,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-314.npy",
+      "sha256": "ba8808030c86dd2b839bf242352693770cb6f8450e0e2c467e6a5682eeb51afa",
+      "condition": [
+        770013,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-315.npy",
+      "sha256": "c582300c103b4a92b191a9044a760b9cc236fdecef3cc1c181a4e9498ceb0d7e",
+      "condition": [
+        770013,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-316.npy",
+      "sha256": "aaac340ddfb0c2840bedfbb0f2dba74dd53fd1664297791b27a185c70761fafc",
+      "condition": [
+        770013,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-317.npy",
+      "sha256": "fe3154286f9cd1b39cfbd16a98f4c980b2743dad52b70eafe227e033702c8dea",
+      "condition": [
+        770013,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-318.npy",
+      "sha256": "2bfd8feb9ad7a6dad50af11c84716936de25d84ccea4127cbcdc71b8666556a9",
+      "condition": [
+        770013,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-319.npy",
+      "sha256": "247aa79b9aba79cc42c8bd5fb7137f589d6f6dafbc68db42f30a589349c5ffc1",
+      "condition": [
+        770013,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-320.npy",
+      "sha256": "bc86957858645950af2396e2801314b50d5bd04e9c41684385a467cc1a0c48ae",
+      "condition": [
+        770013,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-321.npy",
+      "sha256": "ba16d839d7053a64bac3353a3e33895ca093ab0a23bfc18449f092a5d2ff8b0a",
+      "condition": [
+        770013,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-322.npy",
+      "sha256": "e1faa2edf310a8c94a110750f51364e4d95f0c9f7abb4d94e89288924d443e7a",
+      "condition": [
+        770013,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-323.npy",
+      "sha256": "1607bd1b9492e2e8ffed7dafaa29a8e713c1722ee6da38ad55ac6cb02c03a66a",
+      "condition": [
+        770013,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-324.npy",
+      "sha256": "cd89aac4655d485168803c278342e24d39ca5242db5b50a89dabf70a24a88199",
+      "condition": [
+        770013,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-325.npy",
+      "sha256": "9e14712e8c5a8d1c347ec115fbcdf273b8b4851f622c67aaa03fc0bc248313a7",
+      "condition": [
+        770013,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-326.npy",
+      "sha256": "9f300acceb51d6395af3d6f6d6c469113d8ba1457359b086d8e6214511da9936",
+      "condition": [
+        770013,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-327.npy",
+      "sha256": "d7233a6bb02ecd7759b2792444a1a8df1f37c224f6371ab33803ef64a3f881a0",
+      "condition": [
+        770013,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-328.npy",
+      "sha256": "0748444e15a801ad94144cf22d7bb95c483d82c79373386e26af294259d6685c",
+      "condition": [
+        770013,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-329.npy",
+      "sha256": "4913d1956f15b6c34f372977c9fcec4292e72034dd841a3321d07234a6201275",
+      "condition": [
+        770013,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-330.npy",
+      "sha256": "ac058647ffa5d25f4ca36c3a9031b4093325653a4d0a3bd2737dcb31b0b09025",
+      "condition": [
+        770013,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-331.npy",
+      "sha256": "39e78f782a4a76e666bd839191835085ec690e14cb1c0fedad5098a55b2d5343",
+      "condition": [
+        770013,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-332.npy",
+      "sha256": "7591cb6205f0b472dbaaa6dfbe6ae3d0bb385e84ef71b605f2acc8aaf81aba6b",
+      "condition": [
+        770013,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-333.npy",
+      "sha256": "afb9ea51fad28857b798b2b74788791ab438911f18caf7cbe0fc4a9c428ca47c",
+      "condition": [
+        770013,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-334.npy",
+      "sha256": "2b6338443e94104dea14c122420c29e77229e0e14d784071eec19edfab06e93b",
+      "condition": [
+        770013,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-335.npy",
+      "sha256": "b6fedda2ea974a28962d84c0b07b94f9a347300675cd4b11188b669786af90ea",
+      "condition": [
+        770013,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-336.npy",
+      "sha256": "f2e37507cb915480e5210e52a64927cf788ea5e5b98a1d1a72eb455a1c677508",
+      "condition": [
+        770014,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-337.npy",
+      "sha256": "c9142ad549537e74844d9dd13e1d087b610881697b39a6dc92d00b5e005e4ab5",
+      "condition": [
+        770014,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-338.npy",
+      "sha256": "570bacb146b8252038e966a346e6a214c51218727f788583a5659e2de6604cea",
+      "condition": [
+        770014,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-339.npy",
+      "sha256": "f0c2efe76563ccfb0acd6d1c5e14229d4b50068e39bb15ba5ec500135e32d5a3",
+      "condition": [
+        770014,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-340.npy",
+      "sha256": "2947b611375f7b549e97cac8e06eb90cb0f0bf55513d299ab098e1bffd31cb07",
+      "condition": [
+        770014,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-341.npy",
+      "sha256": "c425ea16abb92a493384c508a50a605a5b6324eaf951da5b12985cacb40fdaed",
+      "condition": [
+        770014,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-342.npy",
+      "sha256": "00134ce0380643c4c278d79d82b08c9816600f41cec6d2bb1a3010ff8212d458",
+      "condition": [
+        770014,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-343.npy",
+      "sha256": "300a011dd3601a711ff8caf578d7b3ad2a58d1a66fe658dd7502bc7532fd4446",
+      "condition": [
+        770014,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-344.npy",
+      "sha256": "ce18c354fd8d3c58892066d53365e1fdf73b90e0d5b93ac2be2a4c069ea760fa",
+      "condition": [
+        770014,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-345.npy",
+      "sha256": "66c22256603e1215b787d61446165cffe1bae20db1fdcda6d236fa0a281ee5c2",
+      "condition": [
+        770014,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-346.npy",
+      "sha256": "62a324a2901ea3b2ab4ee62d8d7468e4ee5c943d26f201fdcd5d67b7cab90773",
+      "condition": [
+        770014,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-347.npy",
+      "sha256": "7d60afd47e7e59e5e5fca1d838600437f55684ca05631440da5afd7174350300",
+      "condition": [
+        770014,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-348.npy",
+      "sha256": "c189b908d486a20ac603e45fb0876e79a297d1a25aca39b93aa7a84166556760",
+      "condition": [
+        770014,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-349.npy",
+      "sha256": "b73e1f905db0e559c8fe37764bbf6768b04b8e635ac021ab57742c9e10822d7b",
+      "condition": [
+        770014,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-350.npy",
+      "sha256": "99badbcfe32c02bddc36b06f31a017fbfb78c5667094be76f8add429cc8d8472",
+      "condition": [
+        770014,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-351.npy",
+      "sha256": "900f06bf609cf168a1e1602afa60ab1925b2b49a78a992c5b7456483b046c525",
+      "condition": [
+        770014,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-352.npy",
+      "sha256": "67c872f3c2dcef9172017422a38523e573eee19fac9cf5143d900e625859f12d",
+      "condition": [
+        770014,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-353.npy",
+      "sha256": "a60af736eccfdfe5f59e867720d668253d0c8d487038187228ba7adb86f70aba",
+      "condition": [
+        770014,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-354.npy",
+      "sha256": "3eb83a8fa2560f2b304a5d5199c4a23adcfeaed6af3ecf2da8eba007bfd30aae",
+      "condition": [
+        770014,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-355.npy",
+      "sha256": "a66a5ff6b4173d5135eb97c9dba03d7d658c1fa5f56f41419863cf420e1d0c70",
+      "condition": [
+        770014,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-356.npy",
+      "sha256": "ed59ab47f729a70f83c453c54f4c243fafa632b88a91ee64b098d0ce506b5095",
+      "condition": [
+        770014,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-357.npy",
+      "sha256": "78fe0be50a90a6324cc8cdc573ef72dfb8397e77ff5da6f370263c1bf8eb2522",
+      "condition": [
+        770014,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-358.npy",
+      "sha256": "cff70397134f5b5fc43f544a911b5b5566ca75c58fc648d7721038cb9bbdcd42",
+      "condition": [
+        770014,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-359.npy",
+      "sha256": "dd6d20f0b8fd61fded8711c8c211ff1e0279b0381c4c965ca217c467782c71f5",
+      "condition": [
+        770014,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-360.npy",
+      "sha256": "488c97943356c103f61728fbea8437561e0ea988e047f621c59f397e47ad95a5",
+      "condition": [
+        770015,
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-361.npy",
+      "sha256": "3e695c87f82a63921a80859d431a400e04ec412897f82e6f7db229ac7bdda3cb",
+      "condition": [
+        770015,
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-362.npy",
+      "sha256": "b16e3f99b4761636e4db8674c18763882a641b989d70d3beaea147bdfe0e844e",
+      "condition": [
+        770015,
+        0.0,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-363.npy",
+      "sha256": "3c28683bc02dbb3380cb0d06fa57cc9d906ec721d9cf08ade7a83e4b282a7e9d",
+      "condition": [
+        770015,
+        0.0,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-364.npy",
+      "sha256": "a405d27314f19e67a097edb4e1d02b92f5a48f4b0b5a181e934293b8d5e446ca",
+      "condition": [
+        770015,
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-365.npy",
+      "sha256": "4ab51c16e729253074e4cc65148c1c3b2edae0458fe747ea96724d02e8bc3018",
+      "condition": [
+        770015,
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-366.npy",
+      "sha256": "45c19050b3a051311b636610b6613a89d9b47fda6cb4b30524879b12a80c946c",
+      "condition": [
+        770015,
+        0.0,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-367.npy",
+      "sha256": "a16ddf1fc641c1aebc8d444e84cf84c4695c56ca1b0782f58d88b95e26d47140",
+      "condition": [
+        770015,
+        0.0,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-368.npy",
+      "sha256": "a64eabd48b32062cd351a869e9b486fbc54b5ed5f57470f1a1d4abfba7ac30dc",
+      "condition": [
+        770015,
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-369.npy",
+      "sha256": "6e7153a376122c3d20966535c58c55857e138c45b8d93b33781cbbc24f260d09",
+      "condition": [
+        770015,
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-370.npy",
+      "sha256": "436449ac955f985c552df2f76b2a5163e8adc25ef6f91fc2679a32c147ff218c",
+      "condition": [
+        770015,
+        0.16,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-371.npy",
+      "sha256": "dcbe1dcf4f08c0123c662608c7753a211cea6c114aa2297d4cf986e0661827a1",
+      "condition": [
+        770015,
+        0.16,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-372.npy",
+      "sha256": "b1cf6763cba290435e3da23a4989cd2dec5f4a0066c71c0058d3b9e96a5722f0",
+      "condition": [
+        770015,
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-373.npy",
+      "sha256": "3ea39073e7c9c8f913b4c73bc335be791c5c1b69dedf826a463c4fc36f6f3631",
+      "condition": [
+        770015,
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-374.npy",
+      "sha256": "ffe079399b0c5d48246dbecbeae9b3b68631b10b04ce95cb4d33fc185c261049",
+      "condition": [
+        770015,
+        0.16,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-375.npy",
+      "sha256": "e3ae0e8dd9e1d1ab3bd5ae3bbe33ad00b03376e2a9f32883b13d6ac70fb0bee7",
+      "condition": [
+        770015,
+        0.16,
+        0.145,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-376.npy",
+      "sha256": "9d43c7c86083de6badb7524d45d379a5c880a73c16897c9fad0e79c98eedebd5",
+      "condition": [
+        770015,
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-377.npy",
+      "sha256": "ec9c4c3bfe31889464abb2af9b0854acc90ef66c92cd4c979e0f38972dc7c8d1",
+      "condition": [
+        770015,
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-378.npy",
+      "sha256": "f2661ca0833db2237c29e8871c6801b776398abde99aeb1a4c16870f16d813f1",
+      "condition": [
+        770015,
+        0.72,
+        0.035,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-379.npy",
+      "sha256": "0aee8d165d96a434f4fc30f5a55e8d36bfb4ff378299de53484c6bb399014a0b",
+      "condition": [
+        770015,
+        0.72,
+        0.035,
+        1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-380.npy",
+      "sha256": "a49c30fc1352518a43e96238903e93958f4f0a2eba92a37f4dfeaaf806e64126",
+      "condition": [
+        770015,
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-381.npy",
+      "sha256": "5c6c16194aca4d6a73fc159442439df99217496b200eeb627d15785e89064fd1",
+      "condition": [
+        770015,
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ]
+    },
+    {
+      "name": "clip-382.npy",
+      "sha256": "7842b7c5d41651ce7c7d4977a30c2f7f929802b84e8802fe8266488afd6c71b2",
+      "condition": [
+        770015,
+        0.72,
+        0.145,
+        1,
+        0.85
+      ]
+    },
+    {
+      "name": "clip-383.npy",
+      "sha256": "76f287d49d002ecd786cb97698f4d56ab393be228fddc73256c33dc075b60971",
+      "condition": [
+        770015,
+        0.72,
+        0.145,
+        1,
+        1.2
+      ]
+    }
+  ],
+  "fields": [
+    "rotation",
+    "direction",
+    "gain"
+  ],
+  "geometry": [
+    "visible",
+    "median_shift",
+    "median_parallax"
+  ],
+  "methods": [
+    "exact",
+    "pixel",
+    "short",
+    "long",
+    "rays"
+  ],
+  "sha256": "b1c73174314aad6c7829f8f005937f20f8f348ae4b26b653493142761a1ec6ff",
+  "numpy": "1.26.4",
+  "opencv": "4.10.0"
+}

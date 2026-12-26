@@ -1,0 +1,490 @@
+{
+  "eligible": true,
+  "pairs": 1152,
+  "per_condition": 48,
+  "methods": {
+    "exact": {
+      "passed": 1152,
+      "missing": 0,
+      "rotation": 3.228262150248955e-11
+    },
+    "pixel": {
+      "passed": 1152,
+      "missing": 0,
+      "rotation": 0.01543682087949846
+    },
+    "short": {
+      "passed": 1093,
+      "missing": 0,
+      "rotation": 0.7045650823319699
+    },
+    "long": {
+      "passed": 1151,
+      "missing": 0,
+      "rotation": 0.6411727336247923
+    },
+    "rays": {
+      "passed": 1152,
+      "missing": 0,
+      "rotation": 7.581896395645036e-08
+    }
+  },
+  "rows": [
+    {
+      "condition": [
+        0.0,
+        0.035,
+        -1,
+        0.85
+      ],
+      "visible_min": 628,
+      "visible_mean": 643.8541666666666,
+      "median_shift": 13.36542276203982,
+      "median_parallax": 0.0,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.0,
+        0.035,
+        -1,
+        1.2
+      ],
+      "visible_min": 608,
+      "visible_mean": 636.0416666666666,
+      "median_shift": 18.146944667492637,
+      "median_parallax": 0.0,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.0,
+        0.035,
+        1,
+        0.85
+      ],
+      "visible_min": 634,
+      "visible_mean": 644.3958333333334,
+      "median_shift": 13.367619824685537,
+      "median_parallax": 0.0,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.0,
+        0.035,
+        1,
+        1.2
+      ],
+      "visible_min": 612,
+      "visible_mean": 636.9166666666666,
+      "median_shift": 18.151158880585694,
+      "median_parallax": 0.0,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.0,
+        0.145,
+        -1,
+        0.85
+      ],
+      "visible_min": 524,
+      "visible_mean": 568.1666666666666,
+      "median_shift": 54.45341847018432,
+      "median_parallax": 0.0,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.0,
+        0.145,
+        -1,
+        1.2
+      ],
+      "visible_min": 499,
+      "visible_mean": 546.8958333333334,
+      "median_shift": 74.54587823781532,
+      "median_parallax": 0.0,
+      "passed": [
+        48,
+        48,
+        37,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.0,
+        0.145,
+        1,
+        0.85
+      ],
+      "visible_min": 527,
+      "visible_mean": 568.7291666666666,
+      "median_shift": 54.47606276787274,
+      "median_parallax": 0.0,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.0,
+        0.145,
+        1,
+        1.2
+      ],
+      "visible_min": 499,
+      "visible_mean": 546.8125,
+      "median_shift": 74.48893425758075,
+      "median_parallax": 0.0,
+      "passed": [
+        48,
+        48,
+        38,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.16,
+        0.035,
+        -1,
+        0.85
+      ],
+      "visible_min": 602,
+      "visible_mean": 640.0833333333334,
+      "median_shift": 6.141731172959528,
+      "median_parallax": 1.9149058971233317,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.16,
+        0.035,
+        -1,
+        1.2
+      ],
+      "visible_min": 618,
+      "visible_mean": 645.7916666666666,
+      "median_shift": 7.5967831756304545,
+      "median_parallax": 2.5259019113658434,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.16,
+        0.035,
+        1,
+        0.85
+      ],
+      "visible_min": 581,
+      "visible_mean": 616.1666666666666,
+      "median_shift": 26.57046987590239,
+      "median_parallax": 1.8831158656733837,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.16,
+        0.035,
+        1,
+        1.2
+      ],
+      "visible_min": 549,
+      "visible_mean": 594.6666666666666,
+      "median_shift": 41.89669810637698,
+      "median_parallax": 2.356305053291361,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.16,
+        0.145,
+        -1,
+        0.85
+      ],
+      "visible_min": 520,
+      "visible_mean": 569.1875,
+      "median_shift": 41.192451219045935,
+      "median_parallax": 2.0735427257508006,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.16,
+        0.145,
+        -1,
+        1.2
+      ],
+      "visible_min": 515,
+      "visible_mean": 565.6875,
+      "median_shift": 50.276472635570016,
+      "median_parallax": 2.440801492886556,
+      "passed": [
+        48,
+        48,
+        39,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.16,
+        0.145,
+        1,
+        0.85
+      ],
+      "visible_min": 472,
+      "visible_mean": 536.2291666666666,
+      "median_shift": 69.45247415788688,
+      "median_parallax": 2.0119361724672222,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.16,
+        0.145,
+        1,
+        1.2
+      ],
+      "visible_min": 426,
+      "visible_mean": 501.2916666666667,
+      "median_shift": 97.681557735545,
+      "median_parallax": 2.405436003633951,
+      "passed": [
+        48,
+        48,
+        34,
+        47,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.72,
+        0.035,
+        -1,
+        0.85
+      ],
+      "visible_min": 483,
+      "visible_mean": 559.7291666666666,
+      "median_shift": 44.94266438073741,
+      "median_parallax": 8.620737070391296,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.72,
+        0.035,
+        -1,
+        1.2
+      ],
+      "visible_min": 393,
+      "visible_mean": 498.2291666666667,
+      "median_shift": 78.85348394136324,
+      "median_parallax": 10.525393479530077,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.72,
+        0.035,
+        1,
+        0.85
+      ],
+      "visible_min": 414,
+      "visible_mean": 504.6458333333333,
+      "median_shift": 74.13326540091198,
+      "median_parallax": 8.676539484576129,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.72,
+        0.035,
+        1,
+        1.2
+      ],
+      "visible_min": 314,
+      "visible_mean": 442.375,
+      "median_shift": 116.47297737380686,
+      "median_parallax": 10.56090552126483,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.72,
+        0.145,
+        -1,
+        0.85
+      ],
+      "visible_min": 507,
+      "visible_mean": 567.375,
+      "median_shift": 24.76433417286062,
+      "median_parallax": 9.439740309202957,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.72,
+        0.145,
+        -1,
+        1.2
+      ],
+      "visible_min": 488,
+      "visible_mean": 568.6458333333334,
+      "median_shift": 31.793904729948704,
+      "median_parallax": 11.09428731363917,
+      "passed": [
+        48,
+        48,
+        47,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.72,
+        0.145,
+        1,
+        0.85
+      ],
+      "visible_min": 311,
+      "visible_mean": 434.1875,
+      "median_shift": 113.5239514421302,
+      "median_parallax": 8.485438447342794,
+      "passed": [
+        48,
+        48,
+        48,
+        48,
+        48
+      ]
+    },
+    {
+      "condition": [
+        0.72,
+        0.145,
+        1,
+        1.2
+      ],
+      "visible_min": 200,
+      "visible_mean": 356.6041666666667,
+      "median_shift": 174.1686084890075,
+      "median_parallax": 10.553728603722192,
+      "passed": [
+        48,
+        48,
+        34,
+        48,
+        48
+      ]
+    }
+  ]
+}
