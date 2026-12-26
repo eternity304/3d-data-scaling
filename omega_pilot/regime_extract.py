@@ -4,6 +4,7 @@ import hashlib
 import os
 import sys
 import time
+from collections.abc import Callable, Iterable
 from concurrent.futures import ThreadPoolExecutor
 from dataclasses import asdict
 from pathlib import Path
@@ -11,15 +12,15 @@ from pathlib import Path
 import torch
 
 from .balanced_run import write
-from .model import cache, load, measurements
+from .model import cache, load, rotation_metrics
 from .regimes import STUDIES, configurations
 from .rotation import readout
 from .run import CHECKPOINT, SEED, SIZE
-from .scene import render
+from .scene import CameraPath, render
 
 
-def prepare(view):
-    scene = render(view.seed, view.baseline, SIZE)
+def prepare(view, *, path: CameraPath = CameraPath()):
+    scene = render(view.seed, view.baseline, SIZE, path=path)
     metadata = dict(**asdict(view), focal=scene.focal,
                     anchor=hashlib.sha256(scene.rgb[0].tobytes()).hexdigest(),
                     rgb=hashlib.sha256(scene.rgb.tobytes()).hexdigest())
@@ -27,7 +28,9 @@ def prepare(view):
 
 
 @torch.no_grad()
-def extract(root: Path) -> None:
+def extract(root: Path, groups: Iterable[tuple[int | str, list, Callable]] | None = None) -> None:
+    if groups is None:
+        groups = ((pool, configurations(pool), prepare) for pool in STUDIES)
     start = time.monotonic()
     torch.manual_seed(SEED)
     torch.set_num_threads(1)
@@ -39,15 +42,15 @@ def extract(root: Path) -> None:
     linear = heads.camera
     w = torch.cat((linear.weight, linear.bias[:, None]), dim=1)[3:7].T.cpu().contiguous()
     with ThreadPoolExecutor(max_workers=3) as workers:
-        for pool in STUDIES:
+        for pool, views, prepare_view in groups:
             features, targets, expected, manifest = [], [], [], []
-            for scene, meta in workers.map(prepare, configurations(pool)):
-                if len(manifest) % 2 and manifest[-1]["anchor"] != meta["anchor"]:
+            for scene, meta in workers.map(prepare_view, views):
+                if "anchor" in meta and len(manifest) % 2 and manifest[-1]["anchor"] != meta["anchor"]:
                     raise ValueError("pair lost its shared anchor")
                 data = cache(model, heads, scene)
                 features.append(data.camera[0].cpu())
                 targets.append(data.rotations[1:] @ data.rotations[0].T)
-                expected.append(measurements(heads, data)["rotation_deg"])
+                expected.append(rotation_metrics(heads(data)[0], data)[1])
                 manifest.append(meta)
             x = torch.stack(features)
             x = torch.cat((x, torch.ones_like(x[..., :1])), -1)

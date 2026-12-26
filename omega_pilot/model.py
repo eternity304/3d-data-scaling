@@ -67,9 +67,8 @@ def cache(model: VGGTOmega, heads: Projections, scene: SceneViews) -> Cached:
     return data
 
 
-def measurements(heads: Projections, data: Cached) -> dict[str, Tensor]:
-    """Per-tuple losses and readouts. Fit one log scale across all four views."""
-    rotation, log_z = heads(data)
+def rotation_metrics(rotation: Tensor, data: Cached) -> tuple[Tensor, Tensor]:
+    """Per-tuple rotation loss and angle, including sequences without depth."""
     relative = rotation[1:] @ rotation[0].T
     target = data.rotations[1:] @ data.rotations[0].T
     error = relative @ target.transpose(-2, -1)
@@ -77,7 +76,13 @@ def measurements(heads: Projections, data: Cached) -> dict[str, Tensor]:
     sine = torch.linalg.vector_norm(skew, dim=(-2, -1)) / (8 ** 0.5)
     cosine = (error.diagonal(dim1=-2, dim2=-1).sum(-1) - 1) / 2
     degrees = torch.atan2(sine, cosine).rad2deg().mean()
+    return (relative - target).square().sum((-2, -1)).mean() / 2, degrees
 
+
+def measurements(heads: Projections, data: Cached) -> dict[str, Tensor]:
+    """Per-tuple losses and readouts. Fit one log scale across all four views."""
+    rotation, log_z = heads(data)
+    loss, degrees = rotation_metrics(rotation, data)
     valid = data.depth > 0
     counts = valid.sum((1, 2))
     # Rendered fixtures always have valid pixels in each image.
@@ -86,6 +91,6 @@ def measurements(heads: Projections, data: Cached) -> dict[str, Tensor]:
     return {
         "rotation_deg": degrees,
         "depth_absrel": (centered.expm1().abs().sum((1, 2)) / counts).mean(),
-        "rotation_loss": (relative - target).square().sum((-2, -1)).mean() / 2,
+        "rotation_loss": loss,
         "depth_loss": (centered.square().sum((1, 2)) / counts).mean(),
     }

@@ -45,13 +45,40 @@ def overlap(views: SceneViews) -> float:
     return float(np.mean(rates))
 
 
-def render(seed: int, baseline: float, size: int = 416) -> SceneViews:
+@dataclass(frozen=True)
+class CameraPath:
+    """Travel in the anchor image plane, optionally decoupling turn from travel."""
+
+    direction: tuple[int, int] = (1, 0)
+    focus: float | None = None
+    turn: float | None = None  # explicit radians per unit path step
+
+    def cameras(self, baseline: float, scene_focus: float) -> tuple[np.ndarray, np.ndarray]:
+        dx, dy = self.direction
+        if dx**2 + dy**2 != 1 or self.direction not in ((1, 0), (-1, 0), (0, 1), (0, -1)):
+            raise ValueError("expected a signed coordinate axis")
+        focus = scene_focus if self.focus is None else self.focus
+        if not np.isfinite(focus) or focus <= 0:
+            raise ValueError("expected positive finite focus")
+        if self.turn is not None and (self.focus is not None or not np.isfinite(self.turn)):
+            raise ValueError("use either focus or a finite explicit turn")
+        basis = np.array([[dx, -dy, 0], [dy, dx, 0], [0, 0, 1]])
+        steps = np.array([0.0, -1.0, 0.55, 1.25])
+        offsets = steps * baseline
+        angles = -np.arctan(offsets / focus) if self.turn is None else steps * self.turn
+        centers = offsets[:, None] * basis[:, 0]
+        rotations = np.stack([basis @ pose(0, a)[:, :3] @ basis.T for a in angles])
+        translations = -rotations @ centers[..., None]
+        return np.concatenate((rotations, translations), axis=-1), centers
+
+
+def render(seed: int, baseline: float, size: int = 416, *,
+           path: CameraPath = CameraPath()) -> SceneViews:
     """Ray cast random textured rectangles in front of a textured background."""
     rng = np.random.default_rng(seed)
     focal = size * rng.uniform(0.82, 1.22)
     focus = rng.uniform(3.6, 6.0)
-    offsets = np.array([0.0, -1.0, 0.55, 1.25]) * baseline
-    cameras = np.stack([pose(x, -np.arctan(x / focus)) for x in offsets])
+    cameras, centers = path.cameras(baseline, focus)
     y, x = (np.indices((size, size), dtype=np.float32) + 0.5 - size / 2) / focal
     rays = np.stack((x, y, np.ones_like(x)), axis=-1)
     # Draw far to near. Texture and geometry depend on the scene seed only.
@@ -60,14 +87,14 @@ def render(seed: int, baseline: float, size: int = 416) -> SceneViews:
         layers.append((z, *rng.uniform(-0.45, 0.45, 2) * z, *rng.uniform(0.3, 1.15, 2)))
     textures = rng.uniform(0.08, 0.95, (len(layers), 128, 128, 3)).astype(np.float32)
     frames, depths = [], []
-    for camera, offset in zip(cameras, offsets, strict=True):
+    for camera, center in zip(cameras, centers, strict=True):
         directions = rays @ camera[:, :3].astype(np.float32)
         rgb = np.zeros_like(rays)
         depth = np.zeros_like(x)
         for (z, cx, cy, width, height), texture in zip(layers, textures, strict=True):
             distance = z / directions[..., 2]
-            u = directions[..., 0] * distance + offset - cx
-            v = directions[..., 1] * distance - cy
+            u = directions[..., 0] * distance + center[0] - cx
+            v = directions[..., 1] * distance + center[1] - cy
             mask = (np.abs(u) < width) & (np.abs(v) < height)
             i = np.floor(u[mask] * 12).astype(int) % 128
             j = np.floor(v[mask] * 12).astype(int) % 128

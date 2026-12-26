@@ -76,3 +76,7 @@ Representative queries included “training data attribution semantic segmentati
 I found direct precedent for several components. Within this search I did not identify a study combining matched same-scene training substitutions, separate pose and depth effects on other scenes, and prospective validation against a geometry sampler in Ω. This is a candidate gap. Before claiming priority, extend citation tracing around PruNeRF, Ω and recent subset-attribution papers, and search conference submissions and alternate terms such as pair mining, active view acquisition and data mixing.
 
 Continue with the [falsification plan](experiment-plan.md).
+
+## Calibration control
+
+Schöps, Sattler and Pollefeys (CVPR 2019) introduced the [ETH3D SLAM benchmark](https://www.eth3d.net/). Its [camera and trajectory documentation](https://www.eth3d.net/slam_documentation) supports a small rotation-only check on measured poses. See the [motion protocol](motion-protocol.md) for the sequence, license and evaluation limits.

@@ -10,7 +10,7 @@ Last checked 2026-12-25, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 Matching saved 0.000022° over always-wide, with wins in 3/8 pools (sign p = 0.727). No directional recommendation. The training-only rule had the lowest average excess error. Equal-budget results are exploratory. Training target gradients were nearly parallel (mean pairwise cosine 0.99906). Limit claims to the last rotation layer.
 
-**Next action.** Implement and test CPU camera-path fixtures with mirrored and vertical translation, independent rotation and varied focus. Check reprojection, orientation and overlap. Plan a test of whether motion diversity separates scoring gradients. Identify a small calibrated real-image control and check terms. Use CPU first and conserve shared compute.
+**Next action.** Run the [motion diagnostic](research/motion-protocol.md) after Slurm dry run. CPU geometry, original RGB hash (seed 11100, narrow), eight ETH3D windows and six changed group loaders checked. Private archive in scratch datasets/eth3d. Reuse runs/regimes-28370. Initial live FairShare 0.221854, no running jobs. Budget one capped extraction, then CPU replay.
 
 **Earlier balanced experiment.** See [results](research/balanced-results.md). Scratch runs/balanced-28355 is retained for development. Its exploratory cross-over motivated the latest study.
 
