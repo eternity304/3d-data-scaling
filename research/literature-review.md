@@ -84,3 +84,7 @@ Schöps, Sattler and Pollefeys (CVPR 2019) introduced the [ETH3D SLAM benchmark]
 ## 5. LLM attribution as an experimental reference
 
 Use the [Bergson fine-tuning leaderboard](https://bergson.readthedocs.io/en/latest/leaderboard.html) and its [public GPT-2 retraining bank](https://huggingface.co/datasets/EleutherAI/bergson-wikitext-gpt2-leaderboard-bank) to check two different questions. Can summed attribution scores predict held-out query changes over random deletions? Does removing the strongest predicted proponents actually change each query's loss? [MAGIC](https://arxiv.org/abs/2504.16430) differentiates through training to estimate sensitivity to individual example weights. The [reference protocol](tda-protocol.md) fixes the local adaptation, baselines and cross-order test. Use LESS as a later selection reference once prediction and targeted interventions have been evaluated.
+
+## Curvature and training dynamics
+
+[Grosse et al.](https://arxiv.org/abs/2308.03296) use EK-FAC to scale curvature-aware influence estimation to language models. The small projection here permits comparing corrected Kronecker diagonals with iterative products for the full GGN and exact Hessian. [Bae et al.](https://arxiv.org/abs/2405.12186) approximate unrolled differentiation in training segments (SOURCE). A diagonal version offers a trajectory comparison where Adam scales vary over time. Our [screen](benchmark-protocol.md) documents the simplified responses and the shared removal task.
