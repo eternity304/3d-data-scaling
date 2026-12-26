@@ -1,0 +1,14 @@
+{
+  "train": {
+    "first": 790000,
+    "layouts": 2000,
+    "clips": 4000,
+    "sha256": "a867e35fd0bf7b1e594602b7b120854affe6e7d623495a02cf4eaf938d62a28d"
+  },
+  "evaluation": {
+    "first": 800000,
+    "layouts": 32,
+    "clips": 1024,
+    "sha256": "50175f2fb2c535e0b390bbf5ce6ffa9f03542b939f948ee2eca5b13bd9414e3b"
+  }
+}

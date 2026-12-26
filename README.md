@@ -8,6 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Trillium motion-balance pilot
+
+[Results and replay](research/balance-results.md) and [figure](research/balance-1656048/balance.svg). In four paired runs per policy, balancing motion inside every batch yielded 0.155% joint pose success versus 0.138% for coupled random batches. Both policies predicted nearly stationary cameras. Camera attribution remains on hold.
+
 ## Travel reversal and original VGGT-Ω baseline
 
 [Matched comparisons](research/reversal-results.md) and [figure](research/reversal-frozen-28641/reversal.svg). Both frozen releases made more translation-direction errors when travel and rotation reinforced image motion. On identical 416-pixel inputs, the original weights achieved 53.71% joint pose success versus 35.09% for the reproduction weights. The original release scored 54.56% at native 512 resolution.

@@ -111,7 +111,7 @@ def report(panel, rates):
             rows = [row(x) for x in panel[i, j]]
             final, shuffled = rows[-2:]
             arms.append(dict(seed=seed, policy=policy, final=final, shuffled=shuffled,
-                             history=rows[:-2], camera_pass=final["angle"] < min(
+                             history=rows[:-1], camera_pass=final["angle"] < min(
                                  final["stationary"], shuffled["angle"])))
     camera = all(a["camera_pass"] for a in arms)
     per_seed = [dict(seed=s, **row(x)) for s, x in zip(SEEDS, delta, strict=True)]
