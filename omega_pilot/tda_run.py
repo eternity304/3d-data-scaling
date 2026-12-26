@@ -116,17 +116,22 @@ def scores(data: Data, batches: Tensor) -> tuple[dict, dict]:
     return {k: v.numpy() for k, v in methods.items()}, verify
 
 
-def replay(data: Data, batches: Tensor, top: dict) -> dict:
+def replay(data: Data, batches: Tensor, top: dict, *, removed: np.ndarray | None = None) -> dict:
     """Reuse identical deletion sets within a seed, retaining all query readouts."""
-    masks = torch.ones(1+len(top)*len(data.qx)+len(removals()), N, dtype=data.x.dtype)
-    ids = np.concatenate([removals(), *top.values()])
+    if removed is None:
+        removed = removals()
+    ids = np.concatenate([removed, *top.values()])
+    if (ids.shape[1] != K or ids.min() < 0 or ids.max() >= N or
+            (np.diff(np.sort(ids, axis=1), axis=1) == 0).any()):
+        raise ValueError("invalid deletion bank")
+    masks = torch.ones(1+len(ids), N, dtype=data.x.dtype)
     masks[1:].scatter_(1, torch.from_numpy(ids), 0.)
     unique, index = torch.unique(masks, dim=0, return_inverse=True)
     losses = torch.cat([query_loss(data, reference(data, batches, block))
                         for block in unique.split(16)])[index]
     intact = losses[0]
     change = losses[1:] - intact
-    bank = change[:len(removals())]
+    bank = change[:len(removed)]
     targeted = change[len(bank):].reshape(len(top), len(data.qx), len(data.qx))
     return dict(intact=intact.tolist(), bank=bank.tolist(), retrains=len(unique)-1,
                 targeted={k: row.diagonal().tolist() for k, row in zip(top, targeted, strict=True)})
