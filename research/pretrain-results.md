@@ -18,3 +18,20 @@ Run `python3 -B -m omega_pilot.pretrain_report research/pretrain-28447.json` for
 ## Exploratory diagnostic
 
 For each frozen final checkpoint, replay the score data on CPU, require agreement within 0.0001 point units, replace predicted motion with stationary and true motion separately and replace depth with true depth. Isolate each component by giving the other components ground truth. For an additional depth control repeat each image four times and take its anchor depth. This disrupts cross-view context but also changes the input distribution. Use only score data. No parameter updates or TDA method selection.
+
+
+[Per-clip audit](pretrain-audit-28451.json). Job 28451 at 593c50b used one CPU for 24 seconds under def-jacobson (36,504 weighted seconds). Maximum absolute CPU versus GPU point difference 0.00000136. No new optimizer steps. Values below average the two final checkpoints at each size on the same 128 score scenes.
+
+| Intervention | 200 | 2000 |
+| --- | ---: | ---: |
+| Unchanged | .22903 | .17955 |
+| Replace motion with identity and zero translation | .20814 | .17951 |
+| Supply true rotation and translation | .17743 | .14612 |
+| Supply true depth | .10848 | .07610 |
+| Only depth predicted, true camera and focal | .16741 | .13902 |
+| Only depth predicted, each view repeated four times | .17404 | .14053 |
+| Only motion predicted, true depth and focal | .09754 | .06644 |
+
+**The larger data arm largely predicts stationary cameras.** Mean predicted angular displacement fell from 3.367° to 0.193° against true 4.152°. Replacing motion with zero helps the smaller arm and leaves the larger one nearly unchanged. Holding camera and focal correct, depth error improves with more distinct scenes even when each view is repeated. Repetition costs only 0.00151 in the larger arm. These interventions are nonlinear and differences cannot be added. A plausible explanation is reliance on single-view depth cues and a motion prior. The pilot does not demonstrate reliable cross-view correspondence.
+
+Before spending on pretraining for camera attribution, require a proxy that beats stationary cameras, genuinely needs its other views and transfers across scenes. A useful next control is a matched scene with a fixed anchor and two known opposite motions. Compare the sign and magnitude of the predicted change while keeping texture and intrinsics fixed. Use new procedural development seeds and frozen weights. Keep final validation closed.

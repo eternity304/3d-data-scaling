@@ -8,6 +8,12 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Small-model pretraining
+
+[Matched-token pilot](research/pretrain-results.md) and [experimental design](research/pretrain-protocol.md). Increasing the number of synthetic scenes from 200 to 2000 improved point prediction. Camera accuracy failed the stationary baseline. [Post-checkpoint drone captures](research/drone-protocol.md) remain reserved.
+
+All from-scratch training belongs on Trillium. Tidewater permits small fine-tuning of existing checkpoints. See the [handoff](HANDOFF.md) for access status and compute limits.
+
 ## Stage 3A · Learning rate and direction
 
 [Actual updates and matched direction checks](research/dose-results.md) show that the three-scene average can improve while one real scene consistently worsens. First-step optimizer scaling changes the direction of transfer. Keep the frozen checkpoint as the reference.
