@@ -14,7 +14,7 @@ from .motion_run import load_inputs, train_only
 from .regime_run import angle_gradient, predicted_decrease, write_rows
 from .regimes import EVALUATE, TRAIN
 from .rotation import intervene, readout
-from .scene import overlap, render
+from .scene import CameraPath, overlap, render
 
 
 def query_gradients(data: dict) -> torch.Tensor:
@@ -28,13 +28,13 @@ def query_gradients(data: dict) -> torch.Tensor:
     return grad
 
 
-def controls(pool: int, data: dict) -> dict[str, torch.Tensor]:
+def controls(pool: int, data: dict, path: CameraPath) -> dict[str, torch.Tensor]:
     weights = data["weights"].repeat(TRAIN, 1, 1).requires_grad_()
     loss, _ = readout(weights, data["features"][:, None], data["target"][:, None])
     grad, = torch.autograd.grad(loss.sum(), weights)
     visibility, turn = [], []
     for view in views(pool)[:TRAIN]:
-        scene = render(view.seed, view.baseline, 96, path=PATHS[pool])
+        scene = render(view.seed, view.baseline, 96, path=path)
         visibility.append(overlap(scene))
         turn.append(np.arccos(np.clip(scene.poses[1:, 2, 2], -1, 1)).mean())
     return dict(norm=grad.flatten(1).norm(dim=1),
@@ -42,13 +42,19 @@ def controls(pool: int, data: dict) -> dict[str, torch.Tensor]:
                 turn=torch.tensor(turn, dtype=torch.float64))
 
 
-def forecasts(conditions: dict) -> list[dict]:
+def forecasts(conditions: dict, training: str = "varied", *, paired: bool = False) -> list[dict]:
+    if training not in PATH_KEYS:
+        raise ValueError("unknown training direction")
     plans = []
     for pool in CHANGED:
-        train = train_only(conditions["varied"][pool])
+        train = train_only(conditions[training][pool])
         own = angle_gradient(train, list(range(TRAIN)))
         queries = {k: query_gradients(train_only(conditions[k][partner(pool)])) for k in PATH_KEYS}
-        baselines = controls(pool, train)
+        if paired:
+            queries.update({f"self_{k}": query_gradients(train_only(conditions[k][pool]))
+                            for k in PATH_KEYS})
+        path = PATHS[pool] if training == "varied" else CameraPath()
+        baselines = controls(pool, train, path)
         for order in ORDERS:
             arms = torch.tensor(assignments(pool)).reshape(-1, 4, 4)[:, order]
             delta = predicted_decrease(train, arms).flatten(1)
@@ -60,9 +66,9 @@ def forecasts(conditions: dict) -> list[dict]:
     return plans
 
 
-def evaluate(conditions: dict, plan: dict) -> dict:
+def evaluate(conditions: dict, plan: dict, training: str = "varied") -> dict:
     pool = plan["pool"]
-    data = train_only(conditions["varied"][pool])
+    data = train_only(conditions[training][pool])
     for field in ("features", "target"):
         tests = [conditions[k][pool][field][TRAIN:] for k in PATH_KEYS]
         data[field] = torch.cat([data[field], *tests])

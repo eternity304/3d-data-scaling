@@ -44,7 +44,8 @@ def average(rows: list[dict]) -> dict:
 
 
 def policies(scores: dict, p: int) -> dict:
-    x, y = (scores[k].mean(axis=1) for k in ("fixed", "varied"))
+    x, y = (scores[k].mean(axis=1) if scores[k].ndim == 2 else scores[k]
+            for k in ("fixed", "varied"))
     return dict(weighted=mix(x, y, p), equal=mix(x, y, 4), original=x, redirected=y,
                 majority=mix(x, y, 4 if p == 4 else 8*int(p > 4)),
                 swapped=mix(x, y, 8-p), random=np.zeros_like(x),
