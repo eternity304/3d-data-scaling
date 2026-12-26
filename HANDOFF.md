@@ -1,6 +1,6 @@
 # Research handoff
 
-Last checked 2026-12-25, Toronto time. Start with [AGENTS.md](AGENTS.md).
+Last checked 2026-12-26, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 ## State and next action
 
@@ -8,7 +8,7 @@ Last checked 2026-12-25, Toronto time. Start with [AGENTS.md](AGENTS.md).
 
 **Current direction, 2026-12-25.** The user wants published LLM attribution procedures as reference points and autonomous progress without routine confirmations. Start with [results and reproduction](research/tda-results.md), the [locked benchmark](research/tda-protocol.md) and [replication](research/tda-repeat.md). Deferred the mixed-training proposal before any run. Verified published GPT-2 LDS and QLD against public measurement files in scratch datasets/bergson-a9917de8. The VGGT-Ω trajectory ranking failed transfer to all five alternative orders. Do not scale up or use it for data selection.
 
-**Next action.** Audit how well the existing deletion bank estimates expected effects over training randomness, including dependence from common orders. Use [Vary et al.](https://arxiv.org/abs/2611.19451) to check assumptions first. Use only archived data. Do not add more order runs to the completed protocol. The new evidence supersedes earlier camera-specific next steps.
+**Next action.** Apply the [Stage 2 order diagnostic](research/order-protocol.md) to archived schedules 43–47, keeping 42 separate. Freeze all gradients at the initial projection for the mechanism test. Use no extra training runs or GPU allocations.
 
 **Motion study complete.** [Results and reproduction](research/motion-results.md) and [protocol](research/motion-protocol.md). GPU extraction 1613ce4, job 28374, CPU replay f471a1a. Matching the scoring direction saved a corrected 0.000565° across synthetic pools (8/8 positive). The corrected real control split 4/8 on one clip. The post hoc camera swap favored the evaluation path in all six redirected pools. Restrict interpretation to four AdamW steps on the final rotation layer.
 
