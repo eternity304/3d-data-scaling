@@ -42,13 +42,48 @@ def verify_tokens(data, design, prior: Path):
                                        rtol=1e-5, atol=1e-6)
 
 
-def report(folder: Path):
+def read_archive(folder: Path) -> tuple[dict, dict]:
     design = json.loads((folder/"design.json").read_text())
     source = folder/"retrieval.npz"
     if hashlib.sha256(source.read_bytes()).hexdigest() != design["sha256"]:
         raise ValueError("changed measurements")
     with np.load(source) as z:
         data = {k: z[k].astype(float) for k in z}
+    return design, data
+
+
+def detail_report(folder: Path, design: dict, data: dict) -> dict:
+    reference, previous = read_archive(folder.parent/"retrieval-28493")
+    if design["panel"] != reference["panel"] or design["groups"] != reference["groups"]:
+        raise ValueError("changed panel")
+    for field in ("counts", "axes", "same"):
+        np.testing.assert_array_equal(data[field], previous[field])
+    draws = resample(data["axes"])
+    far = design["groups"].index("far")
+    count = data["counts"][:, far]
+    layers = [key for key in LAYERS if not key.startswith("attention")]
+    heads = [f"attention{i}_head{h}" for i in (1, 2, 3) for h in (1, 2, 3, 4)]
+    result = {}
+    for name in layers+heads:
+        stats = {}
+        for seed in SEEDS:
+            def rate(size, mode):
+                return data[f"{seed}_{size}/{mode}/{name}/hits"][:, far]/count
+
+            intact, swapped = rate(2000, "same"), rate(2000, "swap")
+            initial = rate(0, "same")
+            stats[str(seed)] = dict(intact=intact, swapped=swapped, initial=initial,
+                                    texture_gap=intact-swapped, training_gap=intact-initial)
+        stats["both"] = {k: (stats["74001"][k]+stats["74002"][k])/2 for k in stats["74001"]}
+        result[name] = {tag: {k: summarize(v, draws) for k, v in block.items()}
+                        for tag, block in stats.items()}
+    return result
+
+
+def report(folder: Path) -> dict:
+    design, data = read_archive(folder)
+    if design.get("detail"):
+        return detail_report(folder, design, data)
     verify_tokens(data, design, folder.parent/"stage1-28470")
     counts, axes = data["counts"], data["axes"]
     groups = design["groups"]

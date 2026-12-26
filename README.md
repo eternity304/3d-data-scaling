@@ -8,6 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## Patch correspondence
+
+[Layer study](research/retrieval-results.md) and [retrieval figure](research/retrieval-28493/layers.svg). On large shifts the pilot's trained final features retrieved fewer correct matches than their own initializations. The study includes paired texture changes, attention heads and camera-token checks.
+
 ## Frozen geometry diagnostics
 
 [Stage 1 results](research/stage1-results.md) and [trajectory figure](research/stage1-28470/curves.svg). The small transformer missed opposite camera directions that an RGB correspondence check could recover on the simulator. Camera attribution remains on hold.

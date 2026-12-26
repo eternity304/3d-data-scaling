@@ -25,6 +25,16 @@ class RetrievalSummaryTests(unittest.TestCase):
         for a, b, c in ((base, base/2, base/2), (good, good, base), (good, base, good)):
             self.assertFalse(screen(a, b, c, draws)["passed"])
 
+    def test_centered_and_head_replay(self):
+        folder = Path(__file__).resolve().parents[1]/"research/retrieval-detail-28498"
+        expected = json.loads((folder/"summary.json").read_text())
+        replay = report(folder)
+        self.assertEqual(len(replay), 22)
+        for key, rows in replay.items():
+            for seed, values in rows.items():
+                for metric, summary in values.items():
+                    self.assertAlmostEqual(summary["mean"], expected[key][seed][metric]["mean"])
+
     def test_frozen_replay(self):
         folder = Path(__file__).resolve().parents[1]/"research/retrieval-28493"
         expected = json.loads((folder/"summary.json").read_text())
