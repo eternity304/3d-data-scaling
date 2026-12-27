@@ -1,0 +1,53 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1000" height="494" viewBox="0 0 1000 494" font-family="DejaVu Sans, sans-serif">
+<title>Motion in four release-listed scenes and the synthetic benchmark</title>
+<rect width="1000" height="494" fill="#f7fafc"/>
+<text x="32" y="42" font-size="25" fill="#142d44" font-weight="700" text-anchor="start">Camera motion in the data audit and intervention design</text>
+<rect x="32" y="68" width="14" height="14" fill="#116a82"/>
+<text x="55" y="81" font-size="15" fill="#116a82" font-weight="600" text-anchor="start">Opposing motion</text>
+<rect x="232" y="68" width="14" height="14" fill="#b94919"/>
+<text x="255" y="81" font-size="15" fill="#b94919" font-weight="600" text-anchor="start">Reinforcing motion</text>
+<text x="32" y="133" font-size="19" fill="#142d44" font-weight="700" text-anchor="start">Four uCO3D scenes</text>
+<text x="32" y="159" font-size="14" fill="#466078" font-weight="400" text-anchor="start">Usable frame pairs by scene</text>
+<text x="32" y="192" font-size="14" fill="#466078" font-weight="400" text-anchor="start">Scene ID</text>
+<text x="268" y="192" font-size="14" fill="#466078" font-weight="400" text-anchor="start">Opp. / usable</text>
+<text x="475" y="192" font-size="14" fill="#466078" font-weight="400" text-anchor="end">Reinforcing</text>
+<text x="32" y="229" font-size="14" fill="#142d44" font-weight="400" text-anchor="start">1-50425-5450</text>
+<rect x="162" y="218" width="90" height="11" fill="#b94919"/>
+<rect x="162" y="218" width="86.26728110599079" height="11" fill="#116a82"/>
+<text x="268" y="229" font-size="15" fill="#116a82" font-weight="600" text-anchor="start">208 / 217</text>
+<text x="475" y="229" font-size="15" fill="#b94919" font-weight="600" text-anchor="end">9</text>
+<text x="32" y="274" font-size="14" fill="#142d44" font-weight="400" text-anchor="start">1-21157-40686</text>
+<rect x="162" y="263" width="90" height="11" fill="#b94919"/>
+<rect x="162" y="263" width="90.0" height="11" fill="#116a82"/>
+<text x="268" y="274" font-size="15" fill="#116a82" font-weight="600" text-anchor="start">222 / 222</text>
+<text x="475" y="274" font-size="15" fill="#b94919" font-weight="600" text-anchor="end">0</text>
+<text x="32" y="319" font-size="14" fill="#142d44" font-weight="400" text-anchor="start">1-53239-37602</text>
+<rect x="162" y="308" width="90" height="11" fill="#b94919"/>
+<rect x="162" y="308" width="89.73760932944606" height="11" fill="#116a82"/>
+<text x="268" y="319" font-size="15" fill="#116a82" font-weight="600" text-anchor="start">684 / 686</text>
+<text x="475" y="319" font-size="15" fill="#b94919" font-weight="600" text-anchor="end">2</text>
+<text x="32" y="364" font-size="14" fill="#142d44" font-weight="400" text-anchor="start">1-40793-16782</text>
+<rect x="162" y="353" width="90" height="11" fill="#b94919"/>
+<rect x="162" y="353" width="89.75069252077563" height="11" fill="#116a82"/>
+<text x="268" y="364" font-size="15" fill="#116a82" font-weight="600" text-anchor="start">360 / 361</text>
+<text x="475" y="364" font-size="15" fill="#b94919" font-weight="600" text-anchor="end">1</text>
+<text x="527" y="133" font-size="19" fill="#142d44" font-weight="700" text-anchor="start">Synthetic training variants</text>
+<text x="527" y="159" font-size="14" fill="#466078" font-weight="400" text-anchor="start">Range of clip displacement in normalized coordinates</text>
+<rect x="534" y="194" width="1" height="154" fill="#d1dde6"/>
+<text x="534" y="372" font-size="14" fill="#466078" font-weight="400" text-anchor="middle">0.0</text>
+<rect x="629" y="194" width="1" height="154" fill="#d1dde6"/>
+<text x="629" y="372" font-size="14" fill="#466078" font-weight="400" text-anchor="middle">0.1</text>
+<rect x="724" y="194" width="1" height="154" fill="#d1dde6"/>
+<text x="724" y="372" font-size="14" fill="#466078" font-weight="400" text-anchor="middle">0.2</text>
+<rect x="819" y="194" width="1" height="154" fill="#d1dde6"/>
+<text x="819" y="372" font-size="14" fill="#466078" font-weight="400" text-anchor="middle">0.3</text>
+<rect x="914" y="194" width="1" height="154" fill="#d1dde6"/>
+<text x="914" y="372" font-size="14" fill="#466078" font-weight="400" text-anchor="middle">0.4</text>
+<rect x="562.8030988907661" y="240" width="94.0429940783523" height="12" fill="#116a82"/>
+<text x="562.8030988907661" y="228" font-size="15" fill="#116a82" font-weight="600" text-anchor="start">0.030 – 0.129</text>
+<rect x="695.9747509084295" y="320" width="235.02064555204848" height="12" fill="#b94919"/>
+<text x="695.9747509084295" y="308" font-size="15" fill="#b94919" font-weight="600" text-anchor="start">0.170 – 0.418</text>
+<rect x="32" y="401" width="934" height="1" fill="#c3d1db"/>
+<text x="32" y="432" font-size="14" fill="#466078" font-weight="400" text-anchor="start">Scenes were selected by archive size. Pair counts share frames and do not estimate corpus proportions.</text>
+<text x="32" y="461" font-size="14" fill="#466078" font-weight="400" text-anchor="start">The synthetic replacement changes both motion sign and displacement. Their individual effects remain unresolved.</text>
+</svg>
