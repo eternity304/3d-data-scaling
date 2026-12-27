@@ -1,0 +1,94 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1030" height="555" viewBox="0 0 1030 555" font-family="DejaVu Sans, sans-serif">
+<title>Anchor point error with three distinct support images</title>
+<rect width="1030" height="555" fill="#f7fafc"/>
+<text x="32" y="43" font-size="25" fill="#152f42" font-weight="700" text-anchor="start">Do three distinct supports improve anchor reconstruction?</text>
+<text x="32" y="75" font-size="15" fill="#425f74" font-weight="400" text-anchor="start">Positive values favor distinct views. Each dot is one checkpoint. The number is the group gain.</text>
+<text x="32" y="132" font-size="16" fill="#152f42" font-weight="700" text-anchor="start">Training group</text>
+<text x="357" y="132" font-size="17" fill="#186c81" font-weight="700" text-anchor="middle">Repeated anchor</text>
+<text x="232.0" y="162" font-size="13" fill="#425f74" font-weight="400" text-anchor="middle">-6%</text>
+<line x1="232.0" x2="232.0" y1="177" y2="452" stroke="#d5e1e9" stroke-width="1"/>
+<text x="357.0" y="162" font-size="13" fill="#425f74" font-weight="400" text-anchor="middle">0%</text>
+<line x1="357.0" x2="357.0" y1="177" y2="452" stroke="#7694a6" stroke-width="1"/>
+<text x="482.0" y="162" font-size="13" fill="#425f74" font-weight="400" text-anchor="middle">6%</text>
+<line x1="482.0" x2="482.0" y1="177" y2="452" stroke="#d5e1e9" stroke-width="1"/>
+<text x="32" y="204" font-size="15" fill="#152f42" font-weight="600" text-anchor="start">200 layouts</text>
+<line x1="232" x2="482" y1="199" y2="199" stroke="#cedbe4" stroke-width="1"/>
+<circle cx="463.26" cy="195.5" r="3.5" fill="#186c81"/>
+<circle cx="423.06" cy="202.5" r="3.5" fill="#186c81"/>
+<text x="584" y="204" font-size="15" fill="#186c81" font-weight="700" text-anchor="end">+4.17%</text>
+<text x="32" y="250" font-size="15" fill="#152f42" font-weight="600" text-anchor="start">2,000 layouts</text>
+<line x1="232" x2="482" y1="245" y2="245" stroke="#cedbe4" stroke-width="1"/>
+<circle cx="380.65" cy="241.5" r="3.5" fill="#186c81"/>
+<circle cx="347.09" cy="248.5" r="3.5" fill="#186c81"/>
+<text x="584" y="250" font-size="15" fill="#186c81" font-weight="700" text-anchor="end">+0.34%</text>
+<text x="32" y="296" font-size="15" fill="#152f42" font-weight="600" text-anchor="start">Random batches</text>
+<line x1="232" x2="482" y1="291" y2="291" stroke="#cedbe4" stroke-width="1"/>
+<circle cx="387.99" cy="280.5" r="3.5" fill="#186c81"/>
+<circle cx="388.82" cy="287.5" r="3.5" fill="#186c81"/>
+<circle cx="335.42" cy="294.5" r="3.5" fill="#186c81"/>
+<circle cx="389.20" cy="301.5" r="3.5" fill="#186c81"/>
+<text x="584" y="296" font-size="15" fill="#186c81" font-weight="700" text-anchor="end">+0.90%</text>
+<text x="32" y="342" font-size="15" fill="#152f42" font-weight="600" text-anchor="start">Balanced batches</text>
+<line x1="232" x2="482" y1="337" y2="337" stroke="#cedbe4" stroke-width="1"/>
+<circle cx="394.16" cy="326.5" r="3.5" fill="#186c81"/>
+<circle cx="386.33" cy="333.5" r="3.5" fill="#186c81"/>
+<circle cx="338.42" cy="340.5" r="3.5" fill="#186c81"/>
+<circle cx="390.32" cy="347.5" r="3.5" fill="#186c81"/>
+<text x="584" y="342" font-size="15" fill="#186c81" font-weight="700" text-anchor="end">+1.00%</text>
+<text x="32" y="388" font-size="15" fill="#152f42" font-weight="600" text-anchor="start">One texture</text>
+<line x1="232" x2="482" y1="383" y2="383" stroke="#cedbe4" stroke-width="1"/>
+<circle cx="339.58" cy="372.5" r="3.5" fill="#186c81"/>
+<circle cx="376.09" cy="379.5" r="3.5" fill="#186c81"/>
+<circle cx="346.56" cy="386.5" r="3.5" fill="#186c81"/>
+<circle cx="438.08" cy="393.5" r="3.5" fill="#186c81"/>
+<text x="584" y="388" font-size="15" fill="#186c81" font-weight="700" text-anchor="end">+0.85%</text>
+<text x="32" y="434" font-size="15" fill="#152f42" font-weight="600" text-anchor="start">Ten textures</text>
+<line x1="232" x2="482" y1="429" y2="429" stroke="#cedbe4" stroke-width="1"/>
+<circle cx="366.99" cy="418.5" r="3.5" fill="#186c81"/>
+<circle cx="353.37" cy="425.5" r="3.5" fill="#186c81"/>
+<circle cx="351.19" cy="432.5" r="3.5" fill="#186c81"/>
+<circle cx="366.04" cy="439.5" r="3.5" fill="#186c81"/>
+<text x="584" y="434" font-size="15" fill="#186c81" font-weight="700" text-anchor="end">+0.12%</text>
+<text x="765" y="132" font-size="17" fill="#99510f" font-weight="700" text-anchor="middle">Repeated first support</text>
+<text x="640.0" y="162" font-size="13" fill="#425f74" font-weight="400" text-anchor="middle">-6%</text>
+<line x1="640.0" x2="640.0" y1="177" y2="452" stroke="#d5e1e9" stroke-width="1"/>
+<text x="765.0" y="162" font-size="13" fill="#425f74" font-weight="400" text-anchor="middle">0%</text>
+<line x1="765.0" x2="765.0" y1="177" y2="452" stroke="#7694a6" stroke-width="1"/>
+<text x="890.0" y="162" font-size="13" fill="#425f74" font-weight="400" text-anchor="middle">6%</text>
+<line x1="890.0" x2="890.0" y1="177" y2="452" stroke="#d5e1e9" stroke-width="1"/>
+<line x1="640" x2="890" y1="199" y2="199" stroke="#cedbe4" stroke-width="1"/>
+<circle cx="810.56" cy="195.5" r="3.5" fill="#99510f"/>
+<circle cx="847.16" cy="202.5" r="3.5" fill="#99510f"/>
+<text x="992" y="204" font-size="15" fill="#99510f" font-weight="700" text-anchor="end">+3.05%</text>
+<line x1="640" x2="890" y1="245" y2="245" stroke="#cedbe4" stroke-width="1"/>
+<circle cx="783.03" cy="241.5" r="3.5" fill="#99510f"/>
+<circle cx="782.23" cy="248.5" r="3.5" fill="#99510f"/>
+<text x="992" y="250" font-size="15" fill="#99510f" font-weight="700" text-anchor="end">+0.85%</text>
+<line x1="640" x2="890" y1="291" y2="291" stroke="#cedbe4" stroke-width="1"/>
+<circle cx="775.80" cy="280.5" r="3.5" fill="#99510f"/>
+<circle cx="783.30" cy="287.5" r="3.5" fill="#99510f"/>
+<circle cx="784.27" cy="294.5" r="3.5" fill="#99510f"/>
+<circle cx="779.74" cy="301.5" r="3.5" fill="#99510f"/>
+<text x="992" y="296" font-size="15" fill="#99510f" font-weight="700" text-anchor="end">+0.75%</text>
+<line x1="640" x2="890" y1="337" y2="337" stroke="#cedbe4" stroke-width="1"/>
+<circle cx="775.98" cy="326.5" r="3.5" fill="#99510f"/>
+<circle cx="783.45" cy="333.5" r="3.5" fill="#99510f"/>
+<circle cx="784.87" cy="340.5" r="3.5" fill="#99510f"/>
+<circle cx="778.65" cy="347.5" r="3.5" fill="#99510f"/>
+<text x="992" y="342" font-size="15" fill="#99510f" font-weight="700" text-anchor="end">+0.75%</text>
+<line x1="640" x2="890" y1="383" y2="383" stroke="#cedbe4" stroke-width="1"/>
+<circle cx="792.31" cy="372.5" r="3.5" fill="#99510f"/>
+<circle cx="777.18" cy="379.5" r="3.5" fill="#99510f"/>
+<circle cx="778.61" cy="386.5" r="3.5" fill="#99510f"/>
+<circle cx="789.30" cy="393.5" r="3.5" fill="#99510f"/>
+<text x="992" y="388" font-size="15" fill="#99510f" font-weight="700" text-anchor="end">+0.92%</text>
+<line x1="640" x2="890" y1="429" y2="429" stroke="#cedbe4" stroke-width="1"/>
+<circle cx="779.97" cy="418.5" r="3.5" fill="#99510f"/>
+<circle cx="790.71" cy="425.5" r="3.5" fill="#99510f"/>
+<circle cx="784.37" cy="432.5" r="3.5" fill="#99510f"/>
+<circle cx="781.96" cy="439.5" r="3.5" fill="#99510f"/>
+<text x="992" y="434" font-size="15" fill="#99510f" font-weight="700" text-anchor="end">+0.92%</text>
+<line x1="32" x2="993" y1="473" y2="473" stroke="#cedbe4" stroke-width="1"/>
+<text x="32" y="503" font-size="14" fill="#425f74" font-weight="400" text-anchor="start">Gain is the percentage reduction in mean anchor point error relative to each control.</text>
+<text x="32" y="529" font-size="14" fill="#425f74" font-weight="400" text-anchor="start">The screen requires at least 5% over the repeated anchor in every seed, plus the support and uncertainty checks.</text>
+</svg>
