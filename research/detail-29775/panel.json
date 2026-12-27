@@ -1,0 +1,62 @@
+{
+  "layouts": [
+    881000,
+    881001,
+    881002,
+    881003,
+    881004,
+    881005,
+    881006,
+    881007,
+    881008,
+    881009,
+    881010,
+    881011,
+    881012,
+    881013,
+    881014,
+    881015
+  ],
+  "controls": [
+    "intact",
+    "repeat",
+    "redundant",
+    "mismatch",
+    "second",
+    "third"
+  ],
+  "checkpoint": "e900833330eb0e570e10543e6108d0dd704fa7c8dbc32738a645987875298896",
+  "files": {
+    "881000.npy": "adbd5789a099b7ea73e0c093aa4a755a1d171305be11469ec2f98b2d32f4cb40",
+    "881001.npy": "12dd20ecdf1411315f7757e07a7b22f254f330fda689c72c14fac180564e35ee",
+    "881002.npy": "683c46f8f3f28d18aec899ea59c9999330618ab2c837d3c46eb0fddbfc9422a4",
+    "881003.npy": "b859e95d81550784738decd7c25ce475e1d0441fb2561fd37e3ed178b5de077f",
+    "881004.npy": "3b0b7525ad5c7d65467e3b81f13e6ddfe1e65a2db76ef69b13505881e97497e9",
+    "881005.npy": "59a08f0826a9eeae6c6c8297bc45491d43233cd275c6e69e174c4ea91c8db2ab",
+    "881006.npy": "08375b0b63d7010e1bee58a02306ef0f5eae1c2ec6d1cc8f1586b7acfb37b853",
+    "881007.npy": "f2d46b201a2a5e836f76e2ee01f4b7053b81b646f8b8d8285aaac2c969136858",
+    "881008.npy": "366f400ec676352dfcea169dcca68e8ae50f2000776eeb80c6ea7c112d2d6e57",
+    "881009.npy": "5cc600538b7b43d277edf8704a9179e966e7be808d628297c39b876da600e515",
+    "881010.npy": "b6e82571d4e2817b9d99823160be1d7fb919d184ff07ef2dded3c1e62feaf0a1",
+    "881011.npy": "738774a120e270562a8092c17411f20db399e4152dd1a25fa3736b42ce39fdbc",
+    "881012.npy": "31881a4dc58308b5e0b9bc1130a5396fe80a3c7b0275c5b17cfb470356a88ee8",
+    "881013.npy": "45b8af6f51299421cb69e940c26eb9b289c1bb7807142037069484aa458cdec4",
+    "881014.npy": "5c0f13f872f43ddd6fc052a462ac43bbc2d43b14f4e364a836d7efa810366a9f",
+    "881015.npy": "d6e6810368378782c566fcd2fa77de523e82db206d24a523f25948fdde6af10a",
+    "low.npy": "247131e491674a43a32ea1caf481e1500f5f8ffbbc83b2f396fa739d3ff80a55",
+    "truth.npy": "85fa22a678e78cb8ad4de3283c0fbfaec6a1b07bfda6423117d54c0db3148f45"
+  },
+  "side": 416,
+  "numpy": "1.26.4",
+  "inputs": [
+    "native",
+    "antialiased64"
+  ],
+  "filter": {
+    "mode": "bilinear",
+    "align_corners": false,
+    "antialias": true
+  },
+  "low_side": 64,
+  "torch": "2.10.0"
+}

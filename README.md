@@ -8,6 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## What happens when images lose detail?
+
+[Same-render comparison](research/detail-results.md) and [paired uncertainty](research/detail-29775/reference.svg). Downsampling hurt anchor reconstruction on every layout, yet the apparent benefit of additional views grew because repeating the anchor suffered more. Known-focal scoring reversed the contrast. [Paired training runs](research/paired-utility.md) illustrate why attribution needs both error components.
+
 ## How much do distinct views help?
 
 [Released VGGT-Ω reference](research/reference-results.md) and [paired intervals](research/reference-29654/reference.svg). Three distinct supports cut native anchor error by 9.39% versus a repeated anchor and 3.88% versus a repeated genuine support. Resizing 64 px images to 416 px reduced the first gain to 3.24%. The release had higher absolute error than the [small proxies](research/support-results.md), which failed to show a consistent 5% gain.

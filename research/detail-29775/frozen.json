@@ -1,0 +1,42 @@
+{
+  "inputs": [
+    "native",
+    "antialiased64"
+  ],
+  "controls": [
+    "intact",
+    "repeat",
+    "redundant",
+    "mismatch",
+    "second",
+    "third"
+  ],
+  "layouts": [
+    881000,
+    881001,
+    881002,
+    881003,
+    881004,
+    881005,
+    881006,
+    881007,
+    881008,
+    881009,
+    881010,
+    881011,
+    881012,
+    881013,
+    881014,
+    881015
+  ],
+  "width": 16,
+  "batch": 4,
+  "torch": "2.10.0",
+  "numpy": "1.26.4",
+  "gpu": "NVIDIA B200",
+  "cuda": "12.9",
+  "peak_bytes": 7383776768,
+  "checkpoint": "e900833330eb0e570e10543e6108d0dd704fa7c8dbc32738a645987875298896",
+  "panel": "a6286e941f23e2a616a983259fa0a5a4ccb4758cca6946822f8e56dfed55d2a8",
+  "sha256": "fc0fe25cb5538e6c50516a37b824a2557fcfe644afb82a6f6de1960193349be8"
+}

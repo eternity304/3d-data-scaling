@@ -16,21 +16,21 @@ from .support_report import FAMILIES, summarize
 METRICS = ("point", "true_focal", "log_focal", "scale")
 
 
-def read(root: Path, name: str, expected: dict, count: int):
+def read(root: Path, name: str, expected: dict, count: int, *, layouts=LAYOUTS):
     path = root/(name+".npz")
     meta = json.loads((root/(name+".json")).read_text())
-    if (meta["sha256"] != sha(path) or meta["layouts"] != list(LAYOUTS) or
+    if (meta["sha256"] != sha(path) or meta["layouts"] != list(layouts) or
             meta["controls"] != list(CONTROLS) or meta["width"] != WIDTH or
             any(meta[k] != value for k, value in expected.items())):
         raise ValueError("invalid archive for "+name)
     with np.load(path, allow_pickle=False) as data:
         pred, truth = data["predictions"], data["truth"]
-    n = len(LAYOUTS)*WIDTH
+    n = len(layouts)*WIDTH
     if (pred.shape != (count, len(CONTROLS), n, len(rays())+2) or
             truth.shape != (n, len(rays()))):
         raise ValueError("wrong dimensions")
     for x in (truth, pred[:, 1]):
-        grouped = x.reshape(*x.shape[:-2], len(LAYOUTS), WIDTH, x.shape[-1])
+        grouped = x.reshape(*x.shape[:-2], len(layouts), WIDTH, x.shape[-1])
         if not (grouped == grouped[..., :1, :]).all():
             raise ValueError("changing anchor")
     return pred, truth
@@ -39,7 +39,7 @@ def read(root: Path, name: str, expected: dict, count: int):
 def compare(pred, truth, seeds, draws):
     values = losses(pred, truth)
     data = np.stack([values[k] for k in METRICS], axis=-1)
-    data = data.reshape(len(seeds), len(CONTROLS), len(LAYOUTS), WIDTH, len(METRICS))
+    data = data.reshape(len(seeds), len(CONTROLS), draws.shape[1], WIDTH, len(METRICS))
     result = summarize(data, seeds, draws, METRICS)
     sensitivity = summarize(data[..., 1:2], seeds, draws, ("point",))
     result["true_focal_paired"] = sensitivity["paired"]
