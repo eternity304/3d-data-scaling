@@ -1,13 +1,14 @@
 """Frozen released-model reference on the paired support panel."""
 
+import argparse
 import json
-import sys
 from pathlib import Path
 
 import numpy as np
 import torch
 from torch.nn import functional as F
 
+from . import detail_panel
 from .drone_data import sha
 from .omega_diagnostic import CHECKPOINT, FRAMES, SIDE, WEIGHTS_SHA, load_frozen
 from .reference_points import pack, sample_depth
@@ -17,13 +18,18 @@ INPUTS = ("native", "resized64")
 BATCH = 4
 
 
-def verify(root: Path, digest: str):
+def verify(root: Path, digest: str, *, detail: bool = False):
     path = root/"panel.json"
     if sha(path) != digest:
         raise ValueError("incorrect panel")
     meta = json.loads(path.read_text())
-    names = {"low.npy", "truth.npy", *(f"{s}.npy" for s in LAYOUTS)}
-    if (set(meta["files"]) != names or meta["layouts"] != list(LAYOUTS) or
+    layouts = detail_panel.LAYOUTS if detail else LAYOUTS
+    if detail and (meta.get("filter") != detail_panel.FILTER or
+                   meta.get("inputs") != list(detail_panel.INPUTS) or
+                   meta.get("low_side") != detail_panel.LOW_SIDE):
+        raise ValueError("wrong detail pipeline")
+    names = {"low.npy", "truth.npy", *(f"{s}.npy" for s in layouts)}
+    if (set(meta["files"]) != names or meta["layouts"] != list(layouts) or
             meta["controls"] != list(CONTROLS) or meta["side"] != SIDE or
             meta["checkpoint"] != WEIGHTS_SHA):
         raise ValueError("unexpected panel design")
@@ -58,15 +64,17 @@ def predict(model, bank: torch.Tensor, control: str) -> np.ndarray:
 
 
 @torch.inference_mode()
-def run(root: Path, weights: Path, dest: Path, digest: str):
+def run(root: Path, weights: Path, dest: Path, digest: str, *, detail: bool = False):
     torch.set_num_threads(1)
     torch.manual_seed(530)
-    verify(root, digest)
+    verify(root, digest, detail=detail)
+    layouts = detail_panel.LAYOUTS if detail else LAYOUTS
+    inputs = detail_panel.INPUTS if detail else INPUTS
     model = load_frozen(weights/CHECKPOINT, shapes_only=False)
     results = []
-    for mode in INPUTS:
+    for mode in inputs:
         if mode == "native":
-            rgb = np.concatenate([np.load(root/f"{s}.npy") for s in LAYOUTS])
+            rgb = np.concatenate([np.load(root/f"{s}.npy") for s in layouts])
         else:
             rgb = np.load(root/"low.npy")
         bank = torch.from_numpy(rgb).cuda()
@@ -77,7 +85,7 @@ def run(root: Path, weights: Path, dest: Path, digest: str):
         results.append(np.stack(controls))
     path = dest/"frozen.npz"
     np.savez_compressed(path, predictions=np.stack(results), truth=np.load(root/"truth.npy"))
-    meta = dict(inputs=INPUTS, controls=CONTROLS, layouts=LAYOUTS, width=WIDTH, batch=BATCH,
+    meta = dict(inputs=inputs, controls=CONTROLS, layouts=layouts, width=WIDTH, batch=BATCH,
                 torch=torch.__version__, numpy=np.__version__, gpu=torch.cuda.get_device_name(),
                 cuda=torch.version.cuda, peak_bytes=torch.cuda.max_memory_allocated(),
                 checkpoint=WEIGHTS_SHA, panel=digest, sha256=sha(path))
@@ -85,4 +93,10 @@ def run(root: Path, weights: Path, dest: Path, digest: str):
 
 
 if __name__ == "__main__":
-    run(*map(Path, sys.argv[1:4]), sys.argv[4])
+    parser = argparse.ArgumentParser(description=__doc__)
+    for name in ("root", "weights", "dest"):
+        parser.add_argument(name, type=Path)
+    parser.add_argument("digest")
+    parser.add_argument("--detail", action="store_true")
+    args = parser.parse_args()
+    run(args.root, args.weights, args.dest, args.digest, detail=args.detail)

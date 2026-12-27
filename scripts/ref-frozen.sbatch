@@ -21,4 +21,4 @@ git rev-parse HEAD > "$dest/revision.txt"
 test "$(cat "$dest/revision.txt")" = "${1:?Pass the locked revision}"
 test -z "$(git status --porcelain)"
 module -t list > "$dest/modules.txt" 2>&1
-python3 -B -u -m omega_pilot.reference_frozen "$GEOMETRY_ROOT/runs/ref-prepare-${2:?supply preparation job ID}" "$GEOMETRY_ROOT/checkpoints" "$dest" "${3:?supply panel digest}"
+python3 -B -u -m omega_pilot.reference_frozen "$GEOMETRY_ROOT/runs/ref-prepare-${2:?supply preparation job ID}" "$GEOMETRY_ROOT/checkpoints" "$dest" "${3:?supply panel digest}" "${@:4}"
