@@ -12,6 +12,8 @@
 
 ## Cost and validity checks
 
-The next CPU task is to test visibility and label generation for this resolution, including occlusion boundaries and half-pixel conventions. A successful lookup using true geometry only verifies labels. Any claim about learned matching requires predictions from the trained model.
+The [CPU label adapter](../omega_pilot/proxy_labels.py) passed [analytic tests](../tests/test_proxy_labels.py) for translation, support permutations, a half-pixel boundary and an occluder. Four 128 px fixtures on development layouts 882000 and 882001 cover both axes and motion signs. All have **255 valid depth targets per view**. The renderer marks the upper-left 8 × 8 region invalid at this resolution. Its first patch center lands inside the mask. At 64 px the masked region ends before the first center. Exclude invalid targets before taking depth logs and reducing point errors, and ignore correspondence targets of −1. The old unmasked objective cannot be reused directly. These tests verify geometric labels only.
+
+The next engineering step is a masked objective and an inference-only shape and memory check. Verify finite losses and zero contributions from invalid cells on CPU before any training. Budget the subsequent Trillium experiment using measured step cost. Any claim about learned matching requires predictions from the trained model.
 
 A 128 px model changes the [v1](transfer-protocol.md) input specification. Write a new registration with fresh scene IDs before validation. Keep the v1 bank sealed. The first attribution result should compare predicted replacement effects with independently measured changes on held-out layouts, using gradient cosine and a geometry baseline, with scoring and evaluation schedules independent. Neither a good reconstruction score nor passing the support screen validates attribution.
