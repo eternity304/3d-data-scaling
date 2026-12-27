@@ -8,6 +8,10 @@ Which training views teach transferable geometry? We study whether training data
 - [Handoff](HANDOFF.md) records project state, cluster setup, upstream code and the next test.
 - [Agent instructions](AGENTS.md) describe how to continue the work.
 
+## How much do distinct views help?
+
+[Released VGGT-Ω reference](research/reference-results.md) and [paired intervals](research/reference-29654/reference.svg). Three distinct supports cut native anchor error by 9.39% versus a repeated anchor and 3.88% versus a repeated genuine support. Resizing 64 px images to 416 px reduced the first gain to 3.24%. The release had higher absolute error than the [small proxies](research/support-results.md), which failed to show a consistent 5% gain.
+
 ## Trillium motion-balance pilot
 
 [Results and replay](research/balance-results.md) and [figure](research/balance-1656048/balance.svg). In four paired runs per policy, balancing motion inside every batch yielded 0.155% joint pose success versus 0.138% for coupled random batches. Both policies predicted nearly stationary cameras. Camera attribution remains on hold.

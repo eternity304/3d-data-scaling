@@ -13,9 +13,12 @@ from .transfer_design import STRATA
 FAMILIES = ("layouts-200", "layouts-2000", "random", "balanced", "fixed", "diverse")
 
 
-def summarize(group: np.ndarray, seeds: list[int], draws: np.ndarray) -> dict:
+def summarize(group: np.ndarray, seeds: list[int], draws: np.ndarray,
+              metrics: tuple[str, ...] = ("point", "depth", "focal")) -> dict:
     """Input axes are checkpoint, intervention, layout, motion and metric."""
-    if group.shape != (len(seeds), len(CONTROLS), len(LAYOUTS), WIDTH, 3) or not seeds:
+    if not metrics or metrics[0] != "point" or len(set(metrics)) != len(metrics):
+        raise ValueError("expected distinct metrics with point error first")
+    if group.shape != (len(seeds), len(CONTROLS), len(LAYOUTS), WIDTH, len(metrics)) or not seeds:
         raise ValueError("invalid panel dimensions")
     if not np.isfinite(group).all() or (group < 0).any():
         raise ValueError("invalid loss")
@@ -39,7 +42,7 @@ def summarize(group: np.ndarray, seeds: list[int], draws: np.ndarray) -> dict:
             passes &= mean_point[:, 0] < base
     bounds = all(paired[k]["gain_ci"][0] > 0 for k in ("repeat", "redundant"))
     return dict(seeds=seeds, per_seed_pass=passes.tolist(), passed=bool(passes.all() and bounds),
-                errors={name: dict(zip(("point", "depth", "focal"), v.tolist(), strict=True))
+                errors={name: dict(zip(metrics, v.tolist(), strict=True))
                         for name, v in zip(CONTROLS, mean.mean(axis=0), strict=True)},
                 per_seed_points=mean_point.tolist(), paired=paired)
 

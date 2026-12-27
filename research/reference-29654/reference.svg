@@ -1,0 +1,105 @@
+<svg xmlns="http://www.w3.org/2000/svg" width="1080" height="610" viewBox="0 0 1080 610" font-family="DejaVu Sans, sans-serif">
+<title>Reduction in scale-aligned point error from distinct views</title>
+<rect width="1080" height="610" fill="#f9fbfd"/>
+<rect x="18" y="164" width="1044" height="88" rx="8" fill="#deeff2"/>
+<text x="32" y="44" font-size="26" font-weight="700" fill="#162b41" text-anchor="start">Do three distinct support views help reconstruct the anchor?</text>
+<text x="32" y="79" font-size="17" font-weight="400" fill="#47647a" text-anchor="start">Dots show the drop in point error versus each control. Positive values favor distinct views.</text>
+<text x="32" y="128" font-size="16" font-weight="700" fill="#162b41" text-anchor="start">Model and input</text>
+<text x="297" y="128" font-size="16" font-weight="700" fill="#162b41" text-anchor="middle">Intact error</text>
+<text x="518" y="115" font-size="17" font-weight="700" fill="#007367" text-anchor="middle">Repeated anchor</text>
+<line x1="380.0" y1="162" x2="380.0" y2="536" stroke="#cddce5" stroke-width="1"/>
+<text x="380.0" y="149" font-size="13" font-weight="400" fill="#47647a" text-anchor="middle">-3</text>
+<line x1="398.13" y1="162" x2="398.13" y2="536" stroke="#708c9a" stroke-width="1"/>
+<text x="398.13" y="149" font-size="13" font-weight="400" fill="#47647a" text-anchor="middle">0</text>
+<line x1="652.0" y1="162" x2="652.0" y2="536" stroke="#cddce5" stroke-width="1"/>
+<text x="652.0" y="149" font-size="13" font-weight="400" fill="#47647a" text-anchor="middle">42</text>
+<text x="32" y="192" font-size="16" font-weight="700" fill="#162b41" text-anchor="start">VGGT-Ω   416 px</text>
+<text x="297" y="192" font-size="16" font-weight="400" fill="#162b41" text-anchor="middle">346.4</text>
+<line x1="582.27" y1="187" x2="650.3" y2="187" stroke="#007367" stroke-width="3"/>
+<line x1="582.27" y1="182" x2="582.27" y2="192" stroke="#007367" stroke-width="1.5"/>
+<line x1="650.3" y1="182" x2="650.3" y2="192" stroke="#007367" stroke-width="1.5"/>
+<circle cx="615.07" cy="187" r="5" fill="#007367"/>
+<text x="32" y="235" font-size="16" font-weight="700" fill="#162b41" text-anchor="start">VGGT-Ω   64 → 416 px</text>
+<text x="297" y="235" font-size="16" font-weight="400" fill="#162b41" text-anchor="middle">411.5</text>
+<line x1="465.36" y1="230" x2="497.11" y2="230" stroke="#007367" stroke-width="3"/>
+<line x1="465.36" y1="225" x2="465.36" y2="235" stroke="#007367" stroke-width="1.5"/>
+<line x1="497.11" y1="225" x2="497.11" y2="235" stroke="#007367" stroke-width="1.5"/>
+<circle cx="481.52" cy="230" r="5" fill="#007367"/>
+<text x="32" y="300" font-size="16" font-weight="400" fill="#162b41" text-anchor="start">200 layouts</text>
+<text x="297" y="300" font-size="16" font-weight="400" fill="#162b41" text-anchor="middle">176.5</text>
+<line x1="386.06" y1="295" x2="435.63" y2="295" stroke="#007367" stroke-width="3"/>
+<line x1="386.06" y1="290" x2="386.06" y2="300" stroke="#007367" stroke-width="1.5"/>
+<line x1="435.63" y1="290" x2="435.63" y2="300" stroke="#007367" stroke-width="1.5"/>
+<circle cx="411.19" cy="295" r="5" fill="#007367"/>
+<text x="32" y="343" font-size="16" font-weight="400" fill="#162b41" text-anchor="start">2,000 layouts</text>
+<text x="297" y="343" font-size="16" font-weight="400" fill="#162b41" text-anchor="middle">144.4</text>
+<line x1="399.75" y1="338" x2="419.65" y2="338" stroke="#007367" stroke-width="3"/>
+<line x1="399.75" y1="333" x2="399.75" y2="343" stroke="#007367" stroke-width="1.5"/>
+<line x1="419.65" y1="333" x2="419.65" y2="343" stroke="#007367" stroke-width="1.5"/>
+<circle cx="409.83" cy="338" r="5" fill="#007367"/>
+<text x="32" y="386" font-size="16" font-weight="400" fill="#162b41" text-anchor="start">Random batches</text>
+<text x="297" y="386" font-size="16" font-weight="400" fill="#162b41" text-anchor="middle">141.4</text>
+<line x1="400.83" y1="381" x2="415.07" y2="381" stroke="#007367" stroke-width="3"/>
+<line x1="400.83" y1="376" x2="400.83" y2="386" stroke="#007367" stroke-width="1.5"/>
+<line x1="415.07" y1="376" x2="415.07" y2="386" stroke="#007367" stroke-width="1.5"/>
+<circle cx="408.16" cy="381" r="5" fill="#007367"/>
+<text x="32" y="429" font-size="16" font-weight="400" fill="#162b41" text-anchor="start">Balanced batches</text>
+<text x="297" y="429" font-size="16" font-weight="400" fill="#162b41" text-anchor="middle">141.7</text>
+<line x1="401.33" y1="424" x2="415.71" y2="424" stroke="#007367" stroke-width="3"/>
+<line x1="401.33" y1="419" x2="401.33" y2="429" stroke="#007367" stroke-width="1.5"/>
+<line x1="415.71" y1="419" x2="415.71" y2="429" stroke="#007367" stroke-width="1.5"/>
+<circle cx="408.81" cy="424" r="5" fill="#007367"/>
+<text x="32" y="472" font-size="16" font-weight="400" fill="#162b41" text-anchor="start">One texture</text>
+<text x="297" y="472" font-size="16" font-weight="400" fill="#162b41" text-anchor="middle">238.2</text>
+<line x1="380.34" y1="467" x2="415.75" y2="467" stroke="#007367" stroke-width="3"/>
+<line x1="380.34" y1="462" x2="380.34" y2="472" stroke="#007367" stroke-width="1.5"/>
+<line x1="415.75" y1="462" x2="415.75" y2="472" stroke="#007367" stroke-width="1.5"/>
+<circle cx="398.04" cy="467" r="5" fill="#007367"/>
+<text x="32" y="515" font-size="16" font-weight="400" fill="#162b41" text-anchor="start">Ten textures</text>
+<text x="297" y="515" font-size="16" font-weight="400" fill="#162b41" text-anchor="middle">177.9</text>
+<line x1="396.36" y1="510" x2="415.92" y2="510" stroke="#007367" stroke-width="3"/>
+<line x1="396.36" y1="505" x2="396.36" y2="515" stroke="#007367" stroke-width="1.5"/>
+<line x1="415.92" y1="505" x2="415.92" y2="515" stroke="#007367" stroke-width="1.5"/>
+<circle cx="406.24" cy="510" r="5" fill="#007367"/>
+<text x="868" y="115" font-size="17" font-weight="700" fill="#a94d18" text-anchor="middle">Repeated first support</text>
+<line x1="730.0" y1="162" x2="730.0" y2="536" stroke="#cddce5" stroke-width="1"/>
+<text x="730.0" y="149" font-size="13" font-weight="400" fill="#47647a" text-anchor="middle">-3</text>
+<line x1="748.13" y1="162" x2="748.13" y2="536" stroke="#708c9a" stroke-width="1"/>
+<text x="748.13" y="149" font-size="13" font-weight="400" fill="#47647a" text-anchor="middle">0</text>
+<line x1="1002.0" y1="162" x2="1002.0" y2="536" stroke="#cddce5" stroke-width="1"/>
+<text x="1002.0" y="149" font-size="13" font-weight="400" fill="#47647a" text-anchor="middle">42</text>
+<line x1="814.7" y1="187" x2="850.49" y2="187" stroke="#a94d18" stroke-width="3"/>
+<line x1="814.7" y1="182" x2="814.7" y2="192" stroke="#a94d18" stroke-width="1.5"/>
+<line x1="850.49" y1="182" x2="850.49" y2="192" stroke="#a94d18" stroke-width="1.5"/>
+<circle cx="832.7" cy="187" r="5" fill="#a94d18"/>
+<line x1="794.81" y1="230" x2="813.57" y2="230" stroke="#a94d18" stroke-width="3"/>
+<line x1="794.81" y1="225" x2="794.81" y2="235" stroke="#a94d18" stroke-width="1.5"/>
+<line x1="813.57" y1="225" x2="813.57" y2="235" stroke="#a94d18" stroke-width="1.5"/>
+<circle cx="804.1" cy="230" r="5" fill="#a94d18"/>
+<line x1="756.73" y1="295" x2="773.81" y2="295" stroke="#a94d18" stroke-width="3"/>
+<line x1="756.73" y1="290" x2="756.73" y2="300" stroke="#a94d18" stroke-width="1.5"/>
+<line x1="773.81" y1="290" x2="773.81" y2="300" stroke="#a94d18" stroke-width="1.5"/>
+<circle cx="765.47" cy="295" r="5" fill="#a94d18"/>
+<line x1="747.72" y1="338" x2="755.99" y2="338" stroke="#a94d18" stroke-width="3"/>
+<line x1="747.72" y1="333" x2="747.72" y2="343" stroke="#a94d18" stroke-width="1.5"/>
+<line x1="755.99" y1="333" x2="755.99" y2="343" stroke="#a94d18" stroke-width="1.5"/>
+<circle cx="751.71" cy="338" r="5" fill="#a94d18"/>
+<line x1="748.75" y1="381" x2="754.88" y2="381" stroke="#a94d18" stroke-width="3"/>
+<line x1="748.75" y1="376" x2="748.75" y2="386" stroke="#a94d18" stroke-width="1.5"/>
+<line x1="754.88" y1="376" x2="754.88" y2="386" stroke="#a94d18" stroke-width="1.5"/>
+<circle cx="751.69" cy="381" r="5" fill="#a94d18"/>
+<line x1="748.71" y1="424" x2="755.14" y2="424" stroke="#a94d18" stroke-width="3"/>
+<line x1="748.71" y1="419" x2="748.71" y2="429" stroke="#a94d18" stroke-width="1.5"/>
+<line x1="755.14" y1="419" x2="755.14" y2="429" stroke="#a94d18" stroke-width="1.5"/>
+<circle cx="751.78" cy="424" r="5" fill="#a94d18"/>
+<line x1="749.96" y1="467" x2="763.7" y2="467" stroke="#a94d18" stroke-width="3"/>
+<line x1="749.96" y1="462" x2="749.96" y2="472" stroke="#a94d18" stroke-width="1.5"/>
+<line x1="763.7" y1="462" x2="763.7" y2="472" stroke="#a94d18" stroke-width="1.5"/>
+<circle cx="756.69" cy="467" r="5" fill="#a94d18"/>
+<line x1="750.01" y1="510" x2="759.51" y2="510" stroke="#a94d18" stroke-width="3"/>
+<line x1="750.01" y1="505" x2="750.01" y2="515" stroke="#a94d18" stroke-width="1.5"/>
+<line x1="759.51" y1="505" x2="759.51" y2="515" stroke="#a94d18" stroke-width="1.5"/>
+<circle cx="754.36" cy="510" r="5" fill="#a94d18"/>
+<text x="32" y="565" font-size="15" font-weight="400" fill="#47647a" text-anchor="start">All errors and gains are in thousandths of a training unit after fitting one scale per clip.</text>
+<text x="32" y="589" font-size="15" font-weight="400" fill="#47647a" text-anchor="start">Bars show paired 95% bootstrap intervals over 16 layouts. Proxy rows average the saved seeds.</text>
+</svg>

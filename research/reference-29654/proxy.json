@@ -1,0 +1,154 @@
+{
+  "states": [
+    {
+      "family": "layouts-200",
+      "seed": 74001,
+      "path": "pretrain-28447/arm-74001-200-1000.pt",
+      "sha256": "887490a5471414110ba0765bc2d250a18e7d3ecf9b550bd12fba8ddf63eae910"
+    },
+    {
+      "family": "layouts-2000",
+      "seed": 74001,
+      "path": "pretrain-28447/arm-74001-2000-1000.pt",
+      "sha256": "4a307f96969ec781028b9d909953ae00d7aebdb8419fc69abc6769034da09483"
+    },
+    {
+      "family": "layouts-200",
+      "seed": 74002,
+      "path": "pretrain-28447/arm-74002-200-1000.pt",
+      "sha256": "22092af0795d0e548a1ae67410bd99396f879db49df5b13e4c1c7706d466c070"
+    },
+    {
+      "family": "layouts-2000",
+      "seed": 74002,
+      "path": "pretrain-28447/arm-74002-2000-1000.pt",
+      "sha256": "400ccb994b7786b467d6dd7879fbe4d8af62f92f637e3dba471b3a79185df691"
+    },
+    {
+      "family": "random",
+      "seed": 81001,
+      "path": "views-input-v1/balance-1656048/81001-random-1000.pt",
+      "sha256": "c188efc1bdaad2b36bb5db406da5031911cab247f9e607969795133ed34150ba"
+    },
+    {
+      "family": "balanced",
+      "seed": 81001,
+      "path": "views-input-v1/balance-1656048/81001-balanced-1000.pt",
+      "sha256": "9ff655712e854e6d172a2d6f422bbae3be36b9792ac991e769930b7e9e6c1f19"
+    },
+    {
+      "family": "balanced",
+      "seed": 81002,
+      "path": "views-input-v1/balance-1656048/81002-balanced-1000.pt",
+      "sha256": "4ec354a05c0af13ea1e5194d3828e4996a981f114636b406470f8b532bfa4181"
+    },
+    {
+      "family": "random",
+      "seed": 81002,
+      "path": "views-input-v1/balance-1656048/81002-random-1000.pt",
+      "sha256": "7e1a561a2a2d63f25f0bed8685ab106e833f71300e3e5221c1a74945632a32c1"
+    },
+    {
+      "family": "random",
+      "seed": 81003,
+      "path": "views-input-v1/balance-1656048/81003-random-1000.pt",
+      "sha256": "aa6a317ff0cc7215fd50e84d2a1fc8510d016f811c3ff37181fdc6b5331ee535"
+    },
+    {
+      "family": "balanced",
+      "seed": 81003,
+      "path": "views-input-v1/balance-1656048/81003-balanced-1000.pt",
+      "sha256": "c669d24357413c205e7d0015f977573b020f138ce965a6afcdaeed413c6e97b5"
+    },
+    {
+      "family": "balanced",
+      "seed": 81004,
+      "path": "views-input-v1/balance-1656048/81004-balanced-1000.pt",
+      "sha256": "1d77458159bbdde68bae189c1a1f9e55dbcc53b76a6222c2213d864c1d62b79b"
+    },
+    {
+      "family": "random",
+      "seed": 81004,
+      "path": "views-input-v1/balance-1656048/81004-random-1000.pt",
+      "sha256": "c6ba04d3245744e187fbb9887c2343e4f1f369d75c0a2b9d9be67c1f3277571a"
+    },
+    {
+      "family": "fixed",
+      "seed": 85001,
+      "path": "views-input-v1/texture-1656703/85001-fixed.pt",
+      "sha256": "3592bd8ea1d2f578ad2d1237f4151cadcca130b282b6fbf2d977e8dbd1500123"
+    },
+    {
+      "family": "diverse",
+      "seed": 85001,
+      "path": "views-input-v1/texture-1656703/85001-diverse.pt",
+      "sha256": "a7f2c8f9721bece2f7edbd63d712cb150958250f43ee51c45bb12a1eb8376963"
+    },
+    {
+      "family": "diverse",
+      "seed": 85002,
+      "path": "views-input-v1/texture-1656703/85002-diverse.pt",
+      "sha256": "9f2cedc94d8223e5d2588f29bdf08227454e316f9be37d2468ef02569a015172"
+    },
+    {
+      "family": "fixed",
+      "seed": 85002,
+      "path": "views-input-v1/texture-1656703/85002-fixed.pt",
+      "sha256": "982cd89bcc9221188cdc8442bcf5f9cf143c7453790f3642b4b1f00318127643"
+    },
+    {
+      "family": "fixed",
+      "seed": 85003,
+      "path": "views-input-v1/texture-1656703/85003-fixed.pt",
+      "sha256": "110ca0d95df55fc032c073d1876a75f3774e01538ca327d2e8c6d7b07d5147cf"
+    },
+    {
+      "family": "diverse",
+      "seed": 85003,
+      "path": "views-input-v1/texture-1656703/85003-diverse.pt",
+      "sha256": "b677d3c22598d370ada15a8e3ba5d85c3b8d0c0138da99cbf3af1877df6ada7a"
+    },
+    {
+      "family": "diverse",
+      "seed": 85004,
+      "path": "views-input-v1/texture-1656703/85004-diverse.pt",
+      "sha256": "ce0b022e5c3e4d38ebb298c0e22374d5416634aafba13a8e25bef200f8c63eca"
+    },
+    {
+      "family": "fixed",
+      "seed": 85004,
+      "path": "views-input-v1/texture-1656703/85004-fixed.pt",
+      "sha256": "b6aa8d35ea80b37d2384868359ecaaf053406a26172af8d597ad6a1388cb2e6f"
+    }
+  ],
+  "controls": [
+    "intact",
+    "repeat",
+    "redundant",
+    "mismatch",
+    "second",
+    "third"
+  ],
+  "layouts": [
+    880000,
+    880001,
+    880002,
+    880003,
+    880004,
+    880005,
+    880006,
+    880007,
+    880008,
+    880009,
+    880010,
+    880011,
+    880012,
+    880013,
+    880014,
+    880015
+  ],
+  "width": 16,
+  "numpy": "1.26.4",
+  "torch": "2.10.0",
+  "sha256": "b11ec305e45f81befcf27081d5761c4445b5ac177256ae87ff6b17857ef32e9d"
+}
