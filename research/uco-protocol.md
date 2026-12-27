@@ -1,0 +1,17 @@
+# Audit of release-listed uCO3D motion
+
+Locked 26 December 2026 after inspecting membership, shapes and individual frame formats and before scoring pairs. This is a development sample. No model training or query selection.
+
+## Provenance and scope
+
+The pinned [training notes](https://github.com/facebookresearch/vggt-omega/blob/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6/training/README.md) identify the reannotated uCO3D collection as training data. The [example configuration](https://github.com/facebookresearch/vggt-omega/blob/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6/training/config/default.yaml) explicitly uses the uCO3D list. [Reproduction notes](https://github.com/facebookresearch/vggt-omega/blob/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6/reproduction.md) document another training run, overlap checks and additional recipe changes. Neither source gives realized sample logs for either set of weights. Record per-checkpoint exposure as unknown. The [uCO3D project](https://github.com/facebookresearch/uco3d#license) identifies CC BY 4.0 for the base data. Credit Meta's uCO3D and VGGT-Ω teams. Keep RGB, poses and depth in private scratch and distribute only original measurements. No separate licensing conclusion about reannotations.
+
+Take the first two members of each of the first six hash prefixes (first part when split) in [the pinned release](https://huggingface.co/datasets/facebook/uco3d/tree/56f6662a6aada86f8da7a6087330ba46e7e48dd3/vggt_omega_anno). Join by the three-number ID and complete suffix to [the list](https://github.com/facebookresearch/vggt-omega/blob/48b23c8ce72c9a8fcf987f0d7f43d8e4870759f6/training/valid_seqs/uco3d.txt). Select four smallest matches under 250 MB each to bound I/O. Archive size, prefix, member order and scene length can bias results. Save offsets, sizes and hashes. Never infer the training mixture from this sample.
+
+## Measurements
+
+Decode every listed PNG and corresponding single-channel EXR in place. Verify common raster size, finite nonnegative z-depth, calibration counts and proper rotations. Use image_names.json order. Profile every forward index gap 1, 4, 16 and 32 within each scene. These are descriptive pairs, not reconstructed sampler draws.
+
+Sample a stride-16 anchor grid starting at index 8 with centers at index + 0.5. Backproject positive z-depth with per-frame K. For relative pose R,t and anchor point X, compute r = RX and y = r + t. Require positive depth in both, y in frame and target z within 2% at the containing pixel. Record support count and visibility relative to valid anchor grid samples. Require at least 32 matches to report other correspondence metrics. Compare mean absolute RGB channel error at projected and unchanged pixel coordinates on that same set.
+
+Let p divide by the third coordinate. Use a common normalized plane. Define rotational flow as p(r) − p(X) and translation flow as p(y) − p(r). Report their flattened cosine ρ, undefined for negligible components. Negative indicates cancellation under this specific rotation-first convention. Record median total displacement, median ray angle between r and y (parallax), and the second singular value of stacked cross products of unit r and y rays divided by the square root of match count. This last statistic measures independent constraints on translation direction given known rotation. It is a conditioning proxy computed with the annotation itself. It cannot establish pose accuracy or full joint observability. Do not compare raw baseline scales across scenes.
