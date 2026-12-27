@@ -20,7 +20,7 @@ Of 1,486 usable pairs, 1,474 showed opposing motion. The sample of four small ar
 
 All 20 states beat each repeated genuine support on average. Only 13 beat a repeated anchor and one cleared 5%. No group passed across seeds. Retire this 417K training setup for point TDA. This development decision used layouts 880000–880015 exclusively. It does not change the v1 eligibility criteria or use its check and query banks.
 
-**Next action.** Establish a stronger multiview reference before provisioning another proxy. Use the existing 416 reproduction checkpoint with matched fixed anchors and all controls on development scenes. Fix the scale convention and anchor metric before scoring. A frozen release can calibrate the task but cannot fill v1's independent initialization requirement. Keep camera attribution, the 780 adaptations and large pretraining on hold.
+**Frozen reference locked, 2026-12-26.** [Protocol](research/reference-protocol.md). Run CPU preparation and replay, then one 416 reproduction inference job. Keep camera attribution, the 780 adaptations and large pretraining on hold.
 
 **Remaining review priorities.** Extend coverage using independent scenes across more sources. For a separate factorial study vary rotation, translation, focal length and scene depth, then check joint overlap in displacement, visibility and parallax before interpreting motion sign. After validation, test whether prospective attribution-based selection improves held-out performance against random, geometry-balanced and gradient-based selection at equal cost. Preserve final evaluation reserves. No new experimental results or compute jobs from this review.
 
