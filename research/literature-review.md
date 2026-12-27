@@ -37,6 +37,10 @@ The linear datamodeling score (LDS) already uses Spearman correlation. For each 
 - [Wang et al.](https://arxiv.org/abs/2306.09345) evaluate generative attribution with controlled exemplar customization. The analogous positive control is to deliberately repeat selected tuples in short updates, then check whether a method detects the intervention. Success there is only a pipeline sanity check.
 - [DUSt3R](https://arxiv.org/abs/2312.14132), [MASt3R](https://arxiv.org/abs/2406.09756) and [VGGT](https://arxiv.org/abs/2503.11651) connect dense 3D prediction, matching and camera inference. A shared representation can affect all of them. Measure the joint effect on pose and depth, including trade-offs. Head-specific scores cannot by themselves identify an isolated triangulation mechanism.
 
+### Source membership and exposure
+
+[Liu et al., UnCommon Objects in 3D](https://arxiv.org/abs/2501.07574) describe object-centric video captures with reconstructed geometry. The camera can move around an object while keeping it near the image center. This makes the collection useful for measuring how rotation and translation combine. Our [four-scene audit](motion-audit.md) verifies a small set of identities against the VGGT-Ω release and measures motion on the reannotated frames. Claims about particular training updates require the sampled frame IDs and transformations from the run.
+
 ### Unit of attribution
 
 Use a recorded configuration containing dataset version, scene, ordered frame IDs, reference view, crop and resize transforms, updated intrinsics, camera convention, masks and augmentation seed. Log repeated exposures separately. One scene index can yield different views each time the loader runs. Replaying those indices alone would silently change the intervention.
